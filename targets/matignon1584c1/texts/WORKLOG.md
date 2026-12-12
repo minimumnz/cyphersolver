@@ -16,3 +16,4 @@
 - Compared five looped slash groups with the unfilled pair on V05. Replayed the request for justice, including the negative before impuny and the alternate V01 reading. Checked Xivrey I p. 657 and kept the link before the garrison and the royal pronouns open.
 - Compared all eight 3h tt pairs against V06.7 and ordinary o. Replayed the proposed qui and the warning before Comiac. Kept the V20 r and R32 reading tentative.
 - Joined V14.16–V17.40 to the warning. Compared the two strokes after tant, ss of laisser and pin/min against the image. Checked the 1584 Nérac account and kept Du Pin conjectural.
+- Compared all nine Pr sites. Tested l in voleurs and volonte, alternate par in la plus part and faictz [par] la, and two further crossed diamonds. Left the garrison attribution and the V11–12 verb open.

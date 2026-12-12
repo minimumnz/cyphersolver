@@ -1138,6 +1138,65 @@ Pin, at Nérac. That makes him a candidate worth checking. There is no
 bare name nor the accusation. I leave the identity unresolved. No
 expansion of the alternative *min* is established either.
 
+## The looped stems in voleurs and la plus part
+
+Run `python voleurs.py` for every filed Pr, with one-based positions
+and the local readings. With the r151, v151 and h152 details above,
+`python voleurs.py "$work"` makes voleurs.png. The ticks locate all
+nine signs in file order. Below the two passages, the final four
+details compare V11 with V18 and R14 with H4. The following visual
+classification is provisional and uses context.
+
+| Sites | Observation and proposal |
+| --- | --- |
+| R18.20, V12.23, H3.35 | Same position after 3h, a tall stem with a loop or dark thickening high up on the right. Try l in *parole*, *uoleurs*, *uolonte*. The last two begin with identical X 3h Pr. |
+| V19.11, H4.37 | Similar high loop and following epsilon in *teles* and *ueuile*. Keep the single l. |
+| R12.1, V03.20 | Long sweep to the left below the line. The small loop on the right sits below an open arch. Test par here, a second possible form alongside the three waves. |
+| R01.3, R18.12 | R01 has an angular turn. At R18 a separate tall stroke seems to precede a dark curl. Leave both open. |
+
+### What the l reading adds
+
+V11.21–V12.44, with a gap from V11.38 to V12.6 inclusive,
+
+> et m'ass[e]ur[e] ores qu'il le […] le suport de telz uoleurs il
+> seroict mal suyuy
+
+The end suggests he would have few followers. The preceding reference
+to “the support of such thieves” does not identify the men. The missing
+verb and connective matter for how the clauses fit together. At V11.25
+pass two files ft. I see a diamond with a cross beneath as at V18.3
+(ss). The two c signs still need e for *ass[e]ur[e]*. Pass one gives
+c at V12.35, and plain 6 gives m at .37. Kvant already suggested
+*voleurs* from context. The l comparison allows the filed sequence
+to yield that word without changing any other value within it.
+
+H3.12–H4.43 gives a second context for the loop,
+
+> de Bayonne que i'ay tro[u]ez en uolonte de s'o | poser si ie uoy
+> [q] ce soict a bon e[ss]ient qui y ueuile faire
+
+The inhabitants of Bayonne appear willing to resist. Read the diamond
+at H3.12 as d and take the r at H4.5 from Kvant's IF at the end of
+his L03. Use SLH for n and DBL for a. H3.28 is an uncertain long
+return, H4.13 an unresolved abbreviation, possibly *que*. Compare
+the small cross below the diamond at H4.26 with R14.12 in the same
+*bon essient* sequence. The single y after qui is written separately.
+The construction following *s'oposer* remains uncertain.
+
+### A possible second par
+
+R11.41–R12.42 now gives *la plus | part des [g]ens ont tres mariz
+dont aucuns m'ont parle et di…*. There is just one s at the boundary
+in *gens ont*. The sense may require *gens [s]ont*. R12.6 is disputed,
+.11 looks like the loop between slashes of impuny.py, .17 and .32
+are plain m and .21 follows pass two. The last par is the wave form.
+
+V03.14–22 would then give *faictz [par] la*. This would attribute
+the acts in the previous lines to the garrison if the next word is
+indeed *garnison*. The latter still requires the alternative stream
+described above. Neither the preposition nor the attribution is secure.
+These trials preserve the keys, transcriptions and coverage counts.
+
 ## Escalation
 
 - [x] known-keys: Tomokiyo's Matignon's Cipher-1 table applied and extended. It is a different cipher from the
