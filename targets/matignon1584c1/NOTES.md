@@ -1605,6 +1605,48 @@ python service.py "$work"
   unexplained. Resume with *que i'ay recongneu aussi* as in impuny.py.
   Keys, source streams and scores are unchanged.
 
+## Reading the whole dispatch
+
+The [working reading](texts/working_reading.md) puts all 70 lines
+in manuscript order. It is a way to inspect how the proposals fit
+together. The historical and linguistic judgments above still apply.
+I keep *Casse* and *Cale* distinct, leave the speaker of R18–19
+unidentified, and preserve the damaged wording around the report of
+the peasants. In particular I follow the second recto pass at R18
+where it goes directly from *parole et* to *dist*. I see the diamond
+for d immediately after the underlined t in the first enlarged detail
+of the R19–23 comparison. The extra filed positions R18.24–27 are
+omitted here. I leave the join *des est estat* on V21 unresolved.
+
+| Passage | Main comparisons |
+| --- | --- |
+| R01–08 | casse.py, prendre.py, square.py |
+| R08–16 | ozeront.py, voleurs.py, ruyner.py |
+| R17–24 | waves.py, cale.py, paisans.py |
+| R24–33 | service.py, towns.py, page_turn.py |
+| V01–12 | impuny.py, reuenche.py, voleurs.py, bowl.py |
+| V13–21 | comiac.py, prince.py, bowl.py |
+| V21–30 | comiac_report.py |
+| H1–7 | bayonne.py, voleurs.py |
+
+Run `python working_reading.py` for the consistency check and
+`python working_reading.py --audit` for a position-by-position TSV.
+The script checks the source and key fingerprints, all line labels
+and positions, every [local change](texts/working_changes.tsv), the
+letters of each spaced line, and the separately aligned Comiac report.
+Use one-based indices in texts/transcription.txt. A dash in the value
+column means no output. A replacement may expand a group at one site
+and leave the other sites empty, as at R30.8–13. The 360 changes
+include 51 such empty values or omissions. A question mark includes
+labels without a key entry. Spaces, apostrophes and angle quotes are
+editorial and ignored for the letter check.
+
+The totals describe editing decisions across 2,998 filed positions.
+They cannot measure the proportion solved. Several proposals were
+chosen with the French in view, and the checks do not validate
+translations or identify speakers. Keep the existing evaluation and
+the two earlier contributors' readings as the baselines.
+
 ## Escalation
 
 - [x] known-keys: Tomokiyo's Matignon's Cipher-1 table applied and extended. It is a different cipher from the
