@@ -1,0 +1,89 @@
+# Two hooks and a possible Ruzé
+
+The first-hand tables use v for two shapes. The v3 key gives i throughout.
+I propose **qui** for a low hook with a horizontal lead and **z** for
+a long diagonal turning back at its foot. The [inventory](hooks.tsv)
+covers every v in the eight first-hand tables. It preserves the
+original labels. Only the proposed replay applies these readings.
+
+## A name and a dispute
+
+On [158r.17, right](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f164.item)
+the steep form ends *seulz*. Eight positions later it appears in
+`O r v Q` after `D 5 f 17`, giving *mon [17] Ruze*. The next line
+opens with 33 and *parti*. With the earlier proposals for the two
+codes I read *[?Monsieur] [?Ruzé] [?est] parti*. The writer reports
+a possible summons by the king. Within five lines a boast concerns
+a *compaignie* and *les gens des Estast* (probably *Estats*).
+
+**François Ruzé** is a plausible candidate. A [letter catalogued by
+Projet Gordes](https://www.projetgordes.fr/displayLettres%5B1359%5D%5BlettresGordes%5D)
+places a lawyer of that name at the Parlement of Dauphiné in Grenoble
+in 1574. The [Isère archive inventory, printed p. 11](https://archives.isere.fr/sites/isere-archives-fr/files/inline-files/Serie_B_Tome_2_partie_1.pdf#page=9)
+dates the letters for his new fifth presidency to 7 August 1578
+and his admission to 23 June 1584. The specific link to the Estates
+comes from [*La réception de Cujas au Parlement de Dauphiné*, p. 26](https://univ-droit.fr/docs/recherche/rhfd/revues/part/41660/22-2002p007-032.pdf#page=20).
+The Estates’ representative contested the creation of that office
+before the royal council. The article’s February ruling and April
+admission concern Antoine de Dorne, a separate case.
+
+On that interpretation the *compaignie* could be the court itself.
+This remains conjectural. The cipher gives no forename and I have
+found no independent record of the journey or summons. Even the
+March date of the adjacent letter on 160r cannot simply be assigned
+to the [addressed piece](f158-enclosure.md). The archive evidence
+supports a candidate without deciding the date or the identity.
+
+## Controls on the reading
+
+The [second hand’s table](f207-209/SIGN-MAP.tsv) already has v for
+*qui*. See the four low examples on [208r](f208r/lines.tsv), lines
+4, 6, 9 and 12. The [earlier discussion](f161r/README.md) already
+suggested *Inquisition* and a possible plural z. Here the same rule
+is tried on every occurrence, including the difficult ones.
+
+- Fifteen low hooks precede W, giving *qu’il*. In *si grant peur …
+  qu’il [fait] [tout] ce qu’il peut* on 158r.4 the two occurrences
+  play different grammatical roles. Compare *long sejour qu’il a
+  [fait]* on 160r.8 and *et qu’il fust* on 161r.22.
+- Six precede verbs beginning with a, t, c or o. They give *ceux qui
+  tiennent*, *qui a la garde*, *rien qui [combatte]*, *ceux qui
+  [avoint]*, *qui aura*, and *les raisons qui ont esté remonstrées*.
+- The remaining low hook starts 161r.12 inside *l’in|quisition*.
+  The word is a useful check because it uses the syllable inside
+  a noun. The adjacent *tant est qu’il* has a [parallel on 208r](f161r/README.md#a-spelled-out-counterpart-of-code-33).
+- Two steep hooks end *Huguenotz* (161r.11, 161v.5) and two end
+  *fauxbourz* (161r.24 and across 161v.1–2). I leave the modernized
+  *fauxbourgs* bracketed because the g is absent both times. On
+  161r.3 the sign after *veu* is heavy and follows a divider.
+  *Veuz* stays tentative.
+- The three remaining steep forms are on 158r. The literal
+  *neantmintz* on line 6 still needs emendation. Line 17 gives
+  *seulz* and the proposed name. The plural readings support the
+  steep sign’s function more strongly than the exact choice of
+  z over s. The name is the only word-internal example in this set.
+
+## Reproduction
+
+From the repository root with curl and Pillow available run
+
+~~~sh
+d=$(mktemp -d)
+python targets/hautefort1584/hooks.py "$d"
+python targets/hautefort1584/f161v/replay.py --folio f158r --proposed
+~~~
+
+The first command checks all eight literal replays, the editorial
+word counts and the two proposed forms. Its text output changes
+only the hook values, skipping dividers. Omit the directory to skip
+image downloads. In hooks.png the first five rows give all thirty
+first-hand signs in page order, labelled by folio, line and sign
+position including dividers. The sixth row gives the four second-hand
+examples. The last strip shows the end of 158r.17. Coordinates are
+centres in the half-size BnF views. Source gallica.bnf.fr /
+Bibliothèque nationale de France, Français 15567 and 15568.
+
+This is a retrospective comparison by minimumnz with OpenAI Codex
+GPT-6, using Brice Dudout’s first-hand key after Satoshi Tomokiyo
+and the second-hand edition. The readings were visible during the
+classification. No blind measurement was rerun.

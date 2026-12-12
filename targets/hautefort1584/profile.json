@@ -346,12 +346,12 @@
     "language": "fr",
     "reading": "f161r/reading_fr.txt",
     "translation": "f161r/reading_en.txt",
-    "read_share": 0.74,
+    "read_share": 0.78,
     "state": "read in part",
     "note": "Earlier blind reading and review preserved separately. New edition awaits review.",
     "clear_markup": "⟨⟩",
     "cipher_words": 100,
-    "holes": 26
+    "holes": 22
    },
    {
     "doc": "f158-161",
@@ -366,10 +366,10 @@
     "language": "fr",
     "reading": "f160v/reading_fr.txt",
     "translation": "f160v/reading_en.txt",
-    "read_share": 0.73913,
+    "read_share": 0.815217,
     "state": "read in part",
     "cipher_words": 92,
-    "holes": 24,
+    "holes": 17,
     "note": "Unmasked edition after comparing the upper and lower curls. One gap after retour of unknown extent, counted once. The previous B review applies to the masked text only, preserved in f160v/earlier-review.json."
    },
    {
@@ -607,16 +607,11 @@
     "translation": "f161v/reading_en.txt",
     "summary": "The isolated bastion would be of little use. If the Huguenots are given longer to return their fortified towns, Hautefort asks that they be made to return the artillery.",
     "language": "fr",
-    "read_share": 0.827,
+    "read_share": 0.84,
     "state": "read in part",
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #1829 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "independent": true,
-     "note": "Replay reproduces decryption.tsv; ll. 1–3 checked sign by sign on view 168 left; 67 of 81 words unmarked (0.83); the request to have the Huguenots return their artillery reads as French. B: C2, 15 and the deffendu clause conjectural."
-    }
+    "note": "Hook comparison in hooks.md. Previous review archived at f161v/earlier-review.json. Revised text awaits review.",
+    "cipher_words": 81,
+    "holes": 13
    },
    {
     "doc": "f158-161",
@@ -631,10 +626,10 @@
     "translation": "f160r/reading_en.txt",
     "summary": "Espiart’s cousin and the warning conveyed through Plesis. Hautefort suspects Servain because he spent so long in Montpellier. Chastillon’s role is discussed.",
     "language": "fr",
-    "read_share": 0.843,
+    "read_share": 0.858,
     "state": "read in part",
     "cipher_words": 127,
-    "holes": 20,
+    "holes": 18,
     "note": "The comparison with 158r.18 suggests grouping 1 and 4 after Servain. Previous review archived at f160r/earlier-review.json. Revised passage awaits review."
    },
    {
@@ -669,16 +664,11 @@
     "translation": "f161r-end/reading_en.txt",
     "summary": "Captain Hercule on the coast of Provence, with Marseille and Toulon. Advice on earthworks at Carmagnola, probably addressed to Laficte.",
     "language": "fr",
-    "read_share": 0.833,
+    "read_share": 0.846,
     "state": "read in part",
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #1829 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "independent": true,
-     "note": "Replay reproduces decryption.tsv; 65 of 78 words unmarked (0.83); Saluces, the faubourgs and the bastion of Carmagnola build sentences. B: Laficte's surname and Carmaignole need a g where the table gives i."
-    }
+    "note": "Hook comparison in hooks.md. Previous review archived at f161r-end/earlier-review.json. Revised text awaits review.",
+    "cipher_words": 78,
+    "holes": 12
    },
    {
     "doc": "f158-161",
@@ -693,10 +683,10 @@
     "translation": "f158r/reading_en.txt",
     "summary": "Maugiron fears the arrival of Montpensier. Saint-Jullin holds Quirieu. The keeper of Château-Dauphin has withdrawn.",
     "language": "fr",
-    "read_share": 0.808,
+    "read_share": 0.831,
     "state": "read in part",
     "cipher_words": 213,
-    "holes": 41,
+    "holes": 36,
     "note": "Sign 13 of line 25 corrected to 2 for n in done. The proposed tout at sign 6 of line 4 remains bracketed. Review of the previous version archived in f158r/earlier-review.json. Revised passage awaits review."
    },
    {
@@ -712,11 +702,11 @@
     "translation": "f158v/reading_en.txt",
     "summary": "The writer questions a man’s integrity. Maugiron left yesterday and fell ill at probable Moyrenc (Moirans). News from Languedoc is enclosed.",
     "language": "fr",
-    "read_share": 0.829,
+    "read_share": 0.843,
     "state": "read in part",
     "note": "Diamond comparison in diamonds.md. Previous review archived at f158v/earlier-review.json. Revised text awaits review.",
     "cipher_words": 70,
-    "holes": 12
+    "holes": 11
    }
   ],
   "key_file": [

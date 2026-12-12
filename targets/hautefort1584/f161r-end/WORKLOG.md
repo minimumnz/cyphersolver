@@ -1,0 +1,1 @@
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared all 30 v sites with four examples from 208r. Updated French, English and counts using the low and steep forms in hooks.md. The literal replay stays unchanged.

@@ -144,7 +144,7 @@ This is a retrospective reading.
   what looks like f and r. The title *mon [15]* is especially
   uncertain. The final *ce qu-* joins *en [33]* at line 16.
 
-The low hook v gives i in the frozen key. In these 15 lines, five
+The [low hook](../hooks.md) v gives i in the frozen key. In these 15 lines, five
 instances precede W (l) where *qu’il* fits. The other two precede
 forms of *avoir* where *qui* fits. The second hand independently
 uses [v for qui](../f207-209/SIGN-MAP.tsv). Compare line 4 *de ce
@@ -166,9 +166,9 @@ The check compares every line with pass 2, allowing for the two
 segmentation changes. Of 58 aligned positions previously marked with
 !, 48 keep the same label. It checks the count of 387 groups excluding
 dividers and the cancellation, the literal output and the connected
-reading. Words can cross lines. **68 of 92**
+reading. Words can cross lines. **75 of 92**
 space-separated words have no brackets, including normalized accents
-and u/v or i/j. The other 24 include the gap of unknown extent.
+and u/v or i/j. The other 17 include the gap of unknown extent.
 This is a count for the passage only. The earlier review assessed the
 masked text. The automatic French reading check flags all six sentences
 (0/6 clean). The new reading awaits review.

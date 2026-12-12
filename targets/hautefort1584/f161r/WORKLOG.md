@@ -4,3 +4,4 @@
 - 2026-12-13. Compared the dispute with 208v and the interruption with 207v. Checked the proposed staff distinction on 158v and both portions of 161r. The third example is sensitive to contrast.
 - 2026-12-13. Replayed the unchanged key and recorded editorial conjectures separately. No changes to the blind test.
 - 2026-12-13. Compared numeral contexts across both hands with code_context.py. Checked the spelled-out est against 208r.12, reported the spurious 20 match and left 13 and the two z signs unexpanded. The readings and blind test are unchanged.
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared all 30 v sites with four examples from 208r. Updated French, English and counts using the low and steep forms in hooks.md. The literal replay stays unchanged.

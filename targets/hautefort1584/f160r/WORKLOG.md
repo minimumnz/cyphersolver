@@ -14,3 +14,4 @@ The same claim now covers the two faces of f. 158. The first twenty lines had an
 - Revised the French, English and count. Replayed all eight first-hand sections and archived the earlier review. The automatic reading check accepts 1 of 11 French segments. Requested fresh review.
 - 2026-12-13. Compared line 16 with 158r.25 and 160v.12. Added a proposed tt to replay and checked the literal readings. Combatte still requires a separate emendation.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared all nine ◊ sites with short ^ forms and the clear diray. Updated the French, English and counts as documented in ../diamonds.md. No changes to the frozen key or literal output.
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared all 30 v sites with four examples from 208r. Updated French, English and counts using the low and steep forms in hooks.md. The literal replay stays unchanged.

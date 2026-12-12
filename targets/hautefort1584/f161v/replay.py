@@ -11,6 +11,9 @@ parser.add_argument('--folio', choices=['f158r', 'f158v', 'f160r', 'f160v', 'f16
 args = parser.parse_args()
 key = json.loads((folder.parent / 'key_hand1_v3.json').read_text())
 if args.proposed:
+    import sys
+    sys.path.insert(0, str(folder.parent))
+    from hooks import HOOKS, VALUES
     if args.folio == 'f158r':
         key['P2'] = '[tout?]'
     key.update({'C2': '[f/ff?]', '15': '[dit?]'})
@@ -21,9 +24,16 @@ with (folder.parent / args.folio / 'lines.tsv').open() as source:
     for row in csv.DictReader(source, delimiter='\t'):
         output = []
         signs = row['signs'].split()
+        # Resolve by original sign number before any grouping of figures.
+        if args.proposed:
+            for i, sign in enumerate(signs):
+                if sign == 'v':
+                    form = HOOKS[args.folio, row['line'], i+1]['form']
+                    signs[i] = 'hook-' + form
+                    key[signs[i]] = '[' + VALUES[form] + '?]'
         if args.proposed and args.folio == 'f160r' and row['line'] == '14':
             # Compare 158r.18. Keep both figures separate in the literal replay.
-            assert signs[7:17] == 'S 8 1 4 P X ^ O v W'.split()
+            assert signs[7:17] == 'S 8 1 4 P X ^ O hook-low W'.split()
             signs[9:11] = ['14']
         # Forked head and broad returning tail, unlike the round-headed p on 158v.
         tails = {('f158r', '25'): (1, 'y'), ('f160r', '16'): (10, 'Z'),

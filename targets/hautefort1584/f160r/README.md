@@ -8,7 +8,7 @@ Hautefort tells Villeroy that Espiart's cousin could clear up a doubt about a wa
 
 All eighteen cipher lines on the recto are included. The clear salutation and the reference to another enclosed cipher precede line 1. The first enciphered group reads `40`. The last word on the page is *entendement*. The earlier edition supplies *du [personnaige] joinct …* on the verso. The image confirms the first twelve signs as `9 X 3 8 O S P 2 4 H + Q`, giving *dupersonaige* (single n). The `3` under a small interlinear mark is missing from the earlier masked transcription. The English includes these first two words to finish the phrase. [Verso detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/680,790,3620,1330/1300,/0/default.jpg) We inspected the high-resolution BnF scans and used Brice Dudout’s first-hand key derived from Satoshi Tomokiyo’s chart. This recto was part of Dudout’s key-development material. Its complete cipher text and reading did not appear in the target at revision `a613365d6`. [Earlier verso reading](../f160/reading_en.md) · [Tomokiyo’s chart](https://cryptiana.web.fc2.com/code/henryiii.htm#Hautefort)
 
-The editorial column assigns each word to the line where it starts, except *n’estoit*, placed together on line 13. Manuscript dividers are `/`. Conjectures appear in brackets, including expansions of codes still under review. Contractions count as one word. Count a word with any bracket, including the contraction in line 13, as a hole. In this revision 107 of 127 words are unbracketed (84.3%). No document-wide percentage follows from this count. The [short diamond](../diamonds.md) gives i or y in *luy*. The label `g` remains unassigned.
+The editorial column assigns each word to the line where it starts, except *n’estoit*, placed together on line 13. Manuscript dividers are `/`. Conjectures appear in brackets, including expansions of codes still under review. Contractions count as one word. Count a word with any bracket, including the contraction in line 13, as a hole. In this revision 109 of 127 words are unbracketed (85.8%). No document-wide percentage follows from this count. The [short diamond](../diamonds.md) gives i or y in *luy*. The label `g` remains unassigned.
 
 ## Historical cross-checks
 
@@ -46,7 +46,7 @@ signs. Q and 8 both give e. The frozen key thus gives *se … ouir*
 twice. [158r.18](../f158r/lines.tsv) continues *que le roi l’a
 mandé*. Here the hook and barred loop give literal *il*. Reading
 the hook as *qui* before l, as in [161r.12](../f161r/README.md),
-gives *qu’il*. I propose *le dit Servain se [fait] ouïr [qu’il]
+gives *qu’il*. I propose *le dit Servain se [fait] ouïr qu’il
 avoit grand conversation avec luy*. The English takes this as
 Servain making it known that he associated closely with the man
 under discussion. Who exactly the pronouns denote, the force of
@@ -54,16 +54,16 @@ the preceding negative and the idiom remain uncertain.
 
 This comparison supports grouping the digits. The expansion *fait*
 remains a conjecture in both sentences. The earlier reading of 14
-in *du long sejour il a [fait] à Montpelier* supplies a separate
+in *du long sejour qu’il a [fait] à Montpelier* supplies a separate
 grammatical check. Two other adjacent 1 and 4 pairs in the first
 hand do not have the same frame. On line 16 the proposed *combatte*
 needs ba, as does *bastilon* on 161v.3. The proposed replay groups
-only the newly identified occurrence and leaves the hook as i.
+only the newly identified occurrence and expands the [low hook](../hooks.md) as qui.
 The literal output and sign columns stay unchanged.
 
 The [earlier review](earlier-review.json) covered the text with
 a two-word gap. The new reading awaits review. The automatic French
-check flags ten of eleven segments, including ones with conjectures.
+check flags nine of eleven segments, including ones with conjectures.
 
 ## Replay
 

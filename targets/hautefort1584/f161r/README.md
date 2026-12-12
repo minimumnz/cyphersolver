@@ -16,8 +16,8 @@ clear words. The earlier [blind reading](../f161/reading_en.md), its
 measurement and [review](earlier-review.json) stand separately.
 
 [Literal output](decryption.tsv) uses key_hand1_v3.json unchanged.
-The [French](reading_fr.txt) has 74 unbracketed words in 100 minimum
-cipher positions. The other 26 comprise 25 conjectures and one gap of
+The [French](reading_fr.txt) has 78 unbracketed words in 100 minimum
+cipher positions. The other 22 comprise 21 conjectures and one gap of
 unknown length. Angle brackets mark clear script. See the [English](reading_en.txt).
 
 ## Why spare the Huguenots suspicion?
@@ -28,7 +28,7 @@ Compare the rounded open arch S2 with descending S3 in *cas* above,
 and the angular L with the n of *tant* just to its right. With those two
 shape decisions the key supplies *haïr rien* directly. The continuation
 is *tant que l’in|isition*. Expanding the shallow hook v at the start
-of line 12 as *qui* gives *l’Inquisition*. This remains a proposal.
+of line 12 as *qui* gives *l’Inquisition*. See the [comparison of all thirty hooks](../hooks.md).
 The writer attributes the argument to Lesdiguières.
 
 The next clause starts literally *or si tant est*. A similar hook
