@@ -206,8 +206,8 @@ its reading file.
 | c. 53 | 22 Jul 1634 | Paolo Francesco Forni | about 570 signs in 17 lines | separate key, read in part (17 Nov) |
 | c. 54 | 25 Jul 1634 | Forni to the duke, reply | clear and cipher | period clear rendering on leaf, read in part (17 Nov) |
 | c. 72 | 1 Feb 1636 | Forni | about 4 lines | same cipher as c. 53, read in part (17 Nov) |
-| c. 4 | 25 Oct 1642 | Francesco Ottonelli | digits and letters | not transcribed; not this system by eye |
-| cc. 5-6 | 25 Oct 1647 | Ottonelli | digits and letters | not transcribed; not this system by eye |
+| c. 4 | 25 Oct 1642 | Francesco Ottonelli | numerical groups | [read in part](ottonelli/README.md), 19/35 estimated words |
+| cc. 5-6 | 25 May 1647 | Ottonelli | numerical groups | [read in part](ottonelli/README.md), 9/14 estimated words |
 
 Test on cc. 73-74. One key-free reader copied all the cipher against the 1630 sheet, in a hand it had not seen. The copy went through
 `key.tsv` unchanged and gave Italian at once, for example `noisiamorisolutidimostrarelafronte` and `cardinalantoniobarberino`. Every one
@@ -228,6 +228,10 @@ doubled signs and small marks over the signs that were ignored. The 2 November a
 Other leaves checked, no cipher: Lettera T cc. 5-6, 8, 10, 12, 17, 18-19, 21, 24, 27-28. Marks on c. 7v and c. 11v are show-through.
 Lettera F cc. 5-6 is a different item from Lettera T cc. 5-6. The catalogue's vetting note needs correcting: the versos are not blank,
 and c. 9 alone has 1275 signs.
+
+## Ottonelli, cc. 4–6
+
+The [numerical key and replay](ottonelli/README.md) cover the cipher passages on cc. 4r and 5r. The earlier tests of the Bolognesi and Forni keys do not measure these readings. The 1647 dateline and docket both give May.
 
 ## Historical context
 
@@ -303,12 +307,18 @@ every transcription and was not done. Nothing remains unexplained.
 ## Remaining gaps
 
 - Rest of c. 13r, c. 13v and the cipher of c. 14r - blocker: not-attempted; workable: the images are good, the later clear copy c. 15 covers them, and the whole letter is printed as Doglio no. 210 (Parenti 1843), so this is a transcription job with two outside texts to check it against.
-- c. 4 and cc. 5-6 (1642, 1647, Ottonelli) - blocker: not-attempted; digits and letters, not this system by eye.
+- c. 4 and cc. 5-6 (1642, 1647, Ottonelli) - blocker: too-short. The underlined 176 occurs only once. The segmentation near 600 and the functions of the possible stops remain open.
 - c. 7r l. 14 `[?compiamo]`, c. 9v l. 8 `[?roliet]`, c. 16v l. 2 `[?coni]` and the clear `[?Inviato predetto]` (c. 16v) - blocker: not-attempted; settled by the print found on 17 Nov, after the reading: Doglio has compiangiamo, "Roli et", così and all'Interprete (`dudout/README.md`). The reading files are not changed (the print was not used for the reading), so the marks stay; adopting the four words would make them read from existing decipherment, to be decided at the write-up.
 - c. 74r `[?prometterci]` - blocker: too-short; occurs once; signs read, sense not settled; the 1636 letter is not in Doglio and Parenti was not opened.
 - c. 16v: whose son is meant depends on the doubtful clear word before "la speranza" - blocker: not-attempted; needs a palaeographer on the clear hand.
 - "Sua Eccellenza" (c. 11r), Carnevale (c. 23r), Genuino (c. 9r), S. M. (c. 74r) not identified - blocker: not-attempted; a historian's question.
 - Clear passages are a first transcription, especially `[?Feudo]` (c. 9r; "del fune" in the Doglio OCR, not checked on the printed page), "viene registrata publicamente" (c. 9r; Doglio's OCR has "se ne ragiona publicamente") and the place names of c. 73r - blocker: not-attempted.
+
+## Transcription doubts
+
+For Ottonelli, compare the image-only passes in `ottonelli/first-*.txt` with the grouped transcriptions. The earlier passes record alternatives before word division. They do not constitute a blind test of the key. The main visual issue is whether the slashed open oval is one sign or two digits. Taking it as one preserves the pairs in B2 and gives *mandate* and *di*. Dots were recorded separately and may be significant. The underlined 176 is visually distinct, but its meaning remains open.
+
+On c. 4r check the overwritten start of A2, 23 versus 33 in the same row, the inferred 1u in A3 and the irregular shapes at the A7–8 break. The four 25s in A6 look alike even where the Italian suggests s. Neither the reading of 600 as a quantity nor a missing t in *fani* is established. See [the comparison and literal output](ottonelli/README.md) before adopting any repairs.
 
 ## Escalation
 
