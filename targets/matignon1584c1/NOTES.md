@@ -1354,6 +1354,56 @@ Nothing in this clause identifies the people denoted by *ilz*.
   compared after seeing the text and are no independent test of
   the word. Scores and source transcriptions are unchanged.
 
+## What some of them told Matignon (R12–16)
+
+Run `python ruyner.py` for the three matching frames and the line
+joins. With r151.jpg and v151.jpg above, `python ruyner.py "$work"`
+makes ruyner.png. Below R13–16 the first row of details compares
+the middle stroke of *uoleurs*, the next the break before *ruyner*
+and its parallel, and the last the end of R13 and the r's of *rentrer*.
+
+> dont aucuns m'ont parle et di |
+> ct que s'ilz uoyoient qu'il pleust a sa maieste y faire m[e]tre |
+> la main a bon essient ilz s'i employeroient ensemble a les |
+> ruyner et qu'il fault ne craindre que a ses uoleurs la ilz |
+> ueul antreprendre les armes et rentrer a la guerre …
+
+The first clause reports what some people told the writer. If they
+saw His Majesty was willing to intervene in earnest, they would work
+together to bring about the ruin of “them”. The two groups cannot
+safely be named from this passage. The wording after *ruyner* is
+especially difficult. The end refers to taking up arms and returning
+to war. I leave open who would do so and whether the speakers are
+dismissing or expressing a fear. There is no basis here to supply a
+name for the *uoleurs*.
+
+- R12 ends in *di* (voleurs.py). At R13.40–45 the 8 is followed
+  by a small epsilon shape, double stems, a looped r and a final
+  epsilon. Pass two allows final e. I count five signs and omit
+  the last filed 3. Compare bowl.py for *qu'il* and impuny.py
+  for the start of R14.
+- R14.23 and .24 are adjacent plain and capped 6, giving mp.
+  The slash pair at .36 completes *en* within *ensemble*. Pass
+  two ends with four signs for *a les* where the filed stream
+  has three. It also starts R15 with R. Compare the two long
+  returns in R19.31–36, where both r's are filed R. The slash
+  pair in R15.4 corresponds to three dots at R19.34. The later
+  example has strokes on both sides and could be cancelled.
+- The only seven-sign windows with X 3h at the start and e z f
+  in slots 4–6 occur at R02.46, R15.31 and V12.21. The first
+  is Dudout's proposed *voleurs*. At R15.33 the faint line and
+  loop are less persuasive in isolation than the tall loops in
+  the other two. All three yield *uoleurs* with l there and
+  either W or oo for s. R02 continues *qui tiennent*. At R15 I
+  follow pass two in counting one oo before *la*, skipping .38.
+  Retain *ne* at .16–17 and literal *ses* at .28–30.
+- R16.1–16 gives *ueulantreprendre*. A division after *ueul* is
+  tentative. At .27–33 use pass two's R e n, then the filed PP f
+  for the adjacent tall strokes and e R. At .36–37 distinguish
+  DBL from plain P4 to read *a la guerre*. The three signs after
+  *guerre* are excluded. These trials leave the original files
+  and evaluation counts intact.
+
 ## Escalation
 
 - [x] known-keys: Tomokiyo's Matignon's Cipher-1 table applied and extended. It is a different cipher from the
