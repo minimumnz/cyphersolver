@@ -31,7 +31,7 @@ Skip incomplete or unresolved surroundings. At every offset of every
 file try the same surroundings separated by zero to eight spelled-out
 letters. The program reads no editorial French.
 
-* Of 64 eligible groups, 16 are second-hand 15. Five match, all with
+* Of 63 eligible groups, 16 are second-hand 15. Five match, all with
   *dict*. These are five uses of **two** witnesses, all concerning the
   same man. The other eleven give no match. Four further sites lack
   usable surroundings.

@@ -331,7 +331,7 @@
    "matched control"
   ],
   "provenance": "contributed",
-  "notes": "Brice Dudout's session (Claude), 16-17 Nov 2026. Status: in progress. Reading reviews of the earlier masked ff. 161r and 160v and of f. 207v by the integration review of PR #711 (AI agent, 27 Nov 2026; grade B), replacing the contributor's own; no person has checked the work. Blind tests: B 0.519 vs 0.246 (contributor's earlier thresholds 0.40/+0.20), C 0.787 vs 0.505 (pre-registered test failed), D not measurable (287 signs), H (second hand, f. 207v) 0.879 vs 0.536 (passed). Strict read shares (sure words): 0.711, 0.649, 0.712. The freeze order rests on file times in the contributor's folder (protocol/README.md): by the contributor's record. Both transcription passes of each portion are by the same agent. Images: Source gallica.bnf.fr / BnF. ff. 207r, 208r-209r are training material (single LLM pass), read only in Fable's unvalidated draft. The six-page document fr15568-f207-209 has a continuous French and English edition in f207-209. Its strict unmarked share is 896/972 minimum word positions (92.2%); this figure applies to that document alone.",
+  "notes": "Brice Dudout's session (Claude), 16-17 Nov 2026. Status: in progress. Reading reviews of the earlier masked ff. 161r and 160v and of f. 207v by the integration review of PR #711 (AI agent, 27 Nov 2026; grade B), replacing the contributor's own; no person has checked the work. Blind tests: B 0.519 vs 0.246 (contributor's earlier thresholds 0.40/+0.20), C 0.787 vs 0.505 (pre-registered test failed), D not measurable (287 signs), H (second hand, f. 207v) 0.879 vs 0.536 (passed). Strict read shares (sure words): 0.711, 0.649, 0.712. The freeze order rests on file times in the contributor's folder (protocol/README.md): by the contributor's record. Both transcription passes of each portion are by the same agent. Images: Source gallica.bnf.fr / BnF. ff. 207r, 208r-209r are training material (single LLM pass), read only in Fable's unvalidated draft. The six-page document fr15568-f207-209 has a continuous French and English edition in f207-209. The previous review counted 896/972 minimum word positions (92.2%). The revised text has 922/972 (94.9%) pending review.",
   "texts": [
    {
     "doc": "f158-161",
@@ -396,10 +396,10 @@
     "summary": "Calignon reports the duke of Savoy’s offer to Lesdiguières and the warning sent to the king of Navarre. Hautefort assesses what he heard and the risk to France if the young prince falls.",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.945,
+    "read_share": 0.949,
     "cipher_words": 972,
-    "holes": 53,
-    "note": "Read 15 as dict. Read G in Alexandre and vous a pleu. 207r.6.27 read as S in escus. Previous review archived in f207-209/earlier-review.json. Revised text awaits review."
+    "holes": 50,
+    "note": "Read arch as q. Read 15 as dict. Read G in Alexandre and vous a pleu. 207r.6.27 read as S in escus. Previous review archived in f207-209/earlier-review.json. Revised text awaits review."
    },
    {
     "doc": "fr15568-f207-209",
@@ -415,10 +415,10 @@
     "summary": "Calignon reports how Lesdiguières came to meet Seigneur Alexandre at modern Remollon near Gap. The next morning Lesdiguières went out for recreation in the direction from which Alexandre was expected.",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.926,
+    "read_share": 0.931,
     "cipher_words": 202,
-    "holes": 15,
-    "note": "Read 15 as dict. 207r.6.27 read as S in escus. Previous review archived in f207r/earlier-review.json. Revised text awaits review."
+    "holes": 14,
+    "note": "Read arch as q. Read 15 as dict. 207r.6.27 read as S in escus. Previous review archived in f207r/earlier-review.json. Revised text awaits review."
    },
    {
     "doc": "fr15568-f207-209",
@@ -434,10 +434,10 @@
     "language": "fr",
     "summary": "Alexandre offers Lesdiguières a cavalry or infantry command or the means to make war on his own. The looped lambda in guerre and guerres helps identify rr in five further words.",
     "state": "read in part",
-    "read_share": 0.939,
-    "note": "Read 15 as dict. Read G in Alexandre on line 8. Earlier B review archived in f207v/earlier-review.json. Revised text awaits review.",
+    "read_share": 0.945,
+    "note": "Read arch as q. Read 15 as dict. Read G in Alexandre on line 8. Earlier B review archived in f207v/earlier-review.json. Revised text awaits review.",
     "cipher_words": 165,
-    "holes": 10
+    "holes": 9
    },
    {
     "doc": "fr15568-f207-209",
@@ -472,10 +472,10 @@
     "summary": "Hautefort distinguishes the kings of Navarre and France. He explains why he hesitated to report what Lesdiguières said while they were settling a quarrel.",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.924,
-    "note": "Read 15 as dict. Read G in a on line 8. Earlier B review archived in f208v/earlier-review.json. Revised text awaits review.",
+    "read_share": 0.929,
+    "note": "Read arch as q. Read 15 as dict. Read G in vous a pleu on line 8. Earlier B review archived in f208v/earlier-review.json. Revised text awaits review.",
     "cipher_words": 184,
-    "holes": 14
+    "holes": 13
    },
    {
     "doc": "fr15568-f207-209",
