@@ -1197,6 +1197,64 @@ indeed *garnison*. The latter still requires the alternative stream
 described above. Neither the preposition nor the attribution is secure.
 These trials preserve the keys, transcriptions and coverage counts.
 
+## Bayonne and the proposal to act soubz main (f. 152r)
+
+Two changes affect the sense of the closing paragraph. I read Matignon
+as saying he has spoken to inhabitants of Bayonne and will have them
+urged discreetly to oppose the work if it goes ahead. The phrase at
+H5 is crucial. The earlier *soubz peine* would imply a penalty.
+
+Run `python bayonne.py` to compare the alternatives and print all seven
+lines without spaces. With h152.jpg, r151.jpg and v151.jpg from the
+image instructions above, `python bayonne.py "$work"` writes bayonne.png.
+The top shows the whole passage. The lower three rows illustrate the
+tests below. Visual judgments are supplied to the replay.
+
+1. **H2.36** has three separate waves. Compare R12.36 in *m'ont parle*
+   and the two waves of H1.32 inside *Boucault*. Both filed streams
+   give the two-wave u at H2.36. Taking par instead gives *i'ay parle a*.
+   This is an additional occurrence outside the filed zz list of waves.py.
+   The start of H3 sits under the descender from H2. I tentatively see
+   the left corner of a diamond, as at H3.12, giving *[d]es habitans*.
+2. **H5.27** begins the only other exact occurrence of V19.2–5
+   (`6 4 7 n`) in the filed text. Compare *des mains de teles gens*.
+   Both have a plain arch at the top of the 6. Contrast the hooked p
+   at H6.25 in *plus*. The range of forms makes this a preference.
+3. **H5.31** looks like H5.5 in *trauailer*. Both are DBL in Kvant's
+   stream. With a for DBL, the two competing readings give *paina*
+   and *main a*. The latter supplies the preposition before *les en
+   faire [s]olic[i]ter*. Reading *paine* requires e here. Compare the
+   later [Académie entry for main, 1835](https://dictionnaire-academie.fr/article/A6M0111),
+   which gives the adverbial sense of *sous main* as acting in secret.
+   This is a lexical check only.
+
+### Joined reading
+
+> le roy hl m'a dict que le roy luy a parmis de bastir au Boucault qu'il |
+> pretend s'estre oprert dans ses terres i'ay parle a |
+> [d]es habitans de Bayonne que i'ay tro[u]ez en uolonte de s'o |
+> poser si ie uoy [q] ce soict a bon e[ss]ient qui y ueuile faire |
+> trauailer ie ne faudray soubz main a les en faire |
+> [s]olic[i]ter me semblant que c'est le plus doulx |
+> empeschement que l'on y puisse metre
+
+The first king is probably Navarre. Keep the modifier as filed (hl,
+Kvant ha). H1.22 and .30 follow Kvant's D9, H1.38 the long qui.
+*Parmis* probably means *permis*. The division *pretend s'estre*
+is tentative. Both streams give *oprert*. The reference to building
+at the Boucault and the words *dans ses terres* are clearer than the
+intervening claim. I cannot establish what was to be built.
+
+For H3–4 see voleurs.py. The scope of *qui* in H4 remains difficult.
+At H5 I follow Kvant's grouping of the crossed loop, epsilon and linked
+r after *trauai*, omitting the extra filed 3 at H5.9. Kvant also supplies
+both bracketed signs in H6, where the stamp obscures the start. Retain
+the literal variant *olicter* as an alternative. The last 6 in H6
+is x as in vingtz.py. Ignore the cancelled group after it. H7 has
+plain m at 2, 9 and 23, and ss at 21 as in cesser.py. This makes
+the final judgment approximately “it seems to me the gentlest way
+to hinder it.” No changes to the underlying keys or scores.
+
 ## Escalation
 
 - [x] known-keys: Tomokiyo's Matignon's Cipher-1 table applied and extended. It is a different cipher from the
