@@ -11,6 +11,8 @@ parser.add_argument('--folio', choices=['f158r', 'f158v', 'f160r', 'f160v', 'f16
 args = parser.parse_args()
 key = json.loads((folder.parent / 'key_hand1_v3.json').read_text())
 if args.proposed:
+    if args.folio == 'f158r':
+        key['P2'] = '[tout?]'
     key.update({'C2': '[f/ff?]', '15': '[dit?]'})
     key.update({'14': '[fait?]', '17': '[sieur?]', 'y': '[m?]', '*': '[roi?]',
                 '33': '[est?]', '32': '[mais?]', '◊': '[y?]'})

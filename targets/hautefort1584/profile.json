@@ -700,14 +700,9 @@
     "language": "fr",
     "read_share": 0.803,
     "state": "read in part",
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #1829 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "independent": true,
-     "note": "Replay of f158r/lines.tsv with the unchanged key_hand1_v3.json reproduces decryption.tsv exactly; French builds sentences (fr-1600-letters first); about 174 of 216 words unmarked (0.80); first lines checked against view 164 right. B: the keeper of Château-Dauphin, the name at l. 17, the company clause at ll. 24–25 and codes 14/15/17/32/33 are conjectural."
-    }
+    "cipher_words": 213,
+    "holes": 42,
+    "note": "The proposed tout at sign 6 of line 4 remains bracketed. Review of the previous version archived in f158r/earlier-review.json. Revised passage awaits review."
    },
    {
     "doc": "f158-161",

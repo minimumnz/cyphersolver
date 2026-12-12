@@ -14,11 +14,50 @@ This piece occupies 26 cipher lines on f. 158r and 11 on f. 158v. Its address to
 
 ## Difficult passages and proposed values
 
-On the recto the older transcription read the numerical pairs in ll. 4, 8 and 11 as separate figures. Grouping them gives *il [14] [P2] ce …*, *pour le [15] Quirieu* and *[15] que [12] trouvés bon*. The first supports the tentative expansion *fait*, though P2 remains open. In the next two contexts *dit* fits code 15 respectively as adjective and verb, and 12 already has the value *vous*. The two leading marks (# and a box) have unknown functions. Each is provisionally counted as one unknown word. The opening *pour ceste [fois]* is a conjectural supplement.
+On the recto the older transcription read the numerical pairs in ll. 4, 8 and 11 as separate figures. Grouping them gives *il [14] [P2] ce …*, *pour le [15] Quirieu* and *[15] que [12] trouvés bon*. The first suggests *fait* for 14 and *tout* for P2, as discussed below. In the next two contexts *dit* fits code 15 respectively as adjective and verb, and 12 already has the value *vous*. The two leading marks (# and a box) have unknown functions. Each is provisionally counted as one unknown word. The opening *pour ceste [fois]* is a conjectural supplement.
 
 The clearest words on ll. 17–19 are *parti*, *ouïr*, *mandé* and *je m’aseure*. The name after *mon [17]* reads approximately *Ruie*. The short phrase after *parti* and the verb after *mandé* need emendation. On ll. 21–25 *fourrera* is legible but its intended sense is uncertain. Code 13 could represent *sa* or *la* before *compagnie* and *dite compagnie*. The last letters in *taus seuli* are normalized to *tous seuls*. The reading *ne s’en [?done] poinct de peine* substitutes n for the t of *dote*. The writer's precise description of the company across ll. 24–25 is lost. Cotgrave’s 1611 dictionary lists *fourrer* in the sense of *fourrager*, which can mean to forage or plunder. This offers a possible sense for the boast. [Cotgrave, entries for both verbs](https://en.wikisource.org/wiki/Page:A_dictionarie_of_the_French_and_English_tongues_-_Cotgrave_-_1611.djvu/463)
 
 The figures 3 and z (2), grouped as 32, stand where *mais* gives sense three times in this piece. On f. 208v l. 14 of the other hand, Larry Beck’s French already supplies *mais* at the corresponding join in the *discours* sentence. This is a candidate expansion. On the verso, the form taken as *aimons* has an e-shaped sign for m, *scache* follows an uncertain pronoun, and *charge* is written like *charie*. [Earlier second-hand edition](beck/reading.md)
+
+## Maugiron does everything he can
+
+The gap at [158r.4, sign 6](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f164/4850,1330,1800,380/max/0/default.jpg)
+falls between the figures 14 and *ce*. Compare the small curved head,
+downstroke through a horizontal bar and closed loop rising from the
+bar on the right with [209r.10, sign 14](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f217/6580,2240,1290,345/max/0/default.jpg).
+The heads curl back much further in these two than in the other
+examples. Both continue below the bar with a short return to the right.
+
+The transcription of the first hand labels the form P2. The second
+hand's inventory calls the comparable sign [7o](f207-209/GLYPHS-hand2.md).
+[Issue 1162](https://github.com/dbourdeau/cyphersolver/issues/1162)
+reported *tout* four times under the label 40. The [209r edition](f209r/README.md)
+identified the four joined signs. Applying that reading to this first
+hand gives *il [?fait] [?tout] ce [?qu’]il peut*. Maugiron fears
+Montpensier's arrival and is doing everything he can to bring about
+the surrender of Château-Dauphin and Quirieu. The interpretation
+of 14 also has the [parallel after Servain](f160r/README.md#what-servain-said).
+
+| Second hand | Context for the sign |
+|---|---|
+| [207r.17.24](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f215/7710,4380,980,345/max/0/default.jpg) | de **tout** son parti |
+| [209r.6.20](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f217/7000,1610,1110,345/max/0/default.jpg) | discours **tout** au long |
+| [209r.10.14](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f217/6580,2240,1290,345/max/0/default.jpg) | le **tout** semble |
+| [209r.21.16](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f217/6940,4020,1140,350/max/0/default.jpg) | **tout** followed by es, with the rest of *toutesfois* conjectural |
+
+A control matters here. The [November pass](f158/read1.txt)
+also called the mark after *bon* on [158r.11](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f164/6780,2530,1600,560/max/0/default.jpg)
+P2. That mark has a tall dark stroke and a crossbar without a clear
+closed loop to its right. The current row separates a divider and T.
+The following X w L completes *qu’on* without *tout*. Keep the
+line 4 expansion provisional because the revised first-hand rows
+have only one P2. The separate figures labeled 40 stay unchanged.
+
+The [previous review](f158r/earlier-review.json) covered a gap here.
+Replacing one bracketed position by a conjecture keeps 171 of 213
+space-separated words unbracketed. The automatic French check
+accepts five of nineteen segments. A fresh review is pending.
 
 ## Reproduction and credit
 
@@ -28,8 +67,14 @@ Read the two sign files with the unchanged first-hand key, then optionally displ
 python targets/hautefort1584/f161v/replay.py --folio f158r
 python targets/hautefort1584/f161v/replay.py --folio f158v
 python targets/hautefort1584/f161v/replay.py --folio f158v --proposed
+python targets/hautefort1584/f161v/replay.py --folio f158r --proposed
+python targets/hautefort1584/f158r/tout.py
 ```
+
+Give tout.py a new directory as its only argument to download six
+details with curl and make comparison.png with Pillow. Left to right
+are 158r.4, the 158r.11 control, then the four rows of the table above. Two downloads gave slightly different JPEGs for both 158r details. The loop distinction was visible in both sets.
 
 The cipher column follows the physical lines. The French column keeps words whole, so a word crossing a line break may be printed on either row. The last n of *bien* is the first cipher sign of the verso and is counted with the recto word in the French. Plain output uses the frozen values, including period u/v and i/j. Brackets in the French and English mark editorial uncertainty. The older 20-line training transcription and the earlier blind measurements have their own provenance. These new readings were made with the interlinear writing visible.
 
-Contribution by minimumnz with OpenAI Codex using Brice Dudout’s first-hand key after Satoshi Tomokiyo. Additional AI readers independently transcribed sections from the images, after which the sign choices were reconciled. A separate AI reviewer checked both edited readings. Images consulted through Gallica and BnF IIIF. Source gallica.bnf.fr / Bibliothèque nationale de France.
+Contribution by minimumnz with OpenAI Codex using Brice Dudout’s first-hand key after Satoshi Tomokiyo. Additional AI readers independently transcribed sections from the images, after which the sign choices were reconciled. A separate AI reviewer checked both earlier readings before the P2 revision. Images consulted through Gallica and BnF IIIF. Source gallica.bnf.fr / Bibliothèque nationale de France.
