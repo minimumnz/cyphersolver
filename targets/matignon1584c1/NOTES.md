@@ -766,6 +766,74 @@ uv run --no-project --with opencv-python-headless==5.1.0.95 python qui.py "$work
 ~~~
 
 
+## 13 December 2026 · The assurance and the complaint at V24–26
+
+Try **ss** for a diamond with a descending stem crossed well
+below the diamond. The [second verso pass](retest_C/v_pass2.txt)
+labels this shape Dx at V24.11 and V25.3. Both are Dp in the filed
+stream. Reading them as ss gives *asseura* and *cesser*. These are
+two parts of a single statement, followed by a complaint.
+
+> qui m’asseura auoir escript [a] les faire | cesser. Toutefoys de
+> cela il [n]a rien este faict car | presentement ie uiens de
+> receuoir lres de Saint Suplice …
+
+Provisional sense, taking *lres* as letters following Kvant and
+supplying punctuation and accents in translation:
+
+> … who assured me he had written to put a stop to it. Yet nothing
+> had been done about it, for I have just received letters from
+> Saint-Sulpice …
+
+This follows the request to the king tentatively identified as
+Navarre and introduces the reported change from thirty to over
+six score. *Les* may refer to the actions complained of on V22.
+I cannot tell whom the king wrote to. I have not recovered a
+separate copy of the reported letters.
+
+### Comparing the shapes
+
+The new readings are local and were selected with the context
+visible. The cross below the diamond is clearer at V25.3 than at
+R14.12. Compare all nine strips before reusing a label.
+
+| Site | Trial | Additional changes or reservations |
+| --- | --- | --- |
+| V24.11 | m’asseura | plain 6 as m. The preceding long stroke supplies *qui*. |
+| V25.3 | cesser | follows *les faire* at the end of V24 |
+| H7.21 | puisse | [Kvant](contributor_tydverk/reading_f152r_words.tsv) already suggests ss in this gap. Filed D. |
+| V18.3 | possede | Kvant suggests the word. Filed ft, but the top is angular like the diamonds. Keep initial p here. |
+| R30.33 | aussi | filed dx followed by short y. Dudout already supplies the word. |
+| R09.25 | aussi mal ou pis | read 26 as inverted T for i, compare final V30. Read 28 as DBL for a and 29 as w for l, an alternative in pass two. |
+| R14.12 | essient | possible spelling in *à bon escient*. Preceding group unclear. |
+| R26.33 | open | filed dx has an open, forked head here. Exclude it. |
+| R31.4 | de rendre | pass one calls it Dx. The diamond has no comparable long stem. Keep d. |
+
+### What the other edits supply
+
+- V23.33–V24.2 still gives *ien feiz insanze*. Kvant suggests
+  *instance*. This leaves the t and the final consonant in doubt.
+- V24.16 gives a with DBL. At 28 the form has an extra horizontal
+  stroke. Try *[a]* locally after *escript*. The exact link is
+  uncertain. No claim about other long 4 signs follows.
+- V25.23 looks like three dots then a crossed 4 between the l
+  and the long return of r. Both filed readings compress this to
+  one label. Show the extra n as supplied. At 37–38 follow Kvant’s
+  *car*, where the curly g reads c and DBL reads a.
+- V26.9 is m in *presentement*. After *ie* I see one X, 7, epsilon
+  and three dots, so omit the extra 3 and 7 at 15–16. The last
+  linked pair before the diamond is compatible with oo for s,
+  also considered by pass two. Take that pass’s D at 36. This
+  joins *de* to *Saint Suplice* with no extra e.
+
+Run `python cesser.py` here for the original and proposed spans.
+With the Gallica details used in the *qui* test, run
+`python cesser.py "$work"` and inspect `cesser.png`. It shows
+V23–26, then the nine comparison strips in table order. The
+bottom row shows the dots on V25, the inverted T at the end of
+V30 and the V26 verb group. Both keys and scores are unchanged.
+
+
 ## Escalation
 
 - [x] known-keys: Tomokiyo's Matignon's Cipher-1 table applied and extended. It is a different cipher from the
