@@ -1636,7 +1636,7 @@ and positions, every [local change](texts/working_changes.tsv), the
 letters of each spaced line, and the separately aligned Comiac report.
 Use one-based indices in texts/transcription.txt. A dash in the value
 column means no output. A replacement may expand a group at one site
-and leave the other sites empty, as at R30.8–13. The 360 changes
+and leave the other sites empty, as at R30.8–13. The 361 changes
 include 51 such empty values or omissions. A question mark includes
 labels without a key entry. Spaces, apostrophes and angle quotes are
 editorial and ignored for the letter check.
@@ -1695,6 +1695,50 @@ position scored highest. For example the band starting at y=742 gave
 grayscale differences. The map was fitted on the same sheet, so
 this is a descriptive check on the physical pairing. An independent statistical
 test would require fresh data. The comparison cannot date the text.
+
+## The two readings of Y 7 e n
+
+I now propose *de les [b]ien guader tant qu’ilz pouront* at R32,
+probably “to hold them securely as long as they can.” The antecedent
+is the towns held as guarantees. Both recto passes record Y and pass
+two also suggests rho in its comment. The earlier *fien guader*
+in towns.py remains the comparison with just P4 changed in this span.
+
+Of 18 within-line occurrences of a sign followed by 7 e n, only
+R32.18 and V20.7 start with filed Y. Viktor Kvant reads the latter
+as D9 in *bien* and has a separate TRI spelling at V14.33.
+His ledger even assigns D9 to V20.3 where I take the wider fork
+as f in *face*. The disagreement matters for this comparison.
+
+Compare the upper opening at three pairs of filed Y signs on
+[151r](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f159.item)
+and [151v](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f160.item).
+At R32.18 the right tip curls back toward the left, as at V02.7
+in *Belieure*. In each 64 by 16 pixel strip in bien.py, count the
+longest run of blank columns between ink columns. Ink means at
+least one grey value below 160. The numbers are pixels.
+
+| Possible b | Gap | Nearby f | Gap |
+| --- | ---: | --- | ---: |
+| R32.18 | 18 | R33.28 *faudra* | 26 |
+| V20.7 | 13 | V20.3 *face* | 33 |
+| V02.7 | 12 | V02.15 *feict* | 23 |
+
+The within-pair order holds at 145, 175 and 190 at this height.
+The strips were chosen by eye. A shorter strip can miss one tip
+and a taller one can reach the join. At height 20 and threshold
+190 the V02 pair even reverses. These examples support trying b
+locally. They give no general cutoff for Y. No sign for r appears
+between the crossed 4 and the diamond in R32. Compare R20.35–39
+*guart* where the r is visible. I leave *guader* literal.
+
+~~~sh
+base=https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n
+curl -fsSL "$base/f159/6810,5350,1100,400/1100,/0/default.jpg" -o "$work/garde2.jpg"
+curl -fsSL "$base/f160/1520,3890,1150,220/1150,/0/default.jpg" -o "$work/bien.jpg"
+curl -fsSL "$base/f160/1580,1390,1350,220/1350,/0/default.jpg" -o "$work/bien2.jpg"
+python bien.py "$work"
+~~~
 
 ## Escalation
 

@@ -77,7 +77,9 @@ R29 e[x]acuter les comandemans de sa maieste ‹ne zlant›
 ## The towns and the demand for justice
 
 The writer sees no willingness to return the towns held as guarantees.
-Someone predicts four battles before their surrender. The pronouns
+They seem determined to hold them as long as they can. The draft
+keeps *guader* where *garder* would fit the sense. Someone predicts
+four battles before their surrender. The pronouns
 and attribution of the violence around Puymirol are uncertain. A
 threat of retaliation follows. The order of *en* and *ne* matters
 here and the draft keeps the written *en* on V07.
@@ -85,7 +87,7 @@ here and the draft keeps the written *en* on V07.
 ~~~
 R30 failir a [J] dire que i'ay recongneu aussi que ilz nule uoulo
 R31 nte de rendre les uiles de seurete ains au contraire
-R32 qu'ilz ont resolu de les ‹fien guader› tant qu'ilz pouront
+R32 qu'ilz ont resolu de les [b]ien ‹guader› tant qu'ilz pouront
 R33 et a ce que a dict ‹le pon› a quelques ungs il faudra donner quatre
 V01 batailes auant la rediction d'iceles sur l'in[s]tan
 V02 ce que [Mr] de belieure feict au leroy hl ‹as› les meurtres et brule
