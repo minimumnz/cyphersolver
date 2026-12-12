@@ -224,6 +224,93 @@ Files in `contributor_tydverk/` only (key, transcription, readings, word tables,
   valid. The README no longer names Bellièvre as addressee.
 - The target stays in progress: f. 151v and f. 152r still have no reading by the read bar.
 
+## 13 December 2026 · Comiac en Quercy on both faces of f. 151 (#2840)
+
+**R03.22–33 already spells Comiac en Quercy under the filed key.**
+The word sign `Dp` contributes the first three letters of *Quercy*.
+Reading it separately as the conjunction *que* had left the place
+split in the [marked text](texts/reading_marked.txt). The same name
+can be recovered on V23 using a distinction between two forms labelled
+`y` and Kvant's existing observation about plain 6.
+
+| Site | Filed signs | Literal | Reading proposed here |
+| --- | --- | --- | --- |
+| R03.22–33 | c 3h 8 7 4 c e n Dp f c a | comiacenquercy | Comiac en Quercy |
+| V23.19–32 | c 3h 6 7 4 c e n y z e f c a | copiaceniuercy | Comiac en Quercy |
+
+In context the recto names the castle. The verso says *se sont
+saisiz de sa maison de Comiac en Quercy* (“have seized his house at
+Comiac in Quercy”). Keep *maison* conditional on the same change
+from p to m at V23.11 as at V23.21. I leave the extra e before
+Comiac at R03.21 and the text immediately after Quercy unresolved.
+
+### A long return for q
+
+I examined every occurrence of lower-case `y` in the R and V rows
+of [Dudout's transcription](texts/transcription.txt). Four have a
+broad loop under the descending stroke, returning to the right before
+sweeping left. The others end with a short stroke or dot. V23 itself
+has both forms. Compare position 5 in *saisiz* with position 27.
+The [first verso pass](texts/v_pass1_V16-29.txt) already remarks on
+the unusual lower loop in this line.
+
+| Long form | Filed output | With looped y = q |
+| --- | --- | --- |
+| R26.34–38 | iuand | quand |
+| R33.40–45 | iuatre | quatre |
+| V14.12–15 | iuoy | quoy |
+| V23.27–32 | iuercy | Quercy |
+
+All four are followed by u, twice written X and twice z. None of
+the twelve short forms is followed by u. No other sign in these four
+words needs changing. R26 had already been read as probable *quand*.
+At V14 the larger span gives *à quoy il* and at R33 I leave the noun
+after *quatre* open. These are manual comparisons made with candidate
+words in view. The sixteen images are a check on a proposed split,
+not a held-out test.
+
+### Checks on the identification
+
+- [Kvant's V23 ledger](contributor_tydverk/reading_f151v_words.tsv)
+  explicitly suggests Comiac en Quercy for a 14-sign gap. His
+  [shape review](contributor_tydverk/relabel_checks.md) distinguishes
+  the plain 6 used for m from the roofed p. The two plain forms in
+  *maison* and *Comiac* on V23 have much the same open top. The
+  script only tries m at those two positions. It leaves other 6
+  signs alone.
+- The [Occitanie heritage inventory, IA46100374](https://inventaire.patrimoines.laregion.fr/dossier/IA46100374)
+  identifies the castle and seigneury of Comiac with the Hébrard
+  de Saint-Sulpice family. V26.38–44 and V27.1–5 give literal
+  *saintsuplice* across the line break. Kvant also identifies that
+  name at V21. Dudout's R03.47–52 plus R04.1–6 gives *ssintsuplice*,
+  so *[?saint Suplice]* is a plausible reading there. I cannot
+  establish the preceding title or the individual's identity. The
+  inventory supports the association and does not date the seizure.
+
+### Replay and crops
+
+Run `python comiac.py` here to compare the [key](key.tsv) and the
+six proposed local changes. The script checks the list of y positions
+against the transcription. Its shape calls are recorded explicitly.
+It finds the continuous place name on R03 alone before the changes
+and on R03 and V23 afterwards. To inspect the calls, use Pillow and
+the following three details. The y sign is centered in each panel of
+`ys.png`. Numbers start at one and count even the separator labels.
+
+~~~sh
+work=$(mktemp -d)
+base=https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n
+curl -fsSL "$base/f159/4824,0,4824,4400/max/0/default.jpg" -o "$work/r151.jpg"
+curl -fsSL "$base/f159/4824,3900,4824,2800/max/0/default.jpg" -o "$work/rlow.jpg"
+curl -fsSL "$base/f160/0,0,4800,6400/max/0/default.jpg" -o "$work/v151.jpg"
+python comiac.py "$work"
+~~~
+
+Source gallica.bnf.fr / BnF, Français 15568,
+[recto](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f159.item) and
+[verso](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f160.item).
+No changes to the original readings, their denominators or prior tests.
+
 ## Escalation
 
 - [x] known-keys: Tomokiyo's Matignon's Cipher-1 table applied and extended. It is a different cipher from the
