@@ -558,6 +558,80 @@ for page in 543 654 659; do
 done
 ~~~
 
+## 13 December 2026 · A long falling stroke for qui
+
+The reply on R25 contains a long stroke falling from upper left
+to a loop at lower right. Try **qui** as a single unit, distinct
+from both the compact d diamond and the curled sign for que.
+The next sign supplies l in *qu’il*. At R02, V03, V17 and V24
+the same mark stands before other letters. Those four examples
+help decide where the word sign ends.
+
+### The reply
+
+My trial for R25.6 through R26.3 is *que ie seroys tre[s] mary
+qu’il eust ceste opinion | mais* (“that I would be very sorry if
+he held that opinion, but …”). The bar marks the change of line.
+Dudout already supplies *opinion, mais* in the marked text.
+
+- At R25.18–19 I tentatively combine `6 o` as the linked pair
+  `oo` for s. Compare the thin horizontal link at R25.9. Here
+  the left end rises higher. This is the weakest part of *tres*.
+  The following plain 6 at 20 has the longer rising stem and
+  gives m in *mary*, under Kvant’s local plain-6 proposal.
+- At R25.24 the long falling sign is followed by `tt e X oo M`,
+  giving *qu’il eust* with no supplied letters.
+- At 41 the two rising slashes run through a small oval. Read the
+  strokes as SLH for n provisionally. At 42 the second pass calls
+  the sign I. Its two horizontal bars fit the capital I for m in
+  [the chart comparison](contributor_tydverk/key_comparison.tsv).
+  The next line begins *ais*. At R28.20–25 DBL as a and 6 as m
+  join the marked fragments *is mais* as *iamais*.
+
+### Inventory in the four image details
+
+Twelve of these marks are filed as D, one as o. The table gives
+the string after the local changes in [qui.py](qui.py), with
+spacing for readability. No blanket replacement of D is justified.
+R26.38, also filed as D before tt, is compact and ends *quand*.
+
+| Site | Reading | Check or limitation |
+| --- | --- | --- |
+| R02.53 | qui tiennent | joins R03 with both SLH signs as n |
+| R25.24 | qu’il eust | see above |
+| R32.1 | qu’ilz ont resolu | after *ains au contraire* |
+| V03.6 | qui ont este faictz | filed o, followed separately by 3h for o |
+| V09.21 | qu’il montera a | plain 6 as m, DBL as a. The next group resembles *cheual* but the h is uncertain. |
+| V10.14 | qui lua | Kvant suggests *qui luy*. Final vowel unexplained. |
+| V11.34 | qu’il le | next verb uncertain |
+| V17.1 | qui sont | followed by *pres de luy* |
+| V17.38 | qui le | short fragment only |
+| V24.8 | qui m’a | plain 6 as m |
+| V27.33 | qu’ilz estoient | joins V28.1–3 |
+| H1.38 | qu’il pretends | joins H2. Kvant suggests *qu’il* for DIA HSH. The final s may belong to *s’estre*. |
+| H4.31 | qui y | difficult. Kvant reads *d’y*. The image matches the long form, but the syntax needs review. |
+
+### Reproduction
+
+Run `python qui.py` here for the text checks. For the visual search,
+use the three Comiac crops and the h152 detail from the waves test.
+With the same temporary folder, run
+
+~~~sh
+uv run --no-project --with opencv-python-headless==5.1.0.95 python qui.py "$work"
+~~~
+
+The optional pass lists components by lower-right corner at three
+grey thresholds. It filters by width, aspect and correlation of ink
+coordinates. Two marks (R25 and V27) each produced two nearby
+endpoints at different thresholds, leaving 13 distinct strokes in
+the 15 reported hits. Inspect `qui.png` for the visual assignments
+and four comparison strips. The thresholds were selected while
+inspecting these pages. This can miss faint or joined marks. It
+does not provide a blind validation or a count beyond these details.
+Both contributors’ keys and scores are preserved.
+
+
 ## Escalation
 
 - [x] known-keys: Tomokiyo's Matignon's Cipher-1 table applied and extended. It is a different cipher from the
