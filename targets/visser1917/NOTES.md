@@ -308,3 +308,58 @@ The unmodified classes then give `?HIHUAHUAEET?REQ` on L6 and
 draft. They use the same images and are neither blind validation nor
 a reproduction of Houtrouw's solver. No new language-model attack was
 used. Please review the strip assignments and the damaged edges.
+
+### The extra sign after T
+
+The typewritten copy of the legation letter to Smith ends with the name
+[H. Horotwischka, M1085 roll 301 frame 2853](https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-301/M1085-301-2853.jpg).
+The name is clearer in [roll 302 frame 43](https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-302/M1085-302-0043.jpg),
+which identifies Hugo Horotwischka and dates the letter to Smith to
+23 February 1917. This date belongs to the correspondence about the case.
+
+Run `python targets/visser1917/minimumnz/signature.py` after the replay.
+Assume the 12-letter surname and leave out one of the 13 L8 groups in
+turn. For each remaining group, count the letter as supported if it
+occurs anywhere under that label on L1–7. Report unseen groups
+separately from groups with other values. Also check whether the same
+L8 label would have to carry different letters within the name. Use
+the first v3 label even where marked doubtful, then repeat with the
+revised labels. The program never takes letter values from L8.
+
+* With the earlier v3 labels, only gaps at 114 and 115 reach 10/12.
+  Gap 115 requires Z to stand for both W and S at 114 and 117.
+  Gap 114 avoids this conflict. All five earlier primary Z labels
+  (33, 40, 41, 50, 54) have proposed value S, though each has an
+  alternative label in v3. The other two letters W and K conflict
+  with the earlier values U and X for classes 4 and X.
+* With the revised groups, only gap 114 avoids both a contradiction
+  with L1–7 and an internal conflict. Ten letters have witnesses.
+  W and K have none. Dropping the doubtful sign assignments in
+  the revised training text leaves these conclusions unchanged.
+
+Thus the comparison places the surplus group at **114**, x561 on
+frame 39, before the uncertain W. It supports retaining the literal
+S in HOROTSWISCHKA. It cannot tell whether a spelling variant, copying
+error or other process produced it. The expected name informed the
+new sign choices, so the exercise is retrospective. The name remains
+a trial reading and cannot establish who composed the message.
+
+### A separate immigration file reference
+
+The [3 March cover letter, roll 301 frame 2854](https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-301/M1085-301-2854.jpg)
+gives **54244/62** at upper left. The [21 February report, frame 2855](https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-301/M1085-301-2855.jpg)
+repeats it in the opening paragraph. Local OCR gave 54244/42 on
+the second image. Both enlargements show 62. The report refers to a
+12 February telegram authorizing detention and to a 15 February
+report from Laredo with enclosures. The authorization alone cannot
+date either the detention or the message. Search also under the names
+Henry Kolbreck Visser and Angela Martinez De Courcy.
+
+The number fits the range in the [NARA guide to RG 85, Entry A1 9](https://www.archives.gov/research/immigration/ins-subject-and-policy-files).
+This is a lead for the Laredo enclosures. I have not established that
+this individual file survives or contains any copy of the cipher.
+[Swift's report, roll 301 frame 2858](https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-301/M1085-301-2858.jpg)
+refers to his reports of 22 and 24 February and expressly questions
+the validity of the document and key. [Barnes's telegram, roll 302 frame 85](https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-302/M1085-302-0085.jpg)
+concerns a key for correspondence with DeCourcy. It does not identify
+the particular strip in the photographs.
