@@ -632,6 +632,63 @@ does not provide a blind validation or a count beyond these details.
 Both contributors’ keys and scores are preserved.
 
 
+## 13 December 2026 · The towns and the audience for the prediction
+
+I propose the following partial joins immediately before *il faudra
+donner quatre batailes*. A vertical bar indicates a line break. The
+ellipsis between *le* and *a quelques ungs* keeps the speaker open.
+
+> … nule uoulo | nte de rendre les uiles de seurete, ains au contraire
+> | qu’ilz ont resolu de les […]
+> et a ce que a dict le […] a quelques ungs, il faudra donner quatre
+> | batailes auant la rediction d’iceles.
+
+The writer reports **no willingness to hand back the towns held as
+guarantees**. Then, according to what an unidentified speaker told
+**a few people**, four battles would be needed before the towns
+surrendered. This links the prediction to the towns more closely.
+It does not establish whether the writer shared the prediction.
+
+### Which signs support the joins
+
+- R30.39, the parallel strokes, gives n in *nule*. Take R31’s initial
+  three dots as n to finish *uoulonte*.
+  The preceding `que ilz` still lacks a finite verb in this reading.
+- R31.20–33 in the filed sequence is `D e e 6 w W s W X f e M e ±`.
+  I see the diamond and epsilon, then one omega, the small e, X
+  and the f-shaped r. Follow [pass two](texts/r_pass2.txt) exactly
+  here, dropping filed positions 22–24 and 27. This gives *de seurete*.
+  Use DBL at 33 for the beginning of *ains*. The discussion of the
+  towns in the letter of 10 May cited above is a parallel. The scan supplies the
+  sign count.
+- On R32, transfer the long *qui* from the preceding test. The plain
+  4 at 22 gives g under Kvant’s P4, as distinct from the crossed 4
+  at 24. This gives literal *fien guader*. A sense like *bien garder*
+  fits but would require a different initial at 18 and another r.
+  Keep it open.
+- At R33.3 and 17 try DBL for a. The second pass groups R18.9–11
+  and R33.14–16 alike as `6 3 n`, both just after *le*. Compare
+  their high joining strokes before the three dots with the
+  separated forms at R25.1–3. This may connect the speaker before
+  *la parole* to the one before *a quelques ungs*. It does not
+  decode the group. The filed R33 even has the same labels as
+  the start of *ponce* at R25.
+- R33.17–25 gives **a que l que s u n g s** in the trial. Compare
+  the curled descenders at 18 and 20 with *que* at 6. The second
+  has an open head. The first pass calls 20 Y and the second 3h.
+  I propose Q9 there, retaining the filed n at 23 and reading the
+  plain 4 at 24 as P4. Three dots and a long horizontal
+  touching the next s make the division worth checking. The second
+  pass groups 23–24 as Q. The word *quelques* depends on the new
+  Q9 call, so the audience remains provisional.
+
+Run `python towns.py` for both passes and the local changes. With
+the Comiac images run `python towns.py "$work"` for `towns.png`.
+The lower strips compare R18, R33 and R25. For the prediction
+itself run `python page_turn.py`. All positions refer to the filed
+transcription. No change to the keys or counts.
+
+
 ## Escalation
 
 - [x] known-keys: Tomokiyo's Matignon's Cipher-1 table applied and extended. It is a different cipher from the
