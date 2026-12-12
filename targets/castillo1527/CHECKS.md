@@ -2519,3 +2519,36 @@ These are versions of one 1539 voyage account. Neither spelling fits
 anywhere through 201, each phrase from 186 costs at least four edits
 on recto and three on verso. *Quinze toneladas* costs one on each,
 but still skips the visible a at 191. Leave the number unresolved.
+
+### How the report about León and Granada begins, 517–531
+
+Run `python informants.py path/to/??.txt` on the same seventeen volumes.
+With 417–573 withheld, the two faces separately give `personaseomo?os`
+and `per?onase?m??os`. Both allow *personas como los* by changing the e
+at 525 to c, or *personas e como los* by supplying c after that e.
+
+The closest parallel is [XI, PDF p. 303](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo11.pdf#page=303),
+*supo dellos y de otras personas como los queria el dicho thesorero*.
+The clause reports what someone learned from others. There *los* is
+a pronoun, whereas Castillo's *los* would introduce *dichos pueblos*.
+Salcedo uses the same construction in his [December 1526 Trujillo letter](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo01.pdf#page=197).
+He describes how Rojas learned of the presence of Christians,
+[*supo de los Indios como aquí havia Cristianos*](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo01.pdf#page=187).
+The same paragraph retells this with *supo que* and no named source.
+
+Two overlapping searches locate the alternatives. They count strings,
+including comparisons and repeated testimony. They do not estimate odds.
+
+* After *personas*, 44 hits have bare *como*. The only intervening
+  conjunctions occur in instructions on assigning land (III, PDF p. 339,
+  *y como lo hazen*) and an account of friendship (X, PDF p. 209,
+  *e como tal amigo*).
+* Within the preceding twelve tokens, search for a preterite plural or
+  singular form listed in the script or *sabiendo* immediately followed
+  by *de* or one of the listed contractions. Seven hits have bare *como*.
+  The single *e como* hit (XIII, PDF p. 400) follows *supe de cierto
+  como ...*. The second *como* starts *como difunto que hera*, after the
+  report of death. No informant is introduced by *de cierto*.
+
+These printed parallels favor *como* in context. They cannot establish
+the shape at 525. Retain the literal e and the probable reading.
