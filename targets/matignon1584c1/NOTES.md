@@ -1092,6 +1092,52 @@ and .22, and skips the disputed 3 at V18.20 and V20.37. The latter
 choice gives *repos*, with the middle vowel still uncertain. All changes
 are local to this replay. Source streams and scores are unchanged.
 
+## How much authority to let the prince take (V14.16–V17.40)
+
+Run `python prince.py` to print each local intervention. With the v151.jpg
+detail above, `python prince.py "$work"` makes prince.png for inspection.
+The two rows of comparisons are centered on the signs indicated by ticks.
+Both earlier contributors anticipate parts of this reading, including
+*doibt*, *garde*, *autorité* and *laisser*. I propose the following join
+to V18. Brackets mark especially uncertain letters or alternatives.
+
+> il me semble que le roy do[i]bt bien prendre ga |
+> rd[e] et quele a[u]ctorite il plaira a sa maieste luy laisser |
+> prendre estant ce prince tant poulc[e] au mal par ceulx |
+> qui sont pres de luy et mesmes par ce mis[e]rable [p|m]in qui le |
+> possede du tout …
+
+The sense appears to be that the king should take care how much authority
+he lets the prince assume, since those around the prince are pushing him
+toward wrongdoing, especially one person who has him entirely in his power.
+The syntax around *garde et quele* is awkward. I retain the written *et*.
+V14.30 lies under a blot. V14.23 follows pass one (rho, b). V15.42 has
+the crossed diamond of V18.3, so ss completes *laisser*. V15.10 resembles
+the 8 of *maieste* at .29, leaving literal *amctorite*. The u is an
+editorial correction. The proposed e at V15.3 and V17.29 also depends
+on context.
+
+The image shows ce followed directly by the capped sign and r of
+*prince*, agreeing with Kvant. Omit the doubtful V16.16–17 of both
+passes here. After *tant* there are two tall strokes. The second pass
+includes P before 3h, and Kvant has FF INT C3. The plus in the replay
+marks this restored p. The next group gives *poulcc* or *poulce*
+(the second pass allows c e), perhaps modern *poussé*. V17.17 follows
+pass two. The two occurrences of *par*, the x in *ceulx* and the two
+diagonals for *qui* use waves.py, vingtz.py and qui.py.
+
+**Who is singled out?** Both the main key and Kvant give literal *pin*
+at V17.35–37. Compare the small return on .35 with V16.18 (*prince*)
+and the simpler V17.26 (*mis…*). Pass two even files .35 as 6^.
+I favor p, allowing m given the faint ink. The next diagonal starts
+*qui le*, leaving just three letters. The [1584 itinerary of Marguerite
+de Valois](https://fr.wikisource.org/wiki/Itin%C3%A9raire_raisonn%C3%A9_de_Marguerite_de_Valois_en_Gascogne/Ann%C3%A9e_1584)
+reports La Hugherie's contacts with the king's secretary, the sieur du
+Pin, at Nérac. That makes him a candidate worth checking. There is no
+*du* here, and the account establishes neither Matignon's usage of the
+bare name nor the accusation. I leave the identity unresolved. No
+expansion of the alternative *min* is established either.
+
 ## Escalation
 
 - [x] known-keys: Tomokiyo's Matignon's Cipher-1 table applied and extended. It is a different cipher from the
