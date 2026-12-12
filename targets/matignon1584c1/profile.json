@@ -6,11 +6,11 @@
   {
    "id": "ff151-152",
    "read": "read in part",
-   "shelfmark": "BnF fr. 15568 ff. 151r-152r (Gallica btv1b9063927n; view = folio + 8: f. 151r = view 159 right, f. 151v = view 160 left, f. 152r = view 160 right, endorsement f. 153 = view 161). Images: Source gallica.bnf.fr / BnF",
-   "date": "1584",
+   "shelfmark": "BnF fr. 15568 ff. 151r-152r (Gallica btv1b9063927n; view = folio + 8: f. 151r = view 159 right, f. 151v = view 160 left, f. 152r = view 160 right, endorsement f. 152v = view 161 lower panel). Images: Source gallica.bnf.fr / BnF",
+   "date": "Probably June 1584 (endorsement on f. 152v, day unknown)",
    "year": 1584,
    "country": "France",
-   "route": "Jacques de Matignon (docket f. 153 'M. le mareschal de Matignon ... 1584') -> unknown",
+   "route": "Jacques de Matignon (docket f. 152v 'M. le mareschal de Matignon ... 1584') -> unknown",
    "language": "French",
    "pages": 3,
    "cleartext_in_document": "none",
@@ -305,7 +305,7 @@
     "state": "read in part",
     "language": "fr",
     "read_share": 0.541,
-    "summary": "Report from Marshal Matignon's side (1584, docket f. 153) on Huguenot moves in Guyenne: the king of Navarre's men gaining a foothold in the province and refusing to give back the towns of surety, the writer's loyalty to the king alone, La Rochefoucauld's arrival beside the king of Navarre, and the king of Navarre's claim that Henri III allowed him to build at Le Boucau, at the mouth of the Adour below Bayonne.",
+    "summary": "Report from Marshal Matignon's side (1584, docket f. 152v) on Huguenot moves in Guyenne: the king of Navarre's men gaining a foothold in the province and refusing to give back the towns of surety, the writer's loyalty to the king alone, La Rochefoucauld's arrival beside the king of Navarre, and the king of Navarre's claim that Henri III allowed him to build at Le Boucau, at the mouth of the Adour below Bayonne.",
     "reading_review": {
      "grade": "B",
      "by": "integration review of PR #709 (AI agent, for the maintainers); not a person",

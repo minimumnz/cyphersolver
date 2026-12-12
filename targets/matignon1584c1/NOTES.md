@@ -31,14 +31,14 @@ transcriptions, arbitrations, readings and reviews were made by Claude Opus 5.5 
   the same as test 2 (76.7%), so on fresh text this key reaches about three quarters of signs in sense runs. The
   shortfall is not chance: shuffled keys reach at most 35%. It comes from unvalued signs and from transcription noise
   on similar shapes.
-- Corrected: the letter of ff. 151-152 is **from** Matignon's side. The docket on f. 153 names him; the PR description
+- Corrected: the letter of ff. 151-152 is **from** Matignon's side. The docket on f. 152v names him; the PR description
   had "to".
 
 ## Document
 - BnF, Manuscrits, Français 15568 (Harlay 329 (8), 1584 April-December), ff. 151r, 151v, 152r; Gallica ark
   btv1b9063927n, view = folio + 8 (view 159 right = f. 151r, view 160 left = f. 151v, view 160 right = f. 152r,
-  view 161 = f. 153, address). Source gallica.bnf.fr / BnF.
-- Address/endorsement f. 153: "M. le mar[esch]al de Matignon … 1584" (month word doubtful, "juing"?). Writer side:
+  view 161 lower panel = f. 152v, endorsement). Source gallica.bnf.fr / BnF.
+- Endorsement f. 152v: "M. le mar[esch]al de Matignon … 1584" (probably "en juing", see docket comparison below). Writer side:
   Matignon (with Omont and Tomokiyo). f. 151r 33 cipher lines (a few interlinear glosses); f. 151v 30 lines;
   f. 152r 7 lines: 70 lines, 2 998 signs. No clear text. A contemporary decipherer glossed a few words of f. 151r ll. 1 and 3 between the lines. There is no decipherment on the neighbouring leaves (views 157-164).
 
@@ -1646,6 +1646,55 @@ They cannot measure the proportion solved. Several proposals were
 chosen with the French in view, and the checks do not validate
 translations or identify speakers. Keep the existing evaluation and
 the two earlier contributors' readings as the baselines.
+
+## Docket location and month for catalogue 2840
+
+The docket is on **f. 152v**. I read the last line as **en juing 1584**
+(June 1584). The earlier note already proposed this month with a
+question mark. I find no day in the date line. This is an endorsement,
+so the exact composition and receipt dates remain open.
+
+- [View 160](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f160.item)
+  shows 152 beside the older 196 over the seven cipher lines.
+- On [view 161](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f161.item)
+  the docket is legible in the supplied orientation. Turn the view
+  clockwise a quarter turn to read the foliation. The facing leaf
+  on the right has 153 beside 197 and a dark seal impression. The
+  docket is now sideways on the left leaf. Compare the [enlarged
+  endorsement](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f161/3540,4690,1500,950/1300,/0/default.jpg).
+- For the month compare the [nearby docket on view 162](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f162/5340,3800,900,1340/750,/0/default.jpg)
+  after a clockwise quarter turn, especially the long initial loop
+  and final descender. The preceding [letter on view 159](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f159/790,4520,3700,1310/1450,/0/default.jpg)
+  ends with a date I read as 27 June 1584. The neighboring letters
+  support the month only. I have no basis to transfer a day or a
+  recipient from either of them.
+
+### Checking that the docket side backs the cipher
+
+With Pillow, run the following to make a local comparison. The second
+crop is from the lower half of the unrotated view, on the same panel
+as the docket.
+
+~~~sh
+work=$(mktemp -d)
+base=https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n
+curl -fsSL "$base/f160/4800,0,4800,3000/max/0/default.jpg" -o "$work/h152.jpg"
+curl -fsSL "$base/f161/650,4680,2370,4160/max/0/default.jpg" -o "$work/ver.jpg"
+python docket.py "$work"
+~~~
+
+The top of docket.png shows the cipher. The lower panel shows the
+reflected verso with local contrast increased and inverted to display
+the pale traces as dark. Its shape and spacing follow the writing
+on the recto. The script uses a single affine map. It samples
+brightness relative to the local background at the dark recto ink
+positions and at six offsets along the lines (30, 60 and 90 pixels
+each way). In all seven disjoint horizontal bands the central
+position scored highest. For example the band starting at y=742 gave
+3.67 versus at most 1.51 at the comparison positions. These are
+grayscale differences. The map was fitted on the same sheet, so
+this is a descriptive check on the physical pairing. An independent statistical
+test would require fresh data. The comparison cannot date the text.
 
 ## Escalation
 

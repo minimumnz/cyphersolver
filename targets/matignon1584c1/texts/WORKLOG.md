@@ -25,3 +25,4 @@
 - Compared the q signs of quatre and possible cinq. Replayed the R19–23 request including the conditional reference to royal orders. Kept the first speaker and genaral uncertain.
 - Joined the reply on R24–30. Compared both lambda signs in comand-, the two crossed forks for que and the diamond for ss. Preserved the doubled p, deburoiet, zlant and the J-like sign.
 - Joined the working text of all 70 lines and checked 2,998 filed positions against the trial, including all 360 changes and the separate Comiac alignment. Kept earlier evaluation counts unchanged.
+- Located the Matignon endorsement on f. 152v using the rotated foliation and the reflected cipher traces. Compared the month with nearby dates and retained June 1584 as probable, day unknown.
