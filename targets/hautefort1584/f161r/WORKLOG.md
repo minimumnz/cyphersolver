@@ -3,3 +3,4 @@
 - 2026-12-13. Compared the November transcriptions with the right page of Gallica view 167 and enlarged details. Restored the masked signs and kept the interruption in clear script.
 - 2026-12-13. Compared the dispute with 208v and the interruption with 207v. Checked the proposed staff distinction on 158v and both portions of 161r. The third example is sensitive to contrast.
 - 2026-12-13. Replayed the unchanged key and recorded editorial conjectures separately. No changes to the blind test.
+- 2026-12-13. Compared numeral contexts across both hands with code_context.py. Checked the spelled-out est against 208r.12, reported the spurious 20 match and left 13 and the two z signs unexpanded. The readings and blind test are unchanged.

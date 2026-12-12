@@ -96,3 +96,54 @@ The other twelve stay at or below 37 pixels. Compare *charge* on
 158v.4. The third staff disappears at the darkest cutoff. Centres and
 thresholds were chosen after reading the text, so this illustrates
 the proposed distinction and cannot independently validate the names.
+
+## A spelled-out counterpart of code 33
+
+On [f. 161r, line 12, right](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f167.item)
+the first hand writes *tant est* letter by letter before the hook and
+barred loop transcribed `v W`. Compare [f. 208r, line 12, right](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f216.item)
+in the second hand. The same two signs follow 33 there.
+
+| Page | Left | Middle | Right |
+|---|---|---|---|
+| 161r | q 4 L K | 8 S q / | v W |
+| 208r | K G f q | 33 | v W |
+
+Each hand's frozen key gives *tant* on the left. The first gives
+*est* for the middle, starting at sign 17 including the earlier
+divider in the count. The divider after the t separates the hook.
+The second has 33 at sign 24. The comparison does not require
+expanding the hook as *qui*. It supports the existing reading of
+33 and predicts the different endings of *est-é* and *est-oit* on
+[207r.13](../f207r/lines.tsv) and [207v.19](../f207v/lines.tsv).
+Those readings were already known when the comparison was made.
+
+Run `python targets/hautefort1584/code_context.py` from the root.
+Across fourteen sign tables, ignore slash dividers and retain page
+boundaries. For every grouped two-digit number with four preceding
+single-letter decodes and two following signs, look for the same
+four letters and two sign labels in the opposite hand. Allow one
+through eight intervening single-letter signs. Use no editorial
+French. Only two matches result. The other is a warning about word
+boundaries. [209v.2](../f209v/lines.tsv) has *pour* 20 `8 S` in
+*pour nous estre*. [158r.2](../f158r/lines.tsv) has *pour* `z 8 S`
+in *pour ceste*. Replacing 20 by c would contradict its other uses.
+The comparison supplies candidate values, with the surrounding
+syntax and other occurrences needed to check them.
+
+### Two unresolved groups
+
+* The first hand has 13 twice before *compaignie* and *[dit]e
+  compagnie* on [158r.22 and 24](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f164.item).
+  The second has it once before *amitié* on [209v.4](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f218.item).
+  The existing conjectures *sa* and *bonne* cannot both be a single
+  invariant expansion. *Nostre* fits all three noun phrases
+  grammatically, but would change whose company the writer means.
+  There is no matching spelled-out context in this test. Leave 13 open.
+* The two adjacent small z shapes on [207r.5](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f215.item)
+  at signs 26–27 occur together only here in these tables. The
+  [second hand's inventory](../f207-209/GLYPHS-hand2.md) allows a
+  z shape as the second digit of 12. Grouping both as 22 would
+  permit a conjecture like *qu’ilz y [ont] portées*, but neither
+  the grouping nor the tense is independently established. The
+  program counts the existing labels and retains both signs.
