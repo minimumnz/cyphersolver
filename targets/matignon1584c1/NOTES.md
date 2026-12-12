@@ -264,8 +264,8 @@ the unusual lower loop in this line.
 All four are followed by u, twice written X and twice z. None of
 the twelve short forms is followed by u. No other sign in these four
 words needs changing. R26 had already been read as probable *quand*.
-At V14 the larger span gives *à quoy il* and at R33 I leave the noun
-after *quatre* open. These are manual comparisons made with candidate
+At V14 the larger span gives *à quoy il*. For the noun following
+*quatre* see the page turn below. These are manual comparisons made with candidate
 words in view. The sixteen images are a check on a proposed split,
 not a held-out test.
 
@@ -310,6 +310,73 @@ Source gallica.bnf.fr / BnF, Français 15568,
 [recto](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f159.item) and
 [verso](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f160.item).
 No changes to the original readings, their denominators or prior tests.
+
+## 13 December 2026 · Four battles before surrender (R33–V01)
+
+The proposed q at R33.40 lets us join two previously separated
+readings. I read the end of the recto and start of the verso as
+
+> il faudra donner quatre | batailes auant la rediction d’iceles
+
+That is, “it will take four battles before they surrender.” The
+vertical stroke here marks the turn of the leaf. The antecedent is
+probably the towns mentioned on R31. This is a prediction reported
+in the letter. I have not established who made it or whether the
+number was meant literally.
+
+### How the readings meet
+
+[Dudout's marked text](texts/reading_marked.txt) already suggests
+*faudra donner*. [Kvant's V01 ledger](contributor_tydverk/reading_f151v_words.tsv)
+gives literal `batailes` but marks that first group as a gap. It
+then accepts *auant la rediction diceles*. The following changes
+reconcile the two readings without inserting or skipping any signs.
+
+| Filed positions | Evidence | Result |
+| --- | --- | --- |
+| R33.26–33 | At 31 use D from the [second pass](texts/r_pass2.txt). The [first pass](texts/r_pass1.txt) and filed text have Dp. | il faudra |
+| R33.34–39 | Count the two parallel strokes at 37 as n, as in Kvant’s SLH. | donner |
+| R33.40–45 | Read the looped y as q. | quatre |
+| V01.1–8 | The double-barred stem at 4 gives a under Kvant’s DBL. | batailes |
+| V01.9–13 | The same form at 9 gives a again. | auant |
+| V01.14–31 | No changes. | la rediction diceles |
+
+Compare R33.31 to R33.8 in *a dict*. Both are compact diamonds.
+The word sign at R33.6 has a long curved return. The distinction
+changes `fauquera` to `faudra`. For the double strokes and barred
+stem see the [two keys compared](contributor_tydverk/key_comparison.tsv).
+The initial of V01 looks like a stem with a small open bowl, as
+expected for Dudout’s rho and Kvant’s D9 here. I preserve the single
+l in *batailes* and the i in *rediction*.
+
+The same two readings help at the castle passage. Count both pairs
+of slashes in R03.1–8 as n to get **tiennent**, as in Kvant's
+[recto reading](contributor_tydverk/reading_words.tsv). Use a for
+the barred stem at R03.48 and **saintsuplice** now agrees letter
+for letter across R03–04 and V26–27. This increases my confidence
+in the identification above without resolving the preceding title.
+I have not changed all occurrences of either sign throughout the key.
+
+### Independent context and replay
+
+In [Navarre’s 10 May 1584 letter to Henri III (2)](https://fr.wikisource.org/wiki/Recueil_des_lettres_missives_de_Henri_IV%2F1584%2F10_mai_%E2%80%95_Au_Roy%2C_mon_souverain_seigneur_%282%29)
+the discussion of Bellièvre leads to the proposed return of the
+towns held as guarantees, pay owed to the garrisons, then calls for
+justice after the violence near Puymirol. Compare R31, V02 and
+V03–04. That convergence supports the historical setting. It supplies
+neither the number of battles nor a date for this cipher.
+
+Run `python page_turn.py` here. The script checks both passes by
+counting back from the end of R33, since they divide earlier groups
+differently. It replays the proposed readings against Dudout's labels
+and verifies all 31 initial positions against Kvant's separately
+labelled V01. The result for V01 matches under both systems after
+the two changes from s to a. With the images downloaded for
+`comiac.py`, run `python page_turn.py "$work"` for `page-turn.png`.
+The top strip shows the start and end of R33, the next shows V01,
+and the three details below are R33.6, 8 and 31 in that order.
+This is a comparison after reading the material. Existing scores
+and frozen files stay unchanged.
 
 ## Escalation
 
