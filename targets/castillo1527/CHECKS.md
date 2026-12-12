@@ -2244,3 +2244,65 @@ Keep *pobló*, the earlier surname and both handwritten expansions
 provisional. The parallel supports the word order. It does not
 supply an independent reading of the two abbreviations or change
 the written vowel at 474.
+
+### Article before the cape and the boundary of the landing date
+
+[Diego de Herrera to the Crown, 22 May 1544, Somoza XI, pp. 22–24](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo11.pdf#page=25)
+describes a sixty-day wait for passage at Santo Domingo. He and Rogel
+chartered a caravel to Honduras. On p. 23 he writes *llegamos a puerto
+de cavallos en diez y seis de março*. This combines the articleless
+destination and short date construction proposed in Castillo's letter.
+Herrera uses *el flete* for that crossing and *portes y fletes* later
+on the same page for expenses more generally. The singular fits a
+specific crossing but cannot decide Castillo's six signs.
+
+The [later report of the audiencia, XII, p. 449](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo12.pdf#page=451)
+places Herrera and Rogel's disembarkation on **15 March**. Both men
+appear among the [signatories on 30 December 1545, p. 460](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo12.pdf#page=462).
+Both accounts describe the immediate notice to Maldonado. Keep arrival
+and disembarkation distinct and leave the one-day discrepancy open.
+Neither account dates the officials' crossing in 1527.
+
+For *a cabo de* itself compare [I, p. 19](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo01.pdf#page=26),
+where the destination of a measured leg is *a cabo de Roas*. Several
+other hits refer to elapsed time. Castillo himself writes *llegamos
+al cabo de honduras* in the [26 May parallel, I, p. 225](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo01.pdf#page=232).
+Can the l fit if we shorten the following place name or move the date?
+
+Run `python landing_forms.py "$sample"/??.txt` on the seventeen layout
+files. The exploratory test retains *en* followed by one to three
+alphabetic tokens, *de* and a month spelling from calendar_check.py.
+Only whitespace may separate tokens after line-end hyphen repair.
+It retains headings and even nonnumeric expressions. The 654 hits
+give 469 distinct unspaced normalized strings. No list of days is
+used. The script also prints contexts for the cape and arrival formulas.
+
+Withhold signs 1–96 and all instances of *en*, *de*, *causa*, *cabo*
+and *Honduras*. Train on accepted words wholly on each face. Fill
+45–73 with *a* or *al*, *cabo* or *cavo*, *de*, one of the four
+[commission spellings](NOTES.md#cape-name-variants-in-salcedos-commission)
+and a collected string. Require the total length only. Count one
+disagreement for each conflict with an assigned letter.
+
+| Training | Best of 182 with *a* | Best of 194 with *al* |
+| --- | ---: | ---: |
+| Initial recto | 3 | 7 |
+| Initial verso | 2 | 7 |
+| Reviewed recto | 1 | 5 |
+| Reviewed verso | 1 | 6 |
+
+In each column both b and v survive. The first selects *a cabo de
+Honduras*, the second *al cabo de Onduras*. Both select *en cinco
+de março* from [XII, p. 462](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo12.pdf#page=464).
+Both reviewed masks object at 57, s for r. Requiring the two dark
+crossings at 55 and 72 to agree adds one conflict to each minimum
+because the proposed letters are d and ç. The same winners remain.
+
+As a separate sensitivity test, leave those crossings independent
+and charge one for a missing plaintext letter at any position.
+On both reviewed masks *al cabo de Honduras* with 5 March costs
+two by omitting the l. With *a* the lowest cost under exactly one
+omission is three for 15 March, including the spelling in the
+audiencia report. The extra letter assumption matters. Neither
+reading improves on the one-conflict fit without omissions. The
+date, first *Honduras* and freight spelling remain provisional.
