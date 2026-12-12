@@ -2181,3 +2181,66 @@ A per-person obligation differs from a charter price. This comparison
 neither gives p for the sign at 202 nor rules out *son* in a different
 construction. Keep *por* probable and retain the separate 530 in
 Castillo's memorial.
+
+### The two handwritten names and an editorial heading in Somoza I–XVII
+
+The [printed body of Cereceda's letter, I, p. 463](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo01.pdf#page=470)
+has *despues poblo Francisco Fernandez*. This puts the verb before
+the name, as proposed at 460–475. The body of Castillo's
+[26 May letter, I, p. 225](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo01.pdf#page=232)
+puts *Francisco Hernandez* before *poblo*. On that page *muerte de
+Francisco Hernández* appears in the editor's heading to XLVII.
+Including this heading makes a search for a shared first name look
+much more successful. I checked all three passages on the page images.
+
+Run `python founder_frames.py "$sample"/??.txt` with the same seventeen
+layout files. As in the price search, join line-end hyphens and take
+alphabetic tokens after normalization, separately on each page. Use
+only read words wholly on one face outside 417–498 and 582–606.
+Separate tests use the initial recto transcription, the independent
+verso labels and each reviewed face. Ignore the overwritten 465.
+Neither cursive group at 466 or 592 contributes a letter.
+
+**Same surname assumption.** Score each of the 8,947 distinct
+nine-letter strings at both 467–475 and 593–601. Count disagreements
+with known letters. Both recto tests favor *hernandes* alone at
+cost one. The reviewed recto gives *hernandos* and *hernandes*.
+The first form is absent from this extraction. At 474 the
+[manuscript, PDF p. 34](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=34)
+has the double-barred stem with a looped foot, distinct from the hash
+at 600. See [the separate vowel counts](NOTES.md#independent-word-types-for-the-two-founder-spellings).
+Both verso tests tie *fernandes*, *hernandes* and *ternandes*.
+One apparent *ternandes* is an extraction error in
+[III, p. 476](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo03.pdf#page=478).
+The print breaks *fer-* from *nandes*. The code retains the raw counts.
+
+**Same intervening word assumption.** Allow the surname spellings to
+differ. Take five letters at 460–464 or eight at 584–591 in whole
+words, skip one token of any length, then take a nine-letter token.
+This gives 33,080 and 41,884 passages respectively. For each of
+1,290 tokens found in both skipped positions, add its lowest costs
+on the two sides. The program prints a representative passage per
+side for each winning token. Ties within a token use lexical order.
+This exploratory comparison was designed after inspecting the hits.
+
+| Training | All pages, lowest sum | Removing the heading of XLVII only |
+| --- | --- | --- |
+| Reviewed recto | Francisco 4 | Pedro 7 |
+| Reviewed verso | Francisco 3 | Pedro 5 |
+| Initial recto | Francisco 4 | goncalo and pedro 6 |
+| Independent verso | Francisco 4 | Pedro 5 |
+
+The revised verso alone selects Cereceda's phrase uniquely for the
+first passage. The revised recto ties it with four other occurrences.
+For the second passage every test selects the heading. Removing it
+allows [*puerta de Pedro Fernandes*, XVII, p. 49](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo17.pdf#page=51)
+to compete with *muerte de*. This is testimony about sitting at a
+door. Requiring exact agreement with all known letters before each
+skipped word leaves Francisco alone with the heading and **no shared
+word** without it in all four tests. The other headings remain in
+the sample. The test isolates one editorial contribution.
+
+Keep *pobló*, the earlier surname and both handwritten expansions
+provisional. The parallel supports the word order. It does not
+supply an independent reading of the two abbreviations or change
+the written vowel at 474.
