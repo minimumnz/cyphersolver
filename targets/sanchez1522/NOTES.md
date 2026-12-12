@@ -416,6 +416,8 @@ Closed items (moved out of Remaining gaps):
 
 ## Remaining gaps
 
+- R9607 f. 67r.28, ci fug before the distance - blocker: open-codes. The [court-copy comparison](r9610/numbers.md) supports ci = doze in R9614 and R9610, but the two adjacent groups here remain opaque.
+
 - R9610 f. 133v.1, 4, 27 and R9614 f. 210r.22, [the two sons](r9610/README.md) - blocker: open-codes. Check x versus xa on P2 and cu against other dated letters. The court copy omits the date.
 - R9653 cipher, second paragraph (f. 299v ll. 7-12) and single groups of the first, decoded, not read - blocker: no-key-material; xug, zi, tac, lud, qef, sob, ca, nu absent from Tomokiyo's table, single contexts, no decipherment bound or imaged
 - R9653 second copy (f. 300v) and R9654 (ff. 301-302, same date) - blocker: needs-physical-access; f. 300v only as faint bleed-through, R9654 not imaged on DECODE (rechecked 23 Oct 2026)
@@ -570,3 +572,10 @@ The second pass gives the same four signs twice for probable *hijo*.
 Sanuto reports the detention of a son of Simplicio Rizo and the succession
 of Marco da Molin to his father's office. The sum for the jewels remains
 unresolved. The separate trial retains 691 sure words and splits two gaps.
+
+## Numerical groups in the two June letters, 13 December 2026
+
+At R9614 209v.23, groups 10 and 17 align with *seiscientas* and
+interlined *doze* in R9613. See [the comparison](r9610/numbers.md)
+for the same pair of figures in Sanuto, the application to R9610 133r.19,
+and all five trial substitutions. The reported jewel value remains open.

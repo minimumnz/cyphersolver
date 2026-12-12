@@ -843,7 +843,7 @@
         "key matching",
         "plaintext matching"
       ],
-      "what": "Compared both R9610 passes with Sanuto and tested mo = i on 42 signs across four dispatches. Two probable hijo readings on 133v, no change to the reviewed score. See r9610/README.md."
+      "what": "Compared both R9610 passes with Sanuto and tested mo = i on 42 signs across four dispatches. Two probable hijo readings on 133v, no change to the reviewed score. See r9610/README.md. Also aligned gif and ci with R9613 lines 73–74 and tested the values on five transcripts. See r9610/numbers.md."
     }
   ],
   "outcome": {
@@ -1147,7 +1147,7 @@
           "date": "2026-12-03",
           "note": "dudout/R9614_reading.txt after the sign plates 2511 and 2511b (PR #1204, patches applied in round 5) read again as Spanish sentences: 789 sure, 269 probable, 45 probable after a label correction, 151 unresolved of 1,254 words (count_reading.py reproduced): 62.9 % sure only by the README rule (84.4 % sure + probable). Words resting on places only the AI agent looked at (69 of 78 on plate 2511, 12 of 22 on 2511b) are braced, not sure (rule #917). The relabelled y and les/le build the sentences of R9613's decipherment (682 of 789 sure words aligned equal); holes remain in most paragraphs (unresolved code groups), so grade B, read in part. dudout/R9614_text_es.md was not regenerated after the plates."
         },
-        "note": "Duplicate text of R9613 (one letter in two copies); its reading adds no new content, only a check of the transcription and the key on known plaintext."
+        "note": "Duplicate text of R9613 (one letter in two copies); its reading adds no new content, only a check of the transcription and the key on known plaintext. Trial alignment of gif and ci at 209v.23 to the contemporary copy in r9610/numbers.md."
       },
       {
         "doc": "R9640",

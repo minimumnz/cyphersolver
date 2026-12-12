@@ -57,6 +57,8 @@ places would instead make ca–cu 10–14, assuming contiguous ordering.
 Neither argument proves what Sánchez wrote. Do not transfer the procurator's
 reported 15,000 to the jewels.
 
+See [the court-copy check](numbers.md) for evidence that ci is 12 and why this still leaves cu open.
+
 ## Test of mo and limits
 
 The [R9593 legend](../R9593_signs.txt) gives mo = i. Dudout already used
@@ -83,6 +85,7 @@ the old *traher ha* would become *traheria*. At 132v.14 and 134r.3
 changing one sign does not restore the names. R9640 139r.3 and 139r.18
 remain obscure. The trial does not license changing every h sign.
 
+The trial also proposes *[?doze]* on 133r.19 from the parallel in R9614.
 Other changes in [the trial reading](reading.txt) are *[?dicho] [?Banisio]*
 at 132r.10 (pass two vic, compare the spelling with ai on 132r.2),
 *[?hizieren]* on 132v.11 (both passes have xa, so this needs the same
@@ -94,5 +97,5 @@ assumption. The supplied *de* is a restoration.
 The project counter gives 691 sure words in both versions. Splitting
 two unresolved groups raises word positions from 1,137 to 1,139
 (60.8% to 60.7% sure). Unresolved angle-bracket groups fall from 137 to
-130. Sure plus probable without daggers goes from 935 to 938. The trial
+129. Sure plus probable without daggers goes from 935 to 939. The trial
 is a supplement to the reviewed edition. No new word is graded sure.

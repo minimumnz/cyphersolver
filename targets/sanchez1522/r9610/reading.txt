@@ -1,4 +1,4 @@
-# December 2026 trial on the following inherited reading. See README.md for changes.
+# December 2026 trial on the following inherited reading. See README.md and numbers.md for changes.
 # C04 (12 Nov 2026): second pass per PREREG_lot3 §3 applied — † removed from the 33 words CONFIRMED by tools/pass2_check.py
 # against the independent blind re-transcription R9610_signs_pass2.txt (control 3/94 = 3.2 %). Log: R9610_pass2_check.txt.
 # R9610 reading, line by line (Claude Opus 5.5, 12 Nov 2026, C03), from R9610_signs.txt (frozen 50c67271…c7de) decoded with
@@ -82,7 +82,7 @@
 133r.16 {cient} <caroabos> es {ydo} por donde {fueron} el
 133r.17 {bastardo} de {Savoya†} {y} los otros dizen verna
 133r.18 el {almirante†} de Francia con {mill†} {y} {dozientas}
-133r.19 {lanças} <ci> {mil†} {gascones†} {y} <mi> {mil†} suyos que de-
+133r.19 {lanças} {doze} {mil†} {gascones†} {y} <mi> {mil†} suyos que de-
 133r.20 <nv(f|s)(r|y)obaxa(r|y)…n> {pero} «por lo que se siente en todo»
 133r.21 el camino {hasta} {Leon} no hay un hombre de guerra
 133r.22 {este} {embaxador} del Turco que aqui <pe> {a} xxv dizen

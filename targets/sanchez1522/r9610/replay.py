@@ -71,6 +71,7 @@ def reading():
     old = D / "R9610_reading_pass2.txt"
     edition = old.read_text()
     for before, after in [
+        ("<ci>", "{doze}"),
         ("<bic> <banhsio>", "{dicho} {Banisio†}"),
         ("<con iz h(d|e)(r|y) en>", "{hizieren†}"),
         ("<pid(d|e)(r|y)es>", "{pideles}"),
@@ -81,7 +82,7 @@ def reading():
         assert edition.count(before) == 1
         edition = edition.replace(before, after)
     new = HERE / "reading.txt"
-    new.write_text("# December 2026 trial on the following inherited reading. See README.md for changes.\n" + edition)
+    new.write_text("# December 2026 trial on the following inherited reading. See README.md and numbers.md for changes.\n" + edition)
     for path in (old, new):
         subprocess.run([sys.executable, D / "scripts/count_reading.py", path], check=True)
 
