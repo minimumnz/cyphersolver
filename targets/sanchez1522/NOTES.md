@@ -416,6 +416,8 @@ Closed items (moved out of Remaining gaps):
 
 ## Remaining gaps
 
+- R9647 258r.17 and 258v.23–24 - blocker: open-codes. Check the ending after lot and the words before the proposed *no moria* at full resolution. See [the calendar comparison](r9610/titles.md).
+
 - R9614 f. 210r.12, R9607 ff. 66r.1, 25 and 66v.18, R9610 133v.11 and R9647 258r.29 - blocker: open-codes. See [six exceptions to the court-copy trial](r9610/court.md). In particular check fud before pod against *en gran manera*.
 
 - R9607 f. 67r.28, ci fug before the distance - blocker: open-codes. The [court-copy comparison](r9610/numbers.md) supports ci = doze in R9614 and R9610, but the two adjacent groups here remain opaque.
@@ -589,3 +591,13 @@ June duplicate and tests them at 37 more positions. The October letter
 has four occurrences of *consultado*. The raw R9614 trial reduces
 unmapped groups from 72 to 28. The earlier counts in these notes still
 refer to the reviewed edition.
+
+## The English king and the Pope, 13 December 2026
+
+[Additional vocabulary and corrections](r9610/titles.md). R9613 line 26
+identifies hod in R9614. In R9640 139r.20 the complaining ambassador
+appears to be English. Mif gives the Pope on 139v. The October and
+November documents have substantial parallels in CSP Spain II nos.
+491 and 500 on other leaves, with different dates. The August parallel
+supports *muerte del Papa Leon* in November. No change to the original
+held-out measures.

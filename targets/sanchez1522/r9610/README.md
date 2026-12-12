@@ -63,6 +63,9 @@ The [court-copy vocabulary trial](court.md) tests 16 additional values
 against the June duplicate and four other dispatches. It keeps its
 word counts separate from those below.
 
+See also [the English king and the Pope](titles.md) for the October
+ambassador correction and the separate November reference to jewels.
+
 ## Test of mo and limits
 
 The [R9593 legend](../R9593_signs.txt) gives mo = i. Dudout already used

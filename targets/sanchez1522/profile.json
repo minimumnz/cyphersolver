@@ -854,6 +854,16 @@
         "plaintext matching"
       ],
       "what": "Tested 16 proposed code values at 44 positions against the contemporary R9613 copy and at 37 more positions across four dispatches. The separate R9614 trial leaves 28 unmapped tokens, down from 72. Six exceptions across the five texts. See r9610/court.md."
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "result": "partial",
+      "technique": [
+        "key matching",
+        "plaintext matching"
+      ],
+      "what": "Compared R9614 and R9613, October transcripts and CSP Spain II nos. 473, 491 and 500. Proposed 19 values at 48 positions, including hod for the King of England. Compared the treaty passage with August and the lotteries with Sanuto. See r9610/titles.md."
     }
   ],
   "outcome": {
@@ -977,7 +987,7 @@
         "role": "verification",
         "date": "2026-12-13",
         "source": "r9610/README.md",
-        "note": "With OpenAI Codex GPT-6, R9610 comparison with Sanuto and check against R9613. Also checked the June vocabulary across five dispatches."
+        "note": "With OpenAI Codex GPT-6, R9610 comparison with Sanuto and check against R9613. Also checked the June vocabulary across five dispatches. Also compared the titles, the London agreement and the lotteries against the calendar."
       }
     ],
     "texts": [
@@ -1170,7 +1180,7 @@
           "dudout/R9640_reading.txt",
           "dudout/R9640_text_es.md"
         ],
-        "summary": "Sánchez to Charles V: the detention of Venetian goods in England, the French ambassador's complaints and threats, the Signoria's answers, Geronimo Adorno's plan (an enterprise against France with English money) carried by Geronimo Centurion, Don Juan Manuel, the Turk and Rhodes. Uncalendared.",
+        "summary": "Sánchez to Charles V: the detention of Venetian goods in England, the complaints of the ambassador (probably English), the Signoria's answers, Geronimo Adorno's plan (an enterprise against France with English money) carried by Geronimo Centurion, Don Juan Manuel, the Turk and Rhodes. Compare the related dispatch in CSP Spain II no. 491.",
         "language": "es",
         "reading": "dudout/R9640_text_es.md",
         "translation": "dudout/R9640_en.md",
@@ -1182,7 +1192,7 @@
           "date": "2026-11-12",
           "note": "dudout/R9640_reading.txt read as Spanish sentences from a blind sign transcription decoded with key_codes.tsv unchanged: 702 sure, 158 probable, 104 probable after a label correction, 239 unresolved of 1,203 words: 58.4 % sure only by the README rule (71.5 % in the contributor's sure + probable count). Sentences build but with many holes; the English file is a summary, not a translation. 3 Dec 2026: an independent second reading of ff. 139r-139v by Fable (Anthropic API) moves 19 dagger words to probable: 702 sure, 177 probable, 85 probable after a label correction, 239 unresolved; sure only unchanged at 58.4 %, sure + probable 73.1 %. Round 5 (3 Dec 2026, Claude (AI agent) for Daniel Bourdeau): count_reading.py reproduces 702/177/85/239; no word moved to sure on Fable's reading."
         },
-        "note": "Key unchanged. No decipherment imaged on the record; not in CSP Spain 2."
+        "note": "No decipherment imaged for these leaves. The December comparison in r9610/titles.md distinguishes hod (King of England) from mif (Pope). The reviewed text is unchanged."
       },
       {
         "doc": "R9647",
@@ -1194,7 +1204,7 @@
           "dudout/R9647_reading.txt",
           "dudout/R9647_text_es.md"
         ],
-        "summary": "Sánchez to Charles V: the French party at Venice holding back letters, the Signoria's answer to Sánchez and the English ambassador (no obligation left to France, complaints of the detention of its goods), its letter to its nuncio for a universal peace. Clear date a vij de noviembre. Uncalendared.",
+        "summary": "Sánchez to Charles V: the French party at Venice holding back letters, the Signoria's answer to Sánchez and the English ambassador (no obligation left to France, complaints of the detention of its goods), a papal brief on peace and a dispute over the London agreement. Clear date a vij de noviembre. Compare the related dispatch in CSP Spain II no. 500.",
         "language": "es",
         "reading": "dudout/R9647_text_es.md",
         "translation": "dudout/R9647_en.md",
@@ -1206,7 +1216,7 @@
           "date": "2026-11-12",
           "note": "dudout/R9647_reading.txt read as Spanish sentences from a blind sign transcription decoded with key_codes.tsv unchanged: 653 sure, 157 probable, 119 probable after a label correction, 143 unresolved of 1,072 words: 60.9 % sure only by the README rule (75.6 % in the contributor's sure + probable count). Its f. 257r is the held-out portion of the failed lot-3 measure (not used to adjust anything). The English file is a summary, not a translation."
         },
-        "note": "The December 2026 supplement applies pem = mos on f. 257r. The reading review and read_share describe the November edition. No decipherment imaged on the record."
+        "note": "The December 2026 supplement applies pem = mos on f. 257r. The reading review and read_share describe the November edition. No decipherment imaged on the record. The supplementary reading in r9610/titles.md covers the lottery and the argument about the death of Pope Leo. The dates of the parallel accounts differ."
       }
     ],
     "key_file": [
