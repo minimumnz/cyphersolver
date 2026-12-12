@@ -21,3 +21,4 @@
 - Compared all three P f e groups, retaining oprert. Replayed R05–08 and checked the double negative and des places against both passes. The manuscript gives no clear count here.
 - Compared the forked que and f in R10 and joined ozeront across R10–11. Tested the two 4 signs and both readings of R10.9, leaving praguerie tentative and R09.38 open.
 - Compared three uoleurs groups and both ruyner readings. Replayed the break after ensemble a les and the return to war. Kept the negative, pronouns and ueul division open.
+- Compared the R02 crossed diamond at larger scale with H5 and R09. Proposed du Casse and apartient, checked the two later Cale forms unchanged, and joined the opening to R04.

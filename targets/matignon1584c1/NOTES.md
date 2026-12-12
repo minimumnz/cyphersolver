@@ -1404,6 +1404,82 @@ name for the *uoleurs*.
   *guerre* are excluded. These trials leave the original files
   and evaluation counts intact.
 
+## A third name reading at the opening of f. 151r
+
+I now read **du Casse et autres uoleurs qui tiennent le chasteau
+de Comiac** across R02–03. This adds manuscript evidence to the
+historical identification suggested above under Cale. The two
+later spellings remain a real difficulty. The reading is a proposal.
+
+Run `python casse.py` to replay R01.4–R04.54 and compare the name
+groups. With r151.jpg, rlow.jpg and h152.jpg above, add this larger
+detail of the [manuscript, view 159](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f159.item).
+The server returns a 1500 by 561 image for this request.
+
+~~~sh
+base=https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n
+curl -fsSL "$base/f159/7000,1150,1550,580/1550,/0/default.jpg" -o "$work/op-high.jpg"
+python casse.py "$work"
+~~~
+
+In casse.png compare the second line of the enlargement with the
+first three small panels. R02.36 has a hollow diamond with a cross
+on its lower stem. The cross is visible above the interlinear gloss.
+Compare R09.25 in *aussi*. The only other filed Q, H5.25 in *soubz*,
+has a rounded top and lacks that cross. Keep b there. With the second
+recto pass's single c after *du*, this gives the following comparison.
+
+| Site | Signs | Local reading |
+| --- | --- | --- |
+| R02, pass two | T 3 c A Q e | du ca[ss]e |
+| R18.1–6 | D X c 4 tt e | du cale |
+| R23.43–R24.2 | c 4 tt e | cale |
+
+The last two have paired stems in place of the diamond. There is
+still no reason to assign ss generally to tt. The opening reinforces
+the case for a reference to the same person without proving that all
+three groups represent one name. In [Navarre's letter of 10 May
+1584](https://fr.wikisource.org/wiki/Recueil_des_lettres_missives_de_Henri_IV/1584/10_mai_%E2%80%95_Au_Roy%2C_mon_souverain_seigneur_%282%29)
+he asks to deal with Casse himself and mentions Matignon. The earlier
+[letter printed on p. 543](https://archive.org/details/recueildeslettre01henr/page/543/mode/1up)
+also associates the Casse affair and Comiac in one dispatch. Neither
+independently verifies the allegation about who held the castle here.
+
+### Proposed join to the payment warning
+
+> … il est de fesoing qu'il plaise au [le roy] de considerer que les lo[ng]ueu |
+> rs et remises que l'on faict a la ruyne du Casse et autres uoleurs qui |
+> tiennent le chasteau de Comiac en Quercy [qui] apartient a [Mr] de Saint S |
+> uplice et autres lieulx et fortz de Rouergue [n]e tendent que a mal …
+
+The writer wants the king to consider the harm caused by delaying
+action against Casse and others described as thieves. He appears to
+distinguish who holds the castle from whom it belongs to. The scope
+of the phrase about other places in Rouergue is less clear.
+
+- R01 starts here at sign 4. Keep the literal f of *fesoing*
+  (probably *besoing*). Use the two diamonds for d from pass two.
+  The large loop at .42 has a return like R09.7 despite the oblique
+  through it. The king sign contains the article. The slash group
+  and crossed strokes after lo are uncertain. Reading n and g gives
+  *longueurs* across the break, with the twin bowls of s before a
+  separate oblique at R02.3. This is partly contextual.
+- R02.13 follows Kvant's Q9. Count one barred sign for a after
+  *faict* as in pass two. Read the diagonal pair at .29 as n,
+  comparing the same sequence of vowels and slashes in R15 *ruyner*.
+  The second pass also removes filed .33. See ruyner.py and qui.py
+  for the last eight signs.
+- R03.21 disappears in pass two. At .34 an apparent lower bowl
+  lies under the gloss, so keep qui tentative. The next waves are
+  zz in pass two. With par they supply *apartient* with one p.
+  The square and the absence of a separate .46 follow square.py.
+  Retain *Suplice* as written. The earlier Comiac and Rouergue
+  comparisons still apply.
+- R04.40 could be a filled slash group. Read .47 as n, and treat
+  the stroke at .49 before the curled que as a separator, like
+  the ones after *Suplice* and *Rouergue*. The proposed negative
+  depends on those choices. All edits are local to the replay.
+
 ## Escalation
 
 - [x] known-keys: Tomokiyo's Matignon's Cipher-1 table applied and extended. It is a different cipher from the
