@@ -14,6 +14,8 @@ December addition at 27r.4. The [June parallel](r9610/enclosure.md) supports *tr
 
 See also the [March comparisons](r9610/monza.md) for 27r.14 and 27v.10–19. The October transcript and its first readings remain in the sign file.
 
+[The Adda and the warning to Adorno](r9610/adda.md) covers 27v.4–6 and 12.
+
 ## Reading
 
 Esta noche passada de[?spache] un aposta para vuestra magestad con cartas que don Ioan me enbio del primero desta, con
@@ -38,11 +40,11 @@ con su honra podian se servira vuestra magestad, que lo hazian y harian. No [nad
 el dicho passe [..] dezir [..] que la tiene de la passada de los otros dos [..] buen testimonio de lo que dize; pero de
 donde yo supe que havian enbiado, todavia me [..]; es cierto, y que estos mienten.
 
-‖ [..] con este mesmo mensagero dos avisos a Geronimo Adorno, y le digo que no [..] todas estas [mug]s de [..] sobre si, y
+‖ [..] con este mesmo mensagero dos avisos a Geronimo Adorno, y le digo que no [?enbargante] todas estas [?palabras] deven de yr sobre si, y
 apercibidos de lo [?necessario].
 
 ‖ [..] Pregunte tambien, y dixeronme tenian cartas de Andrea Griti de [..] de dos deste, a las xvii oras, que havian
-franceses tomado Caravagio y la [?fortaleza] que los [mug]s la de [..] partido; que [..] con los franceses havian passado [..]
+franceses tomado Caravagio y la [?fortaleza] que los [mug]s la de [..] partido; que [..] con los franceses havian passado Ada [..]
 se [..] con suyos, los quales [..] en Monza. Pregunteles de la [?quantidad] de los suyos; dieronme que eran xvi mil
 [?soldados] y quatro mil [?aventureros].
 
@@ -62,6 +64,6 @@ En Venecia a v de março de DXXII.
   = *lansquenetes* (five times here, alphabetical slot between `rug` la and `pac` lo; sense only, flagged).
 - **Open groups:** `xe`, `no` (as a word), `vub`, `la` (twice: *cargo [la] vuestra magestad*, *[la] donde*),
   `lif`, `fu`, `sag`, `nif`, `ram`, `tag`, `paf` (as menda-, *mandado*?), `zom`, `fag`, `pil`, `dug`, `nad`, `mug`
-  (*palabla?* does not fit), and the provisional values for `ni`, `tem`, `nog`, `ca`, `ce`.
+  (tentative at 27v.5, unresolved at 27v.11), and the provisional values for `ni`, `tem`, `nog`, `ca`, `ce`.
 - The second half of f. 27r (ll. 26-33) and f. 27v ll. 11-13 do not build sentences: the run of open groups and
   uncertain signs is too dense.

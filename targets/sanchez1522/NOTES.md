@@ -616,3 +616,10 @@ do and nuf at 27v.19 gives *veneciano*, as at R9610 133v.2. The March
 reading now marks *mucho*, *fortaleza*, *numero* and both limits of
 the proposed range as conjectural. The passage after Caravagio still
 has gaps.
+
+### The Adda and the warning to Adorno
+
+[March 27v.4–6 and 12](r9610/adda.md). The Spanish now carries *Ada*
+after *passado* and *deven de yr sobre si* in the warning. The crossing
+point remains open. The reading marks *enbargante* and *palabras*
+as tentative.

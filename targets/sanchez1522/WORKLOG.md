@@ -9,3 +9,4 @@
 - Checked the titles in the June court copy and both October passes against CSP Spain II nos. 491 and 500. Compared November with the August phrase and no. 473. The calendar dates differ. Checked Sanuto cols. 408, 442 and 500. Tested 19 additional values and retained the uncertain lottery ending.
 - Verified the seven-group March enclosure phrase against the June court copy and checked Sanuto XXXIII col. 244 for the May distance. Replayed six lud and thirteen fug sites. Kept presente probable and ci open before the distance.
 - Compared the March veneciano with both June passes. Checked Sanuto XXXIII cols. 14 and 247 for tem and recorded the conflicting June transcription at nog. Marked the numerical range provisional. No key or benchmark change.
+- Matched Ada in the March transcript to Sanuto XXXIII cols. 9 and 12. Checked both xig groups in the warning to Adorno and the separated letter pairs. Left Rivolta out of the reading and retained two tentative words.
