@@ -396,10 +396,10 @@
     "summary": "Calignon reports the duke of Savoy’s offer to Lesdiguières and the warning sent to the king of Navarre. Hautefort assesses what he heard and the risk to France if the young prince falls.",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.923,
+    "read_share": 0.925,
     "cipher_words": 972,
-    "holes": 75,
-    "note": "207r.6.27 read as S in escus. Previous review archived in f207-209/earlier-review.json. Revised text awaits review."
+    "holes": 73,
+    "note": "Read G in Alexandre and vous a pleu. 207r.6.27 read as S in escus. Previous review archived in f207-209/earlier-review.json. Revised text awaits review."
    },
    {
     "doc": "fr15568-f207-209",
@@ -434,15 +434,10 @@
     "language": "fr",
     "summary": "Alexandre offers Lesdiguières a cavalry or infantry command or the means to make war on his own. The looped lambda in guerre and guerres helps identify rr in five further words.",
     "state": "read in part",
-    "read_share": 0.897,
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #1831 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "independent": true,
-     "note": "Page of the continuous edition (whole-letter entry, read in part, 0.922). Replay with the unchanged key_hand2.json reproduces f207v/decryption.tsv; 148 of 165 French words unmarked in the recount. The interruption after devers Monsieur de (exceptional signs of unknown extent) is open. B: graded with the whole letter; codes and the rr/c/p/t sign values are proposals."
-    }
+    "read_share": 0.903,
+    "note": "Read G in Alexandre on line 8. Earlier B review archived in f207v/earlier-review.json. Revised text awaits review.",
+    "cipher_words": 165,
+    "holes": 16
    },
    {
     "doc": "fr15568-f207-209",
@@ -482,15 +477,10 @@
     "summary": "Hautefort distinguishes the kings of Navarre and France. He explains why he hesitated to report what Lesdiguières said while they were settling a quarrel.",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.902,
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #1831 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "independent": true,
-     "note": "Page of the continuous edition (whole-letter entry, read in part, 0.922). Replay with the unchanged key_hand2.json reproduces f208v/decryption.tsv; 166 of 184 French words unmarked in the recount. The nine sign groups at l. 24 are open. B: graded with the whole letter; codes and the rr/c/p/t sign values are proposals."
-    }
+    "read_share": 0.908,
+    "note": "Read G in a on line 8. Earlier B review archived in f208v/earlier-review.json. Revised text awaits review.",
+    "cipher_words": 184,
+    "holes": 17
    },
    {
     "doc": "fr15568-f207-209",

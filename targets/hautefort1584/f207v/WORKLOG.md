@@ -1,0 +1,1 @@
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read G on line 8 after comparing the two closed forms with the full G and b inventory on 208v. Updated both languages and archived the previous review. See ../closed_g.md.

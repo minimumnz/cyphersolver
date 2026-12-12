@@ -22,7 +22,7 @@ if args.proposed:
         key.update({'33': '[est]', '7o': '[tout]', 'DD': '[quoy?]', 'hookfoot': '[c?]'})
 
     if args.folio == 'f207v':
-        key.update({'triangle-loop': '[f?]', 'closed-G': '[a?]', 'q-or-Q': '[e?]'})
+        key.update({'triangle-loop': '[f?]', 'q-or-Q': '[e?]'})
 
     if args.folio in ('f207r', 'f208r'):
         key.update({'bs': '[s/z?]', 'small-v': '[s/z?]'})
