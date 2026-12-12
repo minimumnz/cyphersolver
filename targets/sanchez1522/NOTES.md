@@ -608,3 +608,11 @@ held-out measures.
 *treslado de una carta* in R9614 209v.21–22, matched to the clerk's
 line 72. Updated the Spanish and English March readings. The original
 score refers to the October version. No change in classification.
+
+### March report from Monza
+
+[The Venetian and the numerical estimates](r9610/monza.md). Joining
+do and nuf at 27v.19 gives *veneciano*, as at R9610 133v.2. The March
+reading now marks *mucho*, *fortaleza*, *numero* and both limits of
+the proposed range as conjectural. The passage after Caravagio still
+has gaps.
