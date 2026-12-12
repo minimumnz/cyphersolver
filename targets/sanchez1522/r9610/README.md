@@ -59,6 +59,10 @@ reported 15,000 to the jewels.
 
 See [the court-copy check](numbers.md) for evidence that ci is 12 and why this still leaves cu open.
 
+The [court-copy vocabulary trial](court.md) tests 16 additional values
+against the June duplicate and four other dispatches. It keeps its
+word counts separate from those below.
+
 ## Test of mo and limits
 
 The [R9593 legend](../R9593_signs.txt) gives mo = i. Dudout already used

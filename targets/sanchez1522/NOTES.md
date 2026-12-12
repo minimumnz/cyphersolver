@@ -416,6 +416,8 @@ Closed items (moved out of Remaining gaps):
 
 ## Remaining gaps
 
+- R9614 f. 210r.12, R9607 ff. 66r.1, 25 and 66v.18, R9610 133v.11 and R9647 258r.29 - blocker: open-codes. See [six exceptions to the court-copy trial](r9610/court.md). In particular check fud before pod against *en gran manera*.
+
 - R9607 f. 67r.28, ci fug before the distance - blocker: open-codes. The [court-copy comparison](r9610/numbers.md) supports ci = doze in R9614 and R9610, but the two adjacent groups here remain opaque.
 
 - R9610 f. 133v.1, 4, 27 and R9614 f. 210r.22, [the two sons](r9610/README.md) - blocker: open-codes. Check x versus xa on P2 and cu against other dated letters. The court copy omits the date.
@@ -579,3 +581,11 @@ At R9614 209v.23, groups 10 and 17 align with *seiscientas* and
 interlined *doze* in R9613. See [the comparison](r9610/numbers.md)
 for the same pair of figures in Sanuto, the application to R9610 133r.19,
 and all five trial substitutions. The reported jewel value remains open.
+
+## Court-copy vocabulary, 13 December 2026
+
+The [alignment](r9610/court.md) proposes 16 values at 44 places in the
+June duplicate and tests them at 37 more positions. The October letter
+has four occurrences of *consultado*. The raw R9614 trial reduces
+unmapped groups from 72 to 28. The earlier counts in these notes still
+refer to the reviewed edition.

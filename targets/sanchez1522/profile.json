@@ -844,6 +844,16 @@
         "plaintext matching"
       ],
       "what": "Compared both R9610 passes with Sanuto and tested mo = i on 42 signs across four dispatches. Two probable hijo readings on 133v, no change to the reviewed score. See r9610/README.md. Also aligned gif and ci with R9613 lines 73–74 and tested the values on five transcripts. See r9610/numbers.md."
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "result": "partial",
+      "technique": [
+        "key matching",
+        "plaintext matching"
+      ],
+      "what": "Tested 16 proposed code values at 44 positions against the contemporary R9613 copy and at 37 more positions across four dispatches. The separate R9614 trial leaves 28 unmapped tokens, down from 72. Six exceptions across the five texts. See r9610/court.md."
     }
   ],
   "outcome": {
@@ -967,7 +977,7 @@
         "role": "verification",
         "date": "2026-12-13",
         "source": "r9610/README.md",
-        "note": "With OpenAI Codex GPT-6, R9610 comparison with Sanuto and check against R9613."
+        "note": "With OpenAI Codex GPT-6, R9610 comparison with Sanuto and check against R9613. Also checked the June vocabulary across five dispatches."
       }
     ],
     "texts": [
