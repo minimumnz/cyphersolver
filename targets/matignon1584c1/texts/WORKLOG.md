@@ -18,3 +18,4 @@
 - Joined V14.16–V17.40 to the warning. Compared the two strokes after tant, ss of laisser and pin/min against the image. Checked the 1584 Nérac account and kept Du Pin conjectural.
 - Compared all nine Pr sites. Tested l in voleurs and volonte, alternate par in la plus part and faictz [par] la, and two further crossed diamonds. Left the garrison attribution and the V11–12 verb open.
 - Replayed all seven lines on f. 152r. Compared H2.36 with two and three waves, and H5.27–31 with V19.2–5 and DBL. Proposed soubz main a and left oprert unresolved.
+- Compared all three P f e groups, retaining oprert. Replayed R05–08 and checked the double negative and des places against both passes. The manuscript gives no clear count here.

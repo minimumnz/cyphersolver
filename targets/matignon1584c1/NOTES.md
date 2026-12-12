@@ -1255,6 +1255,56 @@ plain m at 2, 9 and 23, and ss at 21 as in cesser.py. This makes
 the final judgment approximately “it seems to me the gentlest way
 to hinder it.” No changes to the underlying keys or scores.
 
+## The pre comparison and the warning about payment (R05–08)
+
+Run `python prendre.py` for all exact P f e groups in the filed
+transcription, and `python prendre.py "$work"` for prendre.png with
+the r151 and h152 details used above. The first row of small panels
+compares all three hits. Each has a tall stroke followed by a crossed
+descender and epsilon. Two are on the same line at H2.1 (*pretend*)
+and H2.15 (inside *oprert*). Kvant files INT IF EPS twice. The third
+is R06.30 in *prendre*. The second recto pass merges two strokes here.
+The comparison favors the first pass.
+
+The [Landes archives, section on the new mouth of the Adour](https://archives.landes.fr/loisirs-et-culture/expositions-et-publications-virtuelles/adour-deau-et-dhommes/ladour-suivre-le-fleuve)
+date the opening to 28 October 1578. This makes *qu'il pretend s'estre
+ouuert dans ses terres* an attractive interpretation for a river mouth
+in 1584. But it needs two consecutive substitutions of u for the
+well-supported p and r. Keep *oprert* unresolved. This source does
+not identify the proposed building work.
+
+### Recto context
+
+> et a leur laisser prendre pied en cest[e] prouince de sorte que ie s |
+> ay de certain que si l'on continue a les prendre [e]n payement et que |
+> le roy ne se resolue d'i [a]ueoir promptement il n'y aura senechau |
+> ce[?] ou ilz ne surpreignent des places zar ilz ne taschent …
+
+The writer warns that if the practice of taking them in payment
+continues and the king fails to act promptly, there will be no
+jurisdiction in which they do not seize places by surprise. The
+antecedent of *les* and the exact action sought from the king remain
+open. The final *zar* may mean *car*. Keep the literal z for now.
+
+- R05.11 has the crossed diamond (pass two dx). At .14 I see a
+  capped 6 leading straight into the crossed f, as in R07.21–22.
+  I omit the extra filed 3h at .15. At .32 the e is contextual.
+  At .41 the diamond matches pass one's D before *e sorte*.
+- R06.26 uses DBL for a. Both passes allow e before the slashes
+  at .37–38. The hook differs from the epsilon just before it,
+  so I bracket the vowel. Reading the slashes as n also supplies
+  *continue* at .20, *il n'y aura* at R07.34 and *ne* at R08.9.
+- R07.15 follows the second pass tentatively. The underlined 4
+  leaves *di[a]ueoir*. I have no secure expansion for it. R08.3
+  remains open at the end of the apparent jurisdiction name.
+- R08.18 uses plain P4 as g and .21 the slashes as n. This gives
+  *surpreignent* directly. At R08.23–26 the image shows diamond,
+  epsilon and one omega before the 6. Pass two gives exactly
+  *des places*. The earlier suggestion of **two** places depends
+  on an extra 3 and an unexplained final W where x would be needed.
+  Do not infer a number from this line. The replay leaves out the
+  extra filed sign locally and preserves all source streams.
+
 ## Escalation
 
 - [x] known-keys: Tomokiyo's Matignon's Cipher-1 table applied and extended. It is a different cipher from the
