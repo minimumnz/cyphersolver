@@ -431,6 +431,71 @@ curl -fsSL "$f24/4990,2510,3430,1810/max/0/default.jpg" -o "$work/plain.jpg"
 python square.py "$work"
 ~~~
 
+## 13 December 2026 · Three waves as a syllable on ff. 151–152
+
+Try **≋ = par**. Both [keys](contributor_tydverk/key_comparison.tsv)
+treat the triple wave as null. Dudout already supplies [par] in
+*particulier* in the [marked text](texts/reading_marked.txt).
+At R17 the same sign between *moy* and *lions* gives a verb.
+Together with the box check above, this gives **M.r de Belieure et
+moy parlions au roy** (“Monsieur de Bellièvre and I were speaking to
+the king”). The proposed identification of this king as Navarre
+still depends on the group after the royal sign.
+
+### All ten filed zz sites in this letter
+
+Run `python waves.py` here. The comparison varies only the waves
+between the two columns. The last column names other assumptions
+shared by both trials. The script uses the filed positions, counts
+separators, and checks that the inventory matches. The sites were
+read together and are exploratory. No independent test score follows.
+
+| Site | Null | par | Other assumptions and limits |
+| --- | --- | --- | --- |
+| R12.36 | montleetdi | montparleetdi | plain 6 as m. With R13 opening c PP, *m’ont parlé et dict*. |
+| R17.23 | moylionsau | moyparlionsau | plain 6 as m |
+| R18.18 | laoleet | laparoleet | looped Pr as l, compare R17.12. The preceding verb is open. |
+| R22.33 | plusticulier | plusparticulier | no change elsewhere |
+| V13.22 | leplus?aultque | parleplus?aultque | probable *parle plus [h]ault que de coustume*. Ink damage at the initial. V14.1 needs m in *coustume*. |
+| V16.38 | malceul | malparceul | plain 6 at 35 as m. Fragment only, ending unclear. |
+| V17.23 | mescemis | mesparcemis | plain 6 twice as m. Possible *[mes]mes par ce mis[érable]*. Surrounding text uncertain. |
+| V27.6 | ouilmemande | parouilmemande | plain 6 at 11 as m. After Saint Suplice, *par où il me mande*. The shorter reading is grammatical too. |
+| V30.35 | sonti | sonparti | compare two waves in *du* at 27 with three before ti. Kvant has WAV2 at the latter and gets uti. The earlier verb remains open. |
+| H1.16 | amisde | aparmisde | plain 6 as m. *A permis de* would require per. This is a possible extension or spelling problem. |
+
+The new verb on V13 supports a boundary after the square. A
+provisional sense is “since Monsieur’s illness, the king [of
+Navarre] speaks louder than usual.” *Monsieur* as a standalone
+title remains a hypothesis. No personal identification or date
+is assumed.
+
+### Comparison with the other manuscript
+
+In fr. 15567 f. 24 L08–09, join Kvant’s items 78–80 across the
+line break. His signs give *pasant par ceste uile* with this value.
+Compare the end of clear line 7 and start of 8. I read *passant*
+followed by a p with a long return for *par*, then *ceste ville*.
+The [filed alignment](contributor_tydverk/f24_word_alignment.tsv)
+instead gives *en ceste ville* in the clear and leaves *pasant*
+unmatched. Compare also cipher L06 after *auertir*. Dudout has
+`zz c e` where Kvant has a different segmentation. Clear line 5
+looks like *pour ce* or an abbreviation before *ce*. I leave L06
+open. Neither the opening marks nor every WAV3 label in f. 24
+can safely be assigned this value.
+
+For the image check, keep the five details from the Comiac and
+square commands above and add the right leaf of view 160. The
+small tick in each strip of `waves.png` marks the comparison site.
+The ten strips from fr. 15568 come first, then two pairs from
+fr. 15567. Source gallica.bnf.fr / BnF. No change to either key,
+the original transcriptions or the reported scores.
+
+~~~sh
+base=https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n
+curl -fsSL "$base/f160/4800,0,4800,3000/max/0/default.jpg" -o "$work/h152.jpg"
+python waves.py "$work"
+~~~
+
 ## Escalation
 
 - [x] known-keys: Tomokiyo's Matignon's Cipher-1 table applied and extended. It is a different cipher from the
