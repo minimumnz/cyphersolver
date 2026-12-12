@@ -1690,3 +1690,90 @@ do
 done
 python town_frames.py "$sample/64945.txt" "$sample/64946.txt" "$sample/64947.txt"
 ~~~
+
+## 13 December 2026 · The day without the month
+
+I now read *cinco* at 62–66 on contextual evidence. This brings
+the draft to 120/142 words. The reading is *en cinco de [?março]*.
+The evidence for the numeral does not establish a 5 March landing.
+
+**Manuscript check.** The first c still depends on the word. In the
+[Mena García plates](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+the small eye and bar at 62 resemble examples of e. The strongest
+non-self matches in the two search areas are near 115 and 441,
+both read e, at all three smoothing levels below. The extra stroke
+on the right of those examples is difficult to see at 62. I retain
+the separate label. The other c has stronger visual support through
+the closed upper loop at 65 and its counterpart at 575 in *causa*.
+The comparison below deliberately drops both letters.
+
+**Continuous text.** Withhold positions 37–96, both instances of
+*causa* and all occurrences of *en* and *de*. Train separately on
+accepted words on each face. At 60–68 both faces give `?n?in?ode`.
+The original labels force a at 65 and give no corpus hits. In the
+reviewed mask each known letter has at least two other witnesses
+on each face except d and e at 67–68 on the verso, with one each.
+
+Search every character offset within a Justiniano page, Academy
+record or Bernal Díaz volume, stripping boundaries and using the same
+normalization as the town test. Neither a list of dates nor any
+month letters enter this search. All six hits have *cinco* in the
+middle, two in volume I, three in II and one in III of Bernal Díaz.
+None occurs in the other three sources. Only one has *en* as the
+first two letters, in a description of horsemen in groups of five
+in [volume II](https://www.gutenberg.org/files/64946/64946-h/64946-h.htm).
+These are parallels for the letters, not reports of this voyage.
+
+There is a useful trap in cutting the mask short. Ending at 66
+admits nine *finco* strings in Díaz. All cross a boundary after
+*fin*, with the next word beginning *co*. None survives the d at 67.
+Ending at 67 still admits *finto* twice. With the e at 68 included
+only *cinco* survives. Omitting any of the six known letters from
+the full mask admits competitors.
+
+**How much can a sole completion tell us?** On the same face take
+every nine-position span of already read cipher words outside 60–68.
+Hide the same positions and compare the five central letters to the
+draft. Different outer letters may still give one central answer.
+
+| Mask applied to 297 overlapping controls | No hit | Multiple answers | Unique, agrees | Unique, disagrees |
+| --- | ---: | ---: | ---: | ---: |
+| Six letters given | 60 | 154 | 63 | 20 |
+| Also give the counterpart of 65 | 87 | 84 | 110 | 16 |
+
+Even nine hits from one volume can mislead. At 379 the first mask
+returns *micon* in place of *licon* within *alli con se…*. Among
+the controls with matches in at least three volumes, the six-letter
+test gives 134 ambiguous and 29 unique results, all 29 agreeing.
+This grouping was chosen after seeing the hits. The three Díaz volumes
+are one work and the draft is an imperfect reference. The corpus
+test alone would be weak evidence. The calendar comparison independently
+of the month gives only day five even with both c positions missing,
+and the longer Academy phrase in the [adjacent phrase test](#13-december-2026--adjacent-phrases-on-the-recto)
+supports the division after *cinco*. These checks share the same
+reviewed signs. I count the word on their combined evidence.
+
+Use the three text files from the preceding section, the two Justiniano
+extracts and the Academy text prepared above. The earlier draft comparison
+at 119 words is reproducible at `23689398a`. Including *cinco* changes
+the original-label exception count for accepted words from 21 to 22.
+The reviewed count remains zero.
+
+~~~sh
+python day_context.py /tmp/acts1.txt /tmp/acts2.txt /tmp/pg56452.txt "$sample/64945.txt" "$sample/64946.txt" "$sample/64947.txt"
+python calendar_check.py
+python draft_fit.py
+pdfimages -png -f 33 -l 34 mena.pdf /tmp/day
+python - <<'PY'
+from stem_scan import cv, peaks_for
+front, back = [255 - cv.rotate(cv.imread(f"/tmp/day-{i:03}.png", 0),
+                               cv.ROTATE_90_COUNTERCLOCKWISE) for i in (0, 1)]
+for sigma in (0, .8, 1.2):
+    def smooth(page):
+        return cv.GaussianBlur(page, (0, 0), sigma) if sigma else page
+    template = smooth(front)[650:689, 465:495]
+    for page, top, bottom in ((front, 570, 1410), (back, 280, 840)):
+        peaks = peaks_for(template, smooth(page)[top:bottom, 200:1020], 10)
+        print(sigma, [(v, x+200, y+top) for v, x, y in peaks[:2]])
+PY
+~~~

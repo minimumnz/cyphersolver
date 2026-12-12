@@ -495,6 +495,12 @@
       "kind": "verification",
       "what": "Compared position 71 across two recto reproductions. Both leading neighbors read r under label 13. With all read occurrences of 63 withheld, supplying r drops May from the candidate list. The month remains conjectural.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "what": "With 37–96 and both causa tokens withheld, each face gives ?n?in?ode. Continuous-text comparisons give cinco in all six hits across three volumes of one later work. The initial c is contextual. See day_context.py for false matches on control passages. Counted cinco only.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -515,7 +521,7 @@
     "provenance": "contributed",
     "key_file": "key.tsv",
     "fraction_read_unit": "words",
-    "fraction_read": 0.838028,
+    "fraction_read": 0.84507,
     "fraction_read_method": "measured",
     "fraction_read_source": "word_alignment.tsv. Each probable cipher word counts as a hole. The five clear abbreviations and two editing marks are outside the cipher count.",
     "texts": [
@@ -529,10 +535,10 @@
         "reading": "reading_es.txt",
         "translation": "translation_en.txt",
         "summary": "The voyage from Hispaniola, cost and risks of passage to Honduras, and the governor’s departure on horseback.",
-        "read_share": 0.838028,
+        "read_share": 0.84507,
         "cipher_words": 142,
-        "holes": 23,
-        "note": "Partial reading under review. The 13 December revision counts toneladas, con before harto and the contextual pobló as read and leaves the quantity and date conjectural. Of 147 body words, five are in ordinary script, two read and three conjectural. Human reading review pending.",
+        "holes": 22,
+        "note": "Partial reading under review. The 13 December revision counts toneladas, con before harto, pobló and cinco as read. The day relies on context. The month and tonnage remain conjectural. Of 147 body words, five are in ordinary script, two read and three conjectural. Human reading review pending.",
         "clear_markup": "⟨⟩",
         "reading_review": {
           "grade": "B",
