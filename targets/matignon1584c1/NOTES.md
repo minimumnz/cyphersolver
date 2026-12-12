@@ -689,6 +689,83 @@ itself run `python page_turn.py`. All positions refer to the filed
 transcription. No change to the keys or counts.
 
 
+## 13 December 2026 · Thirty to more than six score at Comiac
+
+I propose two numbers in Saint-Sulpice’s report, **trente** and
+**six vingtz**. The second is six twenties, or 120. Here is the
+trial from V27.19 to V29.8, retaining cipher spellings and line
+breaks. The letter reports what Saint-Sulpice wrote. The count
+itself is unverified.
+
+> au lien de trente qu’ilz estoi | ent ilz sont a present plus
+> de six uingtz dans | sa maison
+
+Taking *lien* as *lieu*, as in Kvant’s ledger, “Where there were
+thirty of them, there are now more than a hundred and twenty in
+his house.” The link to Comiac comes from *sa maison de Comiac en
+Quercy* on V23 and the name across V26–27. No noun such as
+“soldiers” appears in the count.
+
+### How to obtain the numbers
+
+1. The [second pass](retest_C/v_pass2.txt) gives `M R e n M e`
+   immediately before the long stroke for *qui*. The large return
+   with a loop at the left looks like R, compare R at V09.28
+   in *montera*. Using this r instead of filed Dp at V27.28
+   turns *tqueente* into *trente*. The next word is *qu’ilz*.
+2. At V28.25 the filed 3 has no separate sign between epsilon
+   and omega that I can see. Follow [Kvant’s independent sequence](contributor_tydverk/transcription_f151v.txt)
+   here. His [ledger](contributor_tydverk/reading_f151v_words.tsv)
+   leaves a nine-sign numeral open and suggests *cinquante*.
+3. For those nine signs read `W 7 6 X 7 n 4 M g3` as
+   `s i x u i n g t z`. The fourth sign is the hourglass u,
+   the seventh the plain P4 for g. Compare the crossed 4 for a
+   two signs into *dans*. Reading *six uingtz* explains the final
+   t and z, and needs no insertion inside the numeral.
+4. The [Académie’s entry for vingt](https://www.dictionnaire-academie.fr/article/A7V0606)
+   records this older construction. [Xivrey I, printed p. 291](https://archive.org/details/recueildeslettre01henr/page/291/mode/1up)
+   has *plus de six vingts prisonniers* in another context. This
+   checks the phrasing only. The prisoners there are unrelated.
+
+### A b-shaped sign with a possible value x
+
+The proposed x is filed as 6. Look for a short lower bowl attached
+to the side of the stem. On R22 the next sign, a capped 6 for p,
+provides a comparison. At V28 compare the long open stem in *plus*
+with the tighter form in *six*. The shape distinction is subtle,
+especially on V16. These seven sites were selected with the help
+of the text. Do not generalize to all 6 labels.
+
+| Position | Trial | Additional evidence or limitation |
+| --- | --- | --- |
+| R04.21 | lieulx et fortz de Rouergue | also use plain P4 for g at R04.36. Preserve the second l. |
+| R22.45 | expres | last two letters on R23, after *plus particulier et* |
+| V08.26 | deux | follows *reuenche de* |
+| V16.43 | ceulx qui sont | joins V17.1, a known long stroke |
+| V22.30 | ceulx qui se sont | same ending and another long stroke at V22.31 |
+| V28.28 | six | followed by *uingtz* |
+| H6.33 | doulx | precedes crossed-out material. Kvant already suggests this word. |
+
+V22.31 gives a **fourteenth** proposed *qui*. The original
+13-site search above missed this steep stroke. Widening the upper
+height/width ratio from 0.95 to 1.2 adds a hit near (1838, 2158)
+on v151. The correlation cutoff stays at 0.91. The change follows
+visual inspection and cannot independently confirm the reading.
+
+### Replay
+
+Run `python vingtz.py` here. With the four Gallica details used for
+the *qui* test, these commands produce `vingtz.png` and print the
+expanded component list. The left strips mark the proposed x sites.
+At right compare V27–29, V22 and R04. The assignments are local
+and leave the original scores and both keys intact.
+
+~~~sh
+python vingtz.py "$work"
+uv run --no-project --with opencv-python-headless==5.1.0.95 python qui.py "$work" --wide
+~~~
+
+
 ## Escalation
 
 - [x] known-keys: Tomokiyo's Matignon's Cipher-1 table applied and extended. It is a different cipher from the

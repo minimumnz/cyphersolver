@@ -18,7 +18,7 @@ def source(row):
     return {"R": "r151" if row == "R02" else "rlow", "V": "v151", "H": "h152"}[row[0]]
 
 
-def screen(folder):
+def screen(folder, max_aspect=.95):
     import cv2
     import numpy as np
     images = {}
@@ -30,13 +30,15 @@ def screen(folder):
             _, labels, stats, _ = cv2.connectedComponentsWithStats((a < threshold).astype("uint8"))
             for i in np.flatnonzero((stats[:, 2] > 45) & (stats[:, 2] < 125) & (stats[:, 3] < 85)):
                 x, y, w, h, _ = map(int, stats[i])
-                if not .27 < h/w < .95:
+                if not .27 < h/w < max_aspect:
                     continue
                 v, u = np.nonzero(labels[y:y+h, x:x+w] == i)
                 if np.corrcoef(u, v)[0, 1] > .91 and not any(
                         abs(x+w-X) < 20 and abs(y+h-Y) < 20 for X, Y in hits):
                     hits.append((x+w, y+h))
         print(name, sorted(hits, key=lambda t: t[1]))
+        if name == "v151" and max_aspect == 1.2:
+            assert any(abs(x-1838) < 20 and abs(y-2158) < 20 for x, y in hits)
         for r, points in SITES.items():
             if source(r) == name:
                 for i, x, y in points:
@@ -95,7 +97,7 @@ def main():
     assert span("H1", 38, 39) + span("H2", 1, 8) == "quilpretends"
     assert span("H4", 31, 32) == "quiy"
     if len(sys.argv) > 1:
-        screen(Path(sys.argv[1]))
+        screen(Path(sys.argv[1]), 1.2 if "--wide" in sys.argv[2:] else .95)
 
 
 if __name__ == "__main__":
