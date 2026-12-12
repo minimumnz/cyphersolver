@@ -46,7 +46,7 @@ def main():
             if not same:
                 diffs.append(f"{j}:{before}>{after}")
         print(n, " ".join(diffs))
-    assert (total, flagged, unchanged) == (387, 58, 51)
+    assert (total, flagged, unchanged) == (387, 58, 48)
     profile = json.loads((BASE / "profile.json").read_text())
     entry = next(t for t in profile["outcome"]["texts"] if t["reading"] == "f160v/reading_fr.txt")
     assert (len(tokens), holes) == (entry["cipher_words"], entry["holes"])

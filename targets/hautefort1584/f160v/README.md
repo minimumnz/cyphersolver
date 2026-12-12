@@ -49,6 +49,58 @@ dates his use of the particle *de* to 1590. The reading here is someone
 else’s wording, with an uncertain title and two revised sign readings.
 I leave the identification conjectural.
 
+## Which end curls inward?
+
+The previous edition transcribed 29 signs as D and seven as S. In the
+[manuscript](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/950,720,3300,3400/1500,/0/default.jpg),
+look at the return of the pen at each end of the curve. A long upper
+return can form a loop or almost touch the back of the sign, as in
+*souviens* (1.25). The lower end remains open. In *me* (1.23) the
+loop is at the foot and the upper end has only a short hook. These
+are the S and D of the existing key. The distinction can survive
+when the loop itself does not close.
+
+| Return | Line and one-based sign positions, counting dividers | Reading |
+| --- | --- | --- |
+| Upper, already S | 1.6, 1.25, 1.32, 2.6, 2.29, 3.3, 3.19 | s |
+| Upper, revised to S | 2.21, 5.6, 5.24, 6.16, 7.3, 7.7, 8.15, 9.12, 9.22, 10.5, 11.21, 12.6, 12.13, 12.22, 13.14, 13.22, 15.17 | s |
+| Lower, retained D | 1.23, 6.4, 7.9, 7.16, 10.20, 14.12, 15.3, 15.10 | m |
+| Indistinct, retained D provisionally | 3.7, 5.2, 5.15, 8.22 | m in literal output only |
+
+The most useful check is line 7. The two upper returns and two
+lower loops in sequence give *fasche semblablement*. On lines 11
+and 13 the two forms of *plus* end in an open base and a longer
+upper return. The first is faint. [Pass 2](../f160/read2.txt) already
+had S on line 11 before [arbitration](../f160/read_final.txt).
+The two occurrences of *plus* agree with one another. The upper
+loop of 12.13 gives *son Altese*, contrasting with *mon* before
+15 on line 14. Both possessives are possible French. I retain
+brackets there, and also on *ses parens* where 2.21 resembles the
+initial s of *souvent* at 2.6. The older *mes parens* would change
+whose relatives are speaking.
+
+Eleven tokens now read directly with the existing key. They are
+*escrit*, *fasche*, *semblablement*, *tasche*, *esperance*,
+*d’estre*, *bientost*, *plus* twice, *estat* and *sonder*.
+The project lexicon contains each form (testing *estre* without
+the elision) and misses the corresponding m spellings. This is
+a retrospective check of selected words. The lexicon is incomplete,
+the French was already visible and the visual classifications are
+judgments. In particular *mes* and *ses* both occur in the lexicon.
+The hand and the scope here are limited to lines 1–15 of this page.
+
+Run the following from the repository root with curl and Pillow.
+
+~~~sh
+d=$(mktemp -d)
+python targets/hautefort1584/f160v/curls.py "$d"
+~~~
+
+The script downloads nine BnF details and makes curls.png with all
+36 signs in page order, labelled only by position so a reader can
+classify them before consulting the table. Omit the directory for
+the sign inventory and word counts alone.
+
 ## From the masked passages to sentences
 
 Brice Dudout’s [second pass](../f160/read2.txt) preserves 59 marked
@@ -60,14 +112,13 @@ both passes with the image, including the writing above the signs.
 This is a retrospective reading.
 
 * Lines 1–4. Restore 3 after *du* to give *personaige*. The sign after
-  *fascho-* appears struck through. The bare key gives *oui tire*.
+  *fascho-* appears struck through. The key gives *oui tire*.
   I propose *ouï dire*. The preceding recto ends *de l’entendement*.
 * Lines 5–6. [After Savoye](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/2360,1840,1900,510/max/0/default.jpg)
-  the output *crementement* could represent *présentement*, requiring
-  p for c and s for m. The first sign also starts *cour* on line 8,
-  where c works. Restoring r O and Q D z O H q gives *il ceur emcrit*.
-  The reading *il leur escrit* uses the second hand’s l for c and
-  s for one curved sign. I treat the thin oblique at the hook as a
+  the output *cresentement* could represent *présentement*, requiring
+  p for c. The first sign also starts *cour* on line 8,
+  where c works. Restoring r O and Q S z O H q gives *il ceur escrit*.
+  The reading *il leur escrit* uses the second hand’s l for c. I treat the thin oblique at the hook as a
   divider, previously +. The pronoun’s referent is uncertain.
 * Lines 7–9. The six omitted groups give *cour et*. The following
   T X H W writes *qu’il* in full. In *qu’a me retirer* both *me*
@@ -80,12 +131,12 @@ This is a retrospective reading.
   The next eight signs give *mande en o-* and line 11 begins *-utre*.
   At the [next turn](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/950,3150,1650,330/max/0/default.jpg)
   I read a diamond-like ^ after P, where both passes used r. This
-  gives *auoint emtat de mon altese*. Read *avoint estat de son
+  gives *auoint estat de son altese*. Read *avoint estat de son
   Altese* provisionally. *Estat* could also refer to pay or standing.
-* Lines 12–15. The working output *mapendent* needs two changes
+* Lines 12–15. The working output *sapendent* needs one change
   for *s’attendent*. The [comparison of the forked signs](../f158-enclosure.md#the-word-across-lines-24-and-25)
-  suggests tt for Z. Initial s instead of m remains conjectural. The next
-  clause begins *ie mca[◊]*, probably *je scay*. Line 14 contains one
+  suggests tt for Z. The upper loop at 12.22 supplies the initial s. The next
+  clause begins *ie sca[◊]*, probably *je scay*. Line 14 contains one
   plain and one barred descender after L. Pass 2 had an extra divider
   and Q here. I read the initial curled stem as b (f, compare *fault*
   on line 11) and the figure with a horizontal top as T (q, compare
@@ -113,11 +164,11 @@ python targets/hautefort1584/f160v/check.py
 
 The check compares every line with pass 2, allowing for the two
 segmentation changes. Of 58 aligned positions previously marked with
-!, 51 keep the same label. It checks the count of 387 groups excluding
+!, 48 keep the same label. It checks the count of 387 groups excluding
 dividers and the cancellation, the literal output and the connected
-reading. Words can cross lines. **55 of 92**
+reading. Words can cross lines. **65 of 92**
 space-separated words have no brackets, including normalized accents
-and u/v or i/j. The other 37 include the gap of unknown extent.
+and u/v or i/j. The other 27 include the gap of unknown extent.
 This is a count for the passage only. The earlier review assessed the
 masked text. The automatic French reading check flags all six sentences
 (0/6 clean). The new reading awaits review.

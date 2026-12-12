@@ -366,11 +366,11 @@
     "language": "fr",
     "reading": "f160v/reading_fr.txt",
     "translation": "f160v/reading_en.txt",
-    "read_share": 0.597826,
+    "read_share": 0.706522,
     "state": "read in part",
     "cipher_words": 92,
-    "holes": 37,
-    "note": "Unmasked edition. One gap after retour of unknown extent, counted once. The previous B review applies to the masked text only, preserved in f160v/earlier-review.json."
+    "holes": 27,
+    "note": "Unmasked edition after comparing the upper and lower curls. One gap after retour of unknown extent, counted once. The previous B review applies to the masked text only, preserved in f160v/earlier-review.json."
    },
    {
     "doc": "fr15568-f207-209",
