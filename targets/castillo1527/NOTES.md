@@ -1489,6 +1489,8 @@ occurrences. The first uses `oHash`, with nine accepted
 `oHash`. Assigning one global value of *c* to either
 class would therefore alter accepted words.
 
+The [comparison of all three proposed c sites](CHECKS.md#13-december-2026--do-the-three-proposed-c-signs-form-a-group) finds that 419 and 525 are close on the publisher’s verso, but the ranking changes with the reproduction and crop size. I retain the two e labels.
+
 An independent reader compared the disputed `oHash`
 on r.11.2 with the conjunction *e* at v.12.2 using only
 the images. Both have a low loop on the left and a bar

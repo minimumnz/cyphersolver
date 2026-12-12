@@ -1575,3 +1575,61 @@ for i in 01 02 03 04; do
 done
 python freight_local.py "$sample"/0?.txt
 ~~~
+
+## 13 December 2026 · Do the three proposed c signs form a group?
+
+The readings *barco*, *Nicaragua* and *como* all require c where
+the key supplies e. The proposed exceptions at 182, 419 and 525
+do not pick one another as nearest neighbours consistently enough
+to introduce another sign class. I retain *bareo*, *niearagua*
+and *eomo* in the literal replay.
+
+I compared every occurrence of `oHash` and `kinkTwo` with five
+plain 6 signs for c as controls. This gives 24 sites on the
+[two plates, PDF pp. 33–34](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33).
+At each manually chosen centre, use the same template size for
+every site. Take the best normalized correlation across three
+scales and nearby displacements for each of the five template
+shifts in stem_scan.py. Average the five scores and then average
+both directions. Below are the best matches in each category at
+36 by 32 pixels. The two e columns use words marked read.
+
+| Site | Other proposed c | Nearest e | Nearest e on same face | Plain 6 |
+| --- | --- | --- | --- | --- |
+| 182 | 419 (.500) | 158 (.557) | 158 (.557) | 46 (.478) |
+| 419 | 525 (.511) | 115 (.593) | 441 (.532) | 46 (.436) |
+| 525 | 419 (.511) | 115 (.681) | 594 (.600) | 46 (.522) |
+
+Each site resembles an accepted e on its own face more than
+either other proposed c at all three sizes on these plates.
+At the middle size every site's closest neighbour among the
+other 23 has the same reviewed label. This checks graphic
+consistency. It cannot establish a unique plaintext value.
+
+To compare groups, leave out 468 in the tentative first surname.
+Among the remaining ten `oHash` and eight `kinkTwo` signs, form
+all 280 triples with one of the former and two of the latter.
+Rank them by mean of the three pair scores, highest first. The
+proposed triple ranks 76th, 73rd and 88th at 32 by 28, 36 by 32
+and 38 by 36 pixels. These ranks describe the selected sample.
+
+### A different result on the publisher’s verso
+
+Repeat on the same twelve verso sites in the [530 by 735 image](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png).
+At 20 by 16 and 22 by 18 pixels, **419 is closest to 525**.
+At 24 by 20 it is closer to 441 in *están* (.764 against .757).
+At all three sizes 525 ranks both 441 and 594 in the second
+surname ahead of 419. The two reproductions show the same leaf.
+The different rankings limit what can be inferred from one
+pair of crops. The scale of the pixel scores also changes between
+reproductions.
+
+Run here with Poppler, OpenCV and NumPy.
+
+~~~sh
+sample=$(mktemp -d)
+curl -fsSL https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf -o "$sample/mena.pdf"
+curl -fsSL https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png -o "$sample/verso.png"
+pdfimages -png -f 33 -l 34 "$sample/mena.pdf" "$sample/scan"
+python town_loops.py "$sample/scan-000.png" "$sample/scan-001.png" "$sample/verso.png"
+~~~
