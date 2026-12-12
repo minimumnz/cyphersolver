@@ -1102,7 +1102,7 @@ with the alignment, excluding the heading and clear abbreviations.
 
 ## 13 December 2026 · Adjacent phrases on the recto
 
-I read *con* at 74–76 in *con harto [?trabajo]*. Position 74 is
+I propose *[?con]* at 74–76 in *[?con] harto [?trabajo]*. Position 74 is
 a singleton. The c comes from the phrase, with the final two letters
 supplied by either face. Castillo's [26 May letter](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=3)
 uses the plural construction *con hartos trabajos*. The earlier
@@ -1865,4 +1865,59 @@ the twenty-sign comparison. Use the original PDFs and the publisher's
 pdfimages -f 60 -l 60 -j catalogue.pdf /tmp/cap
 pdfimages -f 33 -l 34 -png mena.pdf /tmp/plates
 python capacity_eights.py /tmp/cap-006.jpg img-1.png /tmp/plates-000.png /tmp/plates-001.png
+~~~
+
+## 13 December 2026 · Lexical test fixed before opening two new sources
+
+I published the [protocol](lexical_protocol.md) in [d199f062c](https://github.com/minimumnz/cyphersolver/commit/d199f062c5b2d0795133a33a0d8824bcef00c036)
+before downloading these lists. The four proposals and their word boundaries
+were already known. The lists use all three splits of Spanish
+[AnCora](https://github.com/UniversalDependencies/UD_Spanish-AnCora/tree/42b0cec031d661d411bb905cbaf3e508b0dfbf5b)
+and [GSD](https://github.com/UniversalDependencies/UD_Spanish-GSD/tree/de16cd88598b302a9a5dab502e10d667458072f7).
+The six downloaded files matched the Git blob IDs at those revisions.
+After normalization there are 486,689 and 372,561 eligible tokens.
+
+| Mask | AnCora | GSD | Pooled |
+| --- | --- | --- | --- |
+| `?inco` | cinco 241 | cinco 96 | cinco 337 |
+| `?inco de` | cinco 10 | cinco 5 | cinco 15 |
+| `?on` | 10 forms | 10 forms | 13 forms, including con 8,208 and son 1,143 |
+| `?on harto` | none | none | none |
+| `?oneladas` | toneladas 29 | toneladas 16 | toneladas 45 |
+| `po?lo` | pollo 4 | pollo 9 | pollo 13 |
+
+Only *cinco* and *toneladas* pass the specified lexical test. Neither
+source resolves *con*. The sole completion *pollo* makes little sense
+in the founding clause. These modern samples miss *pobló* altogether.
+
+Pooled controls use only the 116 accepted words, omitting words shorter
+than three letters from masking. Each masked position counts once per
+eligible span. The initial rows are subsets.
+
+| Search | Trials | Absent | Multiple | Unique correct | Unique wrong |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Single | 373 | 58 | 132 | 174 | 9 |
+| Single initial | 70 | 7 | 44 | 18 | 1 |
+| With next word | 316 | 204 | 21 | 85 | 6 |
+| With next word, initial | 58 | 35 | 6 | 16 | 1 |
+
+Both methods are fallible even restricting the unique answer to forms
+in both sources. This stricter subset gives 168 correct and eight wrong
+single answers, including 17 correct and one wrong initial. Both sources
+give *Fernandes* at 593 for `?ernandes` in *Hernandes*. For adjacent
+words the corresponding totals are 73 correct and two wrong, including
+14 correct and no wrong initials. Both sources give *pelos de* for
+`pe?os de` at 222 where the letter reads *pesos de*. The other error
+is modern *caballo* for normalized *cauallo*. Trials share letters and
+the sources share vocabulary. These counts do not estimate probabilities
+for particular readings. All four proposals stay bracketed.
+
+Download the three files named `es_ancora-ud-{train,dev,test}.conllu`
+and the corresponding `es_gsd` files from the linked revisions into
+one directory. From this target directory run the following to see
+every normalized candidate and all errors for each source and their union.
+
+~~~sh
+python context_check.py
+python lexical_control.py /path/to/directory
 ~~~

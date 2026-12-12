@@ -30,6 +30,8 @@ Dudout reports 288/353 matching recto letters (81.6%) on a separate transcriptio
 
 ## Checking the reading
 
+The [prospective lexical test](CHECKS.md#13-december-2026--lexical-test-fixed-before-opening-two-new-sources) supports *[?cinco]* and *[?toneladas]*. Both modern sources also agree on some wrong answers in the controls.
+
 The [13 December boundary test](CHECKS.md#13-december-2026--the-unit-before-the-price) supports reading *toneladas* at 193–201. The first letter is inferred from the word. The other eight are recoverable without the disputed passage. The number of tons, the following *[?por]* and the freight spelling remain open. The [adjacent phrase search](CHECKS.md#13-december-2026--adjacent-phrases-on-the-recto) also supports reading *con* at 74–76. Its initial c is a contextual inference. The [day comparison](CHECKS.md#13-december-2026--the-day-without-the-month) supports *cinco* at 62–66 with a contextual initial c. The month remains bracketed. Commit `23689398a` preserves the 119-word alignment. Earlier counts and training results below refer to their dated revisions. Commit `b061b0fb5` preserves the experimental 120-word alignment. The current edition brackets all four contextual proposals. The round 33 grade applies only to the earlier 27-hole text.
 
 - [Spanish reading](reading_es.txt) and [English translation](translation_en.txt) cover all 36 lines. Bracketed words are proposals. The Spanish retains several manuscript spellings. The abbreviation *nras* means *nuestras*. Ellipsis at the end marks the unfinished syntax.
