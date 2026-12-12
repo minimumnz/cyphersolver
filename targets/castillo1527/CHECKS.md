@@ -2552,3 +2552,38 @@ including comparisons and repeated testimony. They do not estimate odds.
 
 These printed parallels favor *como* in context. They cannot establish
 the shape at 525. Retain the literal e and the probable reading.
+
+### Testing all occurrences of the two disputed e signs without word breaks
+
+Run `python context_centres.py path/to/??.txt` with Somoza I–XVII as
+above. Exclude all words containing either oHash or kinkTwo from key
+training. Search overlapping windows of 7, 9, 11, 13 and 15 letters
+centred on each occurrence, treating unknowns independently. Stop
+before any word in ordinary handwriting. This excludes 468, 535 and
+594. Of the other sixteen positions, 559 has no hits. At the longest
+matching length eleven positions give only e and one (416) gives
+2,570 e, one t and one c. The remaining three are precisely the
+proposed exceptions, with an important failure at 182.
+
+| Position | Longest matching window | Middle letter |
+| --- | --- | --- |
+| 182 | `nbar?od?q` | 9 g |
+| 419 | `ciad?ni?ara?uaa` | 243 c |
+| 525 | `rsonas?omolos` | 1 c |
+
+At 419 all 7,749 eleven-letter matches already give c. Repeated
+headings and formulas count each time. At 525 the sole long hit is
+the witness in XI discussed above, so this reuses that evidence.
+All seven nine-letter matches also give c.
+
+At 182, 287 of 346 seven-letter hits give g and only 51 give c.
+All nine survivors at nine letters read *sin enbargo de* or *syn
+enbargo de* followed by *qualquier* or *qualesquier*. Checked on
+the scans at PDF pages III 28, V 147, VII 347, XIV 83, 206, 207
+and XV 6, 257, 357. Extending symmetrically to eleven loses every
+match. Instead shift the nine-letter window one place left. This
+retains the u of *un* at 177 and drops the q of the suspected quantity
+at 186. All 20 matches to `unbar?od?` give c. This last adjustment
+was made after inspecting the results. It explains why the legal
+formula wins in the centred search. Neither search resolves the
+graphic conflict with e. Retain all three probable readings.
