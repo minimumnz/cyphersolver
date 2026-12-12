@@ -83,7 +83,7 @@ if __name__ == "__main__":
     for f, n, test in [
         ("f158r", 2, "escha[p?]ee"), ("f158r", 18, "mandeau"),
         ("f160r", 6, "a[p?]ar[a?]nce"), ("f161r", 4, "la[p?]oinctement"),
-        ("f161r-end", 20, "pareilement|[a?]ux"), ("f208v", 10, "a[p?]oincter"),
+        ("f161r-end", 20, "pareilement|[a?]ux"), ("f208v", 10, "a[p]oincter"),
     ]:
         script = BASE / ("f161v" if f.startswith("f1") else "f209v") / "replay.py"
         result = subprocess.check_output([sys.executable, script, "--folio", f, "--proposed"],
