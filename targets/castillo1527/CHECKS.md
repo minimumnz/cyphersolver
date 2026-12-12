@@ -2492,3 +2492,30 @@ these printed forms. The third sign at 552 still depends on *poblados*
 for b. The shortened examples all have v there, and typesetting could
 itself account for a missing vowel. Keep the literal *gobrnador* and
 the probable expansion *gobernador* separate.
+
+### Capacity across word boundaries, 184–201
+
+Run `python capacity_prefix.py path/to/??.txt` with the seventeen Somoza
+volumes numbered 01–17 from `pdftotext -layout`. The script learns each
+face separately outside 137–277. It scans overlapping strings of letters
+within each PDF page. These counts include false joins across columns.
+
+All 22 matches to 186–192 (`q?in?ae`) give *quintae*. Compare *quinta e
+otava* (X, p. 372) and *quinta esta* (XVI, p. 374). None has the required
+preceding *de*. Try omitting each of the seven signs separately. Only
+omitting 191 gives any hits from 184 through 194. Of 631 hits through
+192 in that test, six survive the next two signs. Five give *de Quintero*
+(two in XV, p. 284 and three index joins). The sixth is *de quinze por
+manera* in a discussion of gold fineness (XV, p. 48). All fail the recto
+n at 195. With verso alone the sole survivor through 196 is an index join
+before Quintero, Pedro (IV, PDF p. 773).
+
+Calero describes a fusta as *de quinze bancos* in
+[VI, p. 78](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo06.pdf#page=80)
+and *de quinze vancos* in
+[VII, p. 49](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo07.pdf#page=51).
+These are versions of one 1539 voyage account. Neither spelling fits
+194, which gives o where both require a. Even allowing the end to fall
+anywhere through 201, each phrase from 186 costs at least four edits
+on recto and three on verso. *Quinze toneladas* costs one on each,
+but still skips the visible a at 191. Leave the number unresolved.
