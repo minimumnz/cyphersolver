@@ -5,7 +5,7 @@ In the middle of his letter of 16 March 1584, Hautefort tells Villeroy that he w
 | Cipher block | Sign labels and editorial French | Frozen-key output | Connected texts | Unbracketed words |
 |---|---|---|---|---:|
 | F. 160v, lines 16–23 (left) | [Rows](f160v-end/lines.tsv) | [Decode](f160v-end/decryption.tsv) | [French](f160v-end/reading_fr.txt) · [English](f160v-end/reading_en.txt) | 44/49 |
-| F. 161r, lines 15–26 (right) | [Rows](f161r-end/lines.tsv) | [Decode](f161r-end/decryption.tsv) | [French](f161r-end/reading_fr.txt) · [English](f161r-end/reading_en.txt) | 68/78 |
+| F. 161r, lines 15–26 (right) | [Rows](f161r-end/lines.tsv) | [Decode](f161r-end/decryption.tsv) | [French](f161r-end/reading_fr.txt) · [English](f161r-end/reading_en.txt) | 69/78 |
 
 The first word of each block starts on the preceding line. The final *co-* on the recto belongs to *[?commencé]* in the f. 161v edition and is counted there. A single bracketed name counts once. Contemporary punctuation and spacing are supplied. The sign table preserves slashes as dividers and marks cancellations. The manuscript has diacritic-like ink above some groups on the verso. Published measurements of the beginnings of both pages used a masked transcription. These endings were read with the manuscript fully visible. [Earlier f. 160v](f160/reading_en.md) · [Earlier f. 161r](f161/reading_en.md) · [Closing cipher page](f161v/README.md)
 
@@ -25,6 +25,7 @@ The official in the Saluces passage is probably **Laficte**. In the same manuscr
 
 ## Key evidence and remaining doubts
 
+- **The crossed J.** On 161r.20 the [comparison across both hands](tall_j.md) gives *aux places*, parallel to *aux fortifications* four lines earlier.
 - **The tail-shaped sign y.** On f. 161r line 17 the key gives `mes[y]ement de [y]arsei|le`. A single **m** explains both *mesmement* and *Marseile*. The same shape occurs on f. 160r line 8 in `mes[y]e`, giving *mesme*. This is distinct from the forked capital-Y label in the proposed surname *Lafitte*. [First example on f. 160r](f160r/decryption.tsv) · [Two on f. 161r](f161r-end/decryption.tsv)
 - **The curved sign C2.** The small internal curve in *forti[C2]ications* resembles the crescent inside the sign of *chi[C2]re* near the top of this leaf. With *de[C2]endu* on f. 161v this gives three words supporting an f sound. The [comparison of all three frames](crescents.md) supports single f.
 - **The star.** Both f. 160r line 5 and f. 161r line 19 have exactly `4 X * X° W Q`, *au [*] par le*. The following names are Plesis and Captain Hercule respectively. The second-hand sign map independently proposes *roi* for the star, consistent with both first-hand contexts and Duplessis’s account of his audience. The historical addressee and the expansion of the star are marked probable. The initial hook in *les raisons [qui] ont esté remonstrées* has a precedent in the second-hand *qui* sign. Other first-hand instances of the label `v` give **i**. [Second-hand sign table](f207-209/SIGN-MAP.tsv) · [Duplessis’s 20 February report](https://www.e-rara.ch/download/pdf/7613871.pdf#page=4)

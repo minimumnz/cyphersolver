@@ -16,6 +16,7 @@ if args.proposed:
     from hooks import HOOKS, VALUES
     if args.folio == 'f158r':
         key['P2'] = '[tout?]'
+    key.update({'J': '[a?]', 'x': '[p?]'})
     key.update({'c': '[l?]', 'C2': '[f?]', 'f2': '[fois?]', '15': '[dit?]'})
     key.update({'14': '[fait?]', '17': '[sieur?]', 'y': '[m?]', '*': '[roi?]',
                 '33': '[est?]', '32': '[mais?]', '◊': '[i/y]'})
@@ -42,6 +43,12 @@ with (folder.parent / args.folio / 'lines.tsv').open() as source:
         if tail:
             assert signs[tail[0]-1] == tail[1]
         for index, sign in enumerate(signs, 1):
+            # Two open right arms. The returned X on 158r.18 stays u.
+            if args.proposed and (args.folio, row['line'], index) in {
+                    ('f158r', '02', 8), ('f161r', '04', 3)}:
+                assert sign == 'X'
+                output.append('[p?]')
+                continue
             if tail == (index, sign):
                 output.append('[tt?]')
                 continue
