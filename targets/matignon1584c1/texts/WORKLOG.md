@@ -28,3 +28,4 @@
 - Located the Matignon endorsement on f. 152v using the rotated foliation and the reflected cipher traces. Compared the month with nearby dates and retained June 1584 as probable, day unknown.
 - Compared the only two filed Y 7 e n groups and three pairs of forks. Proposed [b]ien at R32.18–21. Kept guader literal and the earlier towns.py comparison intact.
 - Compared all four c??se windows with the two recto passes and the damaged join. Tried [p]eu de | de c[h][o]se, retaining both pairs of signs. The identity of the speaker remains open.
+- Compared R19.20 with the other 29 slash pairs and tested the verb ending against six parallels. Read ne po[?]oict before ruyner. Left the subject and the middle sign of the verb unresolved.

@@ -1636,7 +1636,7 @@ and positions, every [local change](texts/working_changes.tsv), the
 letters of each spaced line, and the separately aligned Comiac report.
 Use one-based indices in texts/transcription.txt. A dash in the value
 column means no output. A replacement may expand a group at one site
-and leave the other sites empty, as at R30.8–13. The 366 changes
+and leave the other sites empty, as at R30.8–13. The 369 changes
 include 52 such empty values or omissions. A question mark includes
 labels without a key entry. Spaces, apostrophes and angle quotes are
 editorial and ignored for the letter check.
@@ -1791,6 +1791,46 @@ for x in 5790 7230; do
 done
 curl -fsSL "$base/f159/6980,2510,900,200/900,/0/default.jpg" -o "$work/chose11.jpg"
 python chose.py "$work"
+~~~
+
+## The negative before ruyner on R19
+
+The narrow reading I get is **ne po[?]oict ruyner que quatre ou
+cin[q] paisans**. A possible sense is “could ruin only four or five
+peasants”. This is a limitation in the reported argument. It supplies
+no evidence that anyone counted actual victims.
+
+1. Both passes put two rising strokes before epsilon at filed
+   R19.20–21. All 29 other filed // signs already give n in the
+   working reading. Ten are followed by epsilon, including R08.9
+   and .39 after *ilz*. This is consistency within a trial. The
+   separate basis for n is Kvant’s SLH in the f.24 key. The single
+   long strokes around the next two words remain unvoiced.
+2. The two passes agree on six of the seven verb signs. The final
+   four give *oict* directly in the original key. The identical
+   four signs occur six other times. Compare especially V05.10 and
+   V06.13 in *deuoict*, where two different u signs precede them,
+   and V08.9 in *auroict*, with r before them.
+3. At R19.25 the readings P and Q give *popoict* and *poboict*.
+   Trying u gives *pouoict* (modern *pouvait*). Trying r gives
+   *poroict*, a possible conditional by analogy with *auroict*.
+   The long turn to the left below the line resembles the foot
+   of f-shaped r in V19.34 *esperer*, but the horizontal is much
+   higher and the head differs. I cannot match it to either u in
+   *deuoict*. Neither expansion enters the letter count as a known
+   value. The preceding damaged R19.19 is D in pass one and o in
+   pass two. I leave it open along with the identity of the subject.
+
+Run `python modal.py` for the counts and substitutions. To see the
+comparison on [151r](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f159.item)
+and [151v](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f160.item),
+use v151.jpg above and this detail. The lower strip in modal.png
+is enlarged by two.
+
+~~~sh
+base=https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n
+curl -fsSL "$base/f159/6690,3630,1050,220/1050,/0/default.jpg" -o "$work/pou.jpg"
+python modal.py "$work"
 ~~~
 
 ## Escalation
