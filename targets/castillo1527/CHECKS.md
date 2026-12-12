@@ -1921,3 +1921,68 @@ every normalized candidate and all errors for each source and their union.
 python context_check.py
 python lexical_control.py /path/to/directory
 ~~~
+
+### Historical prose check of four disputed letters
+
+[Protocol fixed before download](https://github.com/minimumnz/cyphersolver/commit/321ffb658).
+The two groups contain 860,646 and 258,204 normalized tokens, respectively.
+Counts include repeated material and indexes. A dash means no match.
+
+| Mask | Las Casas | Cieza and Acosta |
+|---|---|---|
+| ?inco | cinco 287, hinco 3 | cinco 69 |
+| ?inco de | cinco 3, hinco 1 | cinco 1 |
+| en ?inco | cinco 9 | cinco 1 |
+| ?on | aon 1, con 8256, don 86, non 95, pon 1, son 1352 | con 2672, don 47, jon 2, non 2, son 646 |
+| ?on harto | con 21 | son 2 |
+| ?oneladas | toneladas 1 | — |
+| po?lo | poblo 19 | poblo 5 |
+| que po?lo | — | — |
+
+Only *en cinco* and *pobló* pass the shared unique criterion in their
+respective tests. Source checks below use line numbers of the full files.
+
+* At 62, accent stripping admits *hincó de rodillas* in
+  [Las Casas II](https://www.gutenberg.org/ebooks/50351), line 2619.
+  All ten *en cinco* hits concern quantities or durations, including
+  the index entry in [Acosta II](https://www.gutenberg.org/ebooks/50430)
+  at 7728. None establishes a day of the month.
+* At 74, the groups disagree. Compare *son harto más limpios* in
+  [Cieza](https://www.gutenberg.org/ebooks/25255) at 2642 and *son harto
+  frecuentes* in [Acosta I](https://www.gutenberg.org/ebooks/70219) at
+  6354. On inspection after scoring, Las Casas II at 1914 and
+  [IV](https://www.gutenberg.org/ebooks/56283) at 9275 have *con harto
+  trabajo*. That parallel depends on extending into another uncertain word.
+* At 193, Las Casas II at 3368 has *de las toneladas*. This supplies
+  neither a second group hit nor a number for Castillo's vessel.
+* At 460, the historical result differs from modern *pollo*. Compare
+  [Las Casas V](https://www.gutenberg.org/ebooks/53131) at 7117 where
+  the subject follows *pobló*, and Acosta II at 5046 where the object
+  follows. Three of the five second-group hits are index entries
+  (7808, 7831, 8166). No match establishes the following name.
+
+| Control | Trials | Pooled zero / multiple / right / wrong | Shared unique right / wrong | Shared unique initial right / wrong |
+|---|---:|---|---|---|
+| Single | 373 | 50 / 143 / 174 / 6 | 166 / 4 | 20 / 0 |
+| Right neighbor | 316 | 154 / 31 / 127 / 4 | 79 / 1 | 15 / 1 |
+| Left neighbor | 301 | 131 / 21 / 143 / 6 | 98 / 3 | 20 / 0 |
+
+All three methods fail on accepted words. Shared single errors substitute
+*trujillo, gobernador, caballo, hernandez* at 297, 356, 396, 593.
+The first three recur with left context. Right context gives *los
+quisiese* for *nos quisiese* at 126. Even the pooled right test changes
+*setenta de* to *sesenta de* at 386. Keep all four readings probable.
+Word boundaries and the remaining letters are assumed throughout.
+
+~~~sh
+sample=$(mktemp -d)
+for id in 49298 50351 53171 56283 53131 25255 70219 50430
+do
+    curl -fsSL "https://www.gutenberg.org/cache/epub/$id/pg$id.txt" -o "$sample/$id.txt"
+done
+(cd "$sample" && sha256sum -c -) < historical.sha256
+python historical_control.py "$sample"
+~~~
+
+In each pair row the script prints the masked word first, then its
+neighbor. Under the left heading the neighbor precedes the masked word.
