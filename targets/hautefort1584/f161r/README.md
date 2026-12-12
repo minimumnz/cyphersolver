@@ -16,8 +16,10 @@ clear words. The earlier [blind reading](../f161/reading_en.md), its
 measurement and [review](earlier-review.json) stand separately.
 
 [Literal output](decryption.tsv) uses key_hand1_v3.json unchanged.
-The [French](reading_fr.txt) has 82 unbracketed words in 100 minimum
-cipher positions. The other 18 comprise 17 conjectures and one gap of
+For *la derniere fois* see the [two other double-barred signs](../fois.md).
+
+The [French](reading_fr.txt) has 83 unbracketed words in 100 minimum
+cipher positions. The other 17 comprise 16 conjectures and one gap of
 unknown length. Angle brackets mark clear script. See the [English](reading_en.txt).
 
 ## Why spare the Huguenots suspicion?

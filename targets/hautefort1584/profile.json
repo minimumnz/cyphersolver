@@ -346,12 +346,12 @@
     "language": "fr",
     "reading": "f161r/reading_fr.txt",
     "translation": "f161r/reading_en.txt",
-    "read_share": 0.82,
+    "read_share": 0.83,
     "state": "read in part",
     "note": "Earlier blind reading and review preserved separately. New edition awaits review.",
     "clear_markup": "⟨⟩",
     "cipher_words": 100,
-    "holes": 18
+    "holes": 17
    },
    {
     "doc": "f158-161",
@@ -683,10 +683,10 @@
     "translation": "f158r/reading_en.txt",
     "summary": "Maugiron fears the arrival of Montpensier. Saint-Jullin holds Quirieu. The keeper of Château-Dauphin has withdrawn.",
     "language": "fr",
-    "read_share": 0.84,
+    "read_share": 0.845,
     "state": "read in part",
     "cipher_words": 213,
-    "holes": 34,
+    "holes": 33,
     "note": "Sign 13 of line 25 corrected to 2 for n in done. The proposed tout at sign 6 of line 4 remains bracketed. Review of the previous version archived in f158r/earlier-review.json. Revised passage awaits review."
    },
    {

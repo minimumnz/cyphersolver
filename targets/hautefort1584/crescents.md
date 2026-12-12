@@ -57,9 +57,7 @@ and plain q gives t. Compare the adjacent pair in *-ctement* at
 
 The other letter has *la q|uerele* across [208v.10–11](f208v/decryption.tsv)
 in its account of the same two men. The [earlier passes](f161/read2.txt)
-and blind results remain as filed. The separate sign f2 at 2.22
-could still be *fois*. There is only one example of it in the eight
-first-hand tables. Code 15 remains provisional as well.
+and blind results remain as filed. For f2 at 2.22 see the [later comparison](fois.md). Code 15 remains provisional.
 
 ## Reproduce
 

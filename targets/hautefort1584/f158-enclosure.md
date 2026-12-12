@@ -14,7 +14,7 @@ This piece occupies 26 cipher lines on f. 158r and 11 on f. 158v. Its address to
 
 ## Difficult passages and proposed values
 
-On the recto the older transcription read the numerical pairs in ll. 4, 8 and 11 as separate figures. Grouping them gives *il [14] [P2] ce …*, *pour le [15] Quirieu* and *[15] que [12] trouvés bon*. The first suggests *fait* for 14 and *tout* for P2, as discussed below. In the next two contexts *dit* fits code 15 respectively as adjective and verb, and 12 already has the value *vous*. The two leading marks (# and a box) have unknown functions. Each is provisionally counted as one unknown word. The opening *pour ceste [fois]* is a conjectural supplement.
+On the recto the older transcription read the numerical pairs in ll. 4, 8 and 11 as separate figures. Grouping them gives *il [14] [P2] ce …*, *pour le [15] Quirieu* and *[15] que [12] trouvés bon*. The first suggests *fait* for 14 and *tout* for P2, as discussed below. In the next two contexts *dit* fits code 15 respectively as adjective and verb, and 12 already has the value *vous*. The two leading marks (# and a box) have unknown functions. Each is provisionally counted as one unknown word. The opening *pour ceste fois* has a [parallel on 161r](fois.md).
 
 The clearest words on ll. 17–19 are *parti*, *ouïr*, *mandé* and *je m’aseure*. The [steep hook](hooks.md) changes literal *Ruie* to *Ruze*, possibly François Ruzé of the Parlement of Dauphiné. The [small crescent](crescents.md) gives *clair* on line 15 and *Il* after *parti* on line 18. The verb after *mandé* needs emendation. The [comparison of the two initials](#the-initial-of-bourrera) suggests *bourrera* on line 21. Code 13 could represent *sa* or *la* before *compagnie* and *dite compagnie*. The last letters in *taus seuli* are normalized to *tous seuls*. For *done* see the [comparison of 2 and K](#the-n-in-done-on-line-25). The word at the line break is provisionally read as *nette* below.
 
@@ -44,7 +44,7 @@ of 14 also has the [parallel after Servain](f160r/README.md#what-servain-said).
 | [207r.17.24](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f215/7710,4380,980,345/max/0/default.jpg) | de **tout** son parti |
 | [209r.6.20](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f217/7000,1610,1110,345/max/0/default.jpg) | discours **tout** au long |
 | [209r.10.14](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f217/6580,2240,1290,345/max/0/default.jpg) | le **tout** semble |
-| [209r.21.16](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f217/6940,4020,1140,350/max/0/default.jpg) | **tout** followed by es, with the rest of *toutesfois* conjectural |
+| [209r.21.16](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f217/6940,4020,1140,350/max/0/default.jpg) | **tout** followed by es, then [fois](fois.md), giving conjectural *toutesfois* |
 
 A control matters here. The [November pass](f158/read1.txt)
 also called the mark after *bon* on [158r.11](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f164/6780,2530,1600,560/max/0/default.jpg)
@@ -55,7 +55,7 @@ line 4 expansion provisional because the revised first-hand rows
 have only one P2. The separate figures labeled 40 stay unchanged.
 
 The [previous review](f158r/earlier-review.json) covered a gap here.
-The conjecture *tout* stays bracketed. With the hook, crescent and *done* revisions, 179 of 213 space-separated words are unbracketed. The automatic French check accepts eight of nineteen segments. A fresh review is pending.
+The conjecture *tout* stays bracketed. Including *fois*, 180 of 213 space-separated words are unbracketed. The automatic French check accepts eight of nineteen segments. A fresh review is pending.
 
 ## The initial of bourrera
 

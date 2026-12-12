@@ -211,7 +211,7 @@ Listed at integration (27 Nov 2026) from the contributor's transcription headers
 
 - long f-shaped sign with a hooked foot (207r.24.2, 207v.6.22, 209r.8.21 and 209r.12.28) - read: c or cc; checked: image, decode, independent transcription; the four contexts give *acompaigné*, *acorda*, *occasion* and *s’accroistre*. The ordinary n in *acompaigné* has a straight stem.
 - X with a shallow terminal return (208r.24.24, 208v.3.28, 208v.10.17, 209r.3.25) - read: probable p; checked: image, decode, independent transcription; compare the 32 ordinary u/v forms and one overwritten form in the [recto census](f209r/x-controls.tsv).
-- f. 209r ll. 21 and 24 - read: conjectural *toutesfois* and one unread noun after *de ceste*; checked: image, decode, independent transcription; the sign after *toutes* lacks an independent expansion, and the final word gives *ueur*. See the [edition and comparisons](f209r/README.md).
+- f. 209r ll. 21 and 24 - read: conjectural *toutesfois* and one unread noun after *de ceste*; checked: image, decode, independent transcription; the sign after *toutes* matches [fois](fois.md) but 7o remains provisional, and the final word gives *ueur*. See the [edition and comparisons](f209r/README.md).
 
 ## Closing leaf of catalogue 2841 (11 December 2026)
 
@@ -256,7 +256,7 @@ The [seven crescent sites](crescents.md) support c for l and C2 for f in propose
 - f. 209v, nine cipher lines (view 218 left), the end of the letter - blocker: not-attempted; a transcription and reading are reported in issue #1162, in the contributor's own sign labels with no mapping to ours and no key table; checked line by line on the image on 3 Dec 2026 (section "Addresses and f. 209v on the images": fits, reading probable, l. 2 "à mon advis" open); a sign-by-sign transcription in our labels with the present key is workable from the Gallica image
 - ff. 158–161: f. 160r mentions another enclosed cipher and f. 161v has its own subscription. The identity of the enclosed piece is still open. See [the facing address and salutation](f161v/README.md#the-preceding-page-and-the-date). - blocker: not-attempted; to be settled on the images, the clear passages and the other leaves of the volume
 - The contemporary interlined glosses on ff. 158, 160, 161 (masked in the measured portions) - blocker: not-attempted; to be transcribed, they are partial plaintext for the key
-- Codes 14, 15, 17 and sign f2 (first hand); 14, 16, 7o, DD, &, * and the head-of-letter nomenclator (second hand) - blocker: open-codes; 15 stands before "esdiguieres" and "-e intelligence" (perhaps l), to be tried against the glosses and the unread pages
+- Codes 14, 15, 17 (first hand); 14, 16, 7o, DD, &, * and the head-of-letter nomenclator (second hand) - blocker: open-codes; 15 stands before "esdiguieres" and "-e intelligence" (perhaps l), to be tried against the glosses and the unread pages
 - The two ∂ forms (m, s) - blocker: not-attempted; a reading rule, to be fixed on glossed occurrences, not an illegible scan
 - The cross + in the second hand (g, sometimes e/m by sense) - blocker: not-attempted; may be two or three shapes, to be sorted on larger crops
 

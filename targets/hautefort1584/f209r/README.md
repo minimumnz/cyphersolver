@@ -34,7 +34,7 @@ Hautefort identifies Calignon as his informant. The first page already named the
 ## What remains open
 
 - On l. 4 the signs after *chose* give *que i peult*. The edition supplies *[?qui] y peult*. On l. 5 it marks the conventional expansion of 15 as *dict*. At ll. 16–17 the manuscript yields *volo|té*. The n of *volonté* is supplied.
-- On l. 21 the flourish following *toutes* has no independently established value here. The reading *[?Toutesfois]* fits the turn of thought. The letters after it give i, a heavily overwritten X, then l. The reading *[?il]* treats X as canceled.
+- On l. 21 the flourish matches [fois in two other contexts](../fois.md). The first part still depends on 7o. The reading *[?Toutesfois]* fits the turn of thought. The letters after it give i, a heavily overwritten X, then l. The reading *[?il]* treats X as canceled.
 - On l. 24 the looped lambda supplies rr in *l’ousteront de cest erreur*. The word starts with the e formerly attached to *ceste*. The e at the end of the line joins t at the start of l. 25. Beck’s proposed noun is supported by the same sign in *guerres*, *guerre* and *s’arresta*. These comparisons also give the conditional *pourrois* on l. 3. [Recto, last lines](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f217/pct:58,66,32,7/1550,/0/default.jpg) · [The seven occurrences](../f207v/rr.tsv) · [Littré, with the construction in Calvin](https://www.dictionnairelelittre.com/mot/erreur/)
 
 The c of the opening *ci-devant* is the final sign of f. 208v. The *pl* of the closing *plus* is completed by *us* on f. 209v. The French counts both words once on this page when reporting its own coverage. The sign rows preserve the physical page boundaries.

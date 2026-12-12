@@ -6,3 +6,4 @@
 - 2026-12-13. Compared numeral contexts across both hands with code_context.py. Checked the spelled-out est against 208r.12, reported the spurious 20 match and left 13 and the two z signs unexpanded. The readings and blind test are unchanged.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared all 30 v sites with four examples from 208r. Updated French, English and counts using the low and steep forms in hooks.md. The literal replay stays unchanged.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared all seven crescent sites and nineteen stems on 161r.1–6. Updated French, English and counts as recorded in crescents.md. The three q to Q changes on 161r are the only literal revisions.
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared the double-barred sign on 158r.2, 161r.2 and 209r.21 with three F controls. Accepted standalone fois in French and English. Only 158r.2 changes literal label. See fois.md.
