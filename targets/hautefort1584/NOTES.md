@@ -231,11 +231,15 @@ On [f. 208r](f208r/README.md) Lesdiguières says he could accept nothing without
 
 ## The report from the court of Savoy (13 December 2026)
 
-The [unmasked reading of f. 160v lines 1–15](f160v/README.md) restores passages deliberately excluded from the earlier test. The report continues across *en cele cour et* and *mande en outre*. On line 14, seven signs after 15 give *de Reuol* with two revised identifications. Revol was in touch with Villeroy in early 1584. The identification, title and several pronouns are tentative. The earlier [reading and score](f160/reading_en.md) and its [review](f160v/earlier-review.json) refer to the masked version. The [comparison of all 36 curls](f160v/README.md#which-end-curls-inward) on these lines gives *esperance*, *plus* twice and eight more word tokens with the existing key. The possessive in *ses parens* is now bracketed. The [short diamond comparison](diamonds.md) adds three words here, including *moyen*. The [hook comparison](hooks.md) adds seven more. The revised count is 75/92 unbracketed words, with one gap of unknown extent.
+The [unmasked reading of f. 160v lines 1–15](f160v/README.md) restores passages deliberately excluded from the earlier test. The report continues across *en cele cour et* and *mande en outre*. On line 14, seven signs after 15 give *de Reuol* with two revised identifications. Revol was in touch with Villeroy in early 1584. The identification, title and several pronouns are tentative. The earlier [reading and score](f160/reading_en.md) and its [review](f160v/earlier-review.json) refer to the masked version. The [comparison of all 36 curls](f160v/README.md#which-end-curls-inward) on these lines gives *esperance*, *plus* twice and eight more word tokens with the existing key. The possessive in *ses parens* is now bracketed. The [short diamond comparison](diamonds.md) adds three words here, including *moyen*. The [hook comparison](hooks.md) adds seven more. The small crescent in *leur* brings the count to 76/92 unbracketed words, with one gap of unknown extent.
 
 ## F. 161r, lines 1–14, 13 December 2026
 
 The [restored passage](f161r/README.md) gives *haïr rien* and a probable parallel to the Glandaige dispute on 208v. A rising stroke on three diamonds may distinguish g from i. The literal output retains the earlier key.
+
+## Crescents and barred signs, 13 December 2026
+
+The [seven crescent sites](crescents.md) support c for l and C2 for f in proposed replay. A check of all 19 q and Q signs on 161r.1–6 corrects three barred Q signs in the literal transcription.
 
 ## Remaining gaps
 
@@ -252,7 +256,7 @@ The [restored passage](f161r/README.md) gives *haïr rien* and a probable parall
 - f. 209v, nine cipher lines (view 218 left), the end of the letter - blocker: not-attempted; a transcription and reading are reported in issue #1162, in the contributor's own sign labels with no mapping to ours and no key table; checked line by line on the image on 3 Dec 2026 (section "Addresses and f. 209v on the images": fits, reading probable, l. 2 "à mon advis" open); a sign-by-sign transcription in our labels with the present key is workable from the Gallica image
 - ff. 158–161: f. 160r mentions another enclosed cipher and f. 161v has its own subscription. The identity of the enclosed piece is still open. See [the facing address and salutation](f161v/README.md#the-preceding-page-and-the-date). - blocker: not-attempted; to be settled on the images, the clear passages and the other leaves of the volume
 - The contemporary interlined glosses on ff. 158, 160, 161 (masked in the measured portions) - blocker: not-attempted; to be transcribed, they are partial plaintext for the key
-- Codes 14, 15, 17 and signs C2, f2 (first hand); 14, 16, 7o, DD, &, * and the head-of-letter nomenclator (second hand) - blocker: open-codes; 15 stands before "esdiguieres" and "-e intelligence" (perhaps l), to be tried against the glosses and the unread pages
+- Codes 14, 15, 17 and sign f2 (first hand); 14, 16, 7o, DD, &, * and the head-of-letter nomenclator (second hand) - blocker: open-codes; 15 stands before "esdiguieres" and "-e intelligence" (perhaps l), to be tried against the glosses and the unread pages
 - The two ∂ forms (m, s) - blocker: not-attempted; a reading rule, to be fixed on glossed occurrences, not an illegible scan
 - The cross + in the second hand (g, sometimes e/m by sense) - blocker: not-attempted; may be two or three shapes, to be sorted on larger crops
 

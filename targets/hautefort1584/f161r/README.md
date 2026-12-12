@@ -16,8 +16,8 @@ clear words. The earlier [blind reading](../f161/reading_en.md), its
 measurement and [review](earlier-review.json) stand separately.
 
 [Literal output](decryption.tsv) uses key_hand1_v3.json unchanged.
-The [French](reading_fr.txt) has 78 unbracketed words in 100 minimum
-cipher positions. The other 22 comprise 21 conjectures and one gap of
+The [French](reading_fr.txt) has 82 unbracketed words in 100 minimum
+cipher positions. The other 18 comprise 17 conjectures and one gap of
 unknown length. Angle brackets mark clear script. See the [English](reading_en.txt).
 
 ## Why spare the Huguenots suspicion?
@@ -36,8 +36,9 @@ before l can give *qu’il*. Read *onasion* as *ocasion* and *senble*
 as *semble*. Line 10 supplies an e in *qu’en*. The steep hook in
 *Huguenotz* may represent final z as in *veuz* on line 3. The last s
 on line 14 starts the word counted in [the continuation](../f161r-end/).
-At the opening *duquel* refers back to Marquet, and C2 might give f
-across *chi|[C2]re*.
+At the opening *duquel* refers back to Marquet, and the [crescent comparison](../crescents.md) supports f
+across *chi|[C2]re*. The same comparison shows the bars in *derniere*,
+*querele* and *le* before 15.
 
 ## Two accounts of the same dispute
 

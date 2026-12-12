@@ -346,12 +346,12 @@
     "language": "fr",
     "reading": "f161r/reading_fr.txt",
     "translation": "f161r/reading_en.txt",
-    "read_share": 0.78,
+    "read_share": 0.82,
     "state": "read in part",
     "note": "Earlier blind reading and review preserved separately. New edition awaits review.",
     "clear_markup": "⟨⟩",
     "cipher_words": 100,
-    "holes": 22
+    "holes": 18
    },
    {
     "doc": "f158-161",
@@ -366,10 +366,10 @@
     "language": "fr",
     "reading": "f160v/reading_fr.txt",
     "translation": "f160v/reading_en.txt",
-    "read_share": 0.815217,
+    "read_share": 0.826087,
     "state": "read in part",
     "cipher_words": 92,
-    "holes": 17,
+    "holes": 16,
     "note": "Unmasked edition after comparing the upper and lower curls. One gap after retour of unknown extent, counted once. The previous B review applies to the masked text only, preserved in f160v/earlier-review.json."
    },
    {
@@ -607,11 +607,11 @@
     "translation": "f161v/reading_en.txt",
     "summary": "The isolated bastion would be of little use. If the Huguenots are given longer to return their fortified towns, Hautefort asks that they be made to return the artillery.",
     "language": "fr",
-    "read_share": 0.84,
+    "read_share": 0.852,
     "state": "read in part",
     "note": "Hook comparison in hooks.md. Previous review archived at f161v/earlier-review.json. Revised text awaits review.",
     "cipher_words": 81,
-    "holes": 13
+    "holes": 12
    },
    {
     "doc": "f158-161",
@@ -664,11 +664,11 @@
     "translation": "f161r-end/reading_en.txt",
     "summary": "Captain Hercule on the coast of Provence, with Marseille and Toulon. Advice on earthworks at Carmagnola, probably addressed to Laficte.",
     "language": "fr",
-    "read_share": 0.859,
+    "read_share": 0.872,
     "state": "read in part",
     "note": "Hook comparison in hooks.md. Previous review archived at f161r-end/earlier-review.json. Revised text awaits review.",
     "cipher_words": 78,
-    "holes": 11
+    "holes": 10
    },
    {
     "doc": "f158-161",
@@ -683,10 +683,10 @@
     "translation": "f158r/reading_en.txt",
     "summary": "Maugiron fears the arrival of Montpensier. Saint-Jullin holds Quirieu. The keeper of Château-Dauphin has withdrawn.",
     "language": "fr",
-    "read_share": 0.831,
+    "read_share": 0.84,
     "state": "read in part",
     "cipher_words": 213,
-    "holes": 36,
+    "holes": 34,
     "note": "Sign 13 of line 25 corrected to 2 for n in done. The proposed tout at sign 6 of line 4 remains bracketed. Review of the previous version archived in f158r/earlier-review.json. Revised passage awaits review."
    },
    {
@@ -702,11 +702,11 @@
     "translation": "f158v/reading_en.txt",
     "summary": "The writer questions a man’s integrity. Maugiron left yesterday and fell ill at probable Moyrenc (Moirans). News from Languedoc is enclosed.",
     "language": "fr",
-    "read_share": 0.843,
+    "read_share": 0.857,
     "state": "read in part",
     "note": "Diamond comparison in diamonds.md. Previous review archived at f158v/earlier-review.json. Revised text awaits review.",
     "cipher_words": 70,
-    "holes": 11
+    "holes": 10
    }
   ],
   "key_file": [

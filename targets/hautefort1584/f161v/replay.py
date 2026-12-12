@@ -16,7 +16,7 @@ if args.proposed:
     from hooks import HOOKS, VALUES
     if args.folio == 'f158r':
         key['P2'] = '[tout?]'
-    key.update({'C2': '[f/ff?]', '15': '[dit?]'})
+    key.update({'c': '[l?]', 'C2': '[f?]', '15': '[dit?]'})
     key.update({'14': '[fait?]', '17': '[sieur?]', 'y': '[m?]', '*': '[roi?]',
                 '33': '[est?]', '32': '[mais?]', '◊': '[i/y]'})
 

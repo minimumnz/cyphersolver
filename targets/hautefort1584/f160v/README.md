@@ -118,7 +118,7 @@ This is a retrospective reading.
   the output *cresentement* could represent *présentement*, requiring
   p for c. The first sign also starts *cour* on line 8,
   where c works. Restoring r O and Q S z O H q gives *il ceur escrit*.
-  The reading *il leur escrit* uses the second hand’s l for c. I treat the thin oblique at the hook as a
+  The reading *il leur escrit* uses the [second hand’s l for c](../crescents.md). I treat the thin oblique at the hook as a
   divider, previously +. The pronoun’s referent is uncertain.
 * Lines 7–9. The six omitted groups give *cour et*. The following
   T X H W writes *qu’il* in full. In *qu’a me retirer* both *me*
@@ -166,12 +166,11 @@ The check compares every line with pass 2, allowing for the two
 segmentation changes. Of 58 aligned positions previously marked with
 !, 48 keep the same label. It checks the count of 387 groups excluding
 dividers and the cancellation, the literal output and the connected
-reading. Words can cross lines. **75 of 92**
+reading. Words can cross lines. **76 of 92**
 space-separated words have no brackets, including normalized accents
-and u/v or i/j. The other 17 include the gap of unknown extent.
+and u/v or i/j. The other 16 include the gap of unknown extent.
 This is a count for the passage only. The earlier review assessed the
-masked text. The automatic French reading check flags all six sentences
-(0/6 clean). The new reading awaits review.
+masked text. The automatic French reading check accepts one of six sentences. The new reading awaits review.
 
 ## A second occurrence of the group after *retour*
 
