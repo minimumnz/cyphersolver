@@ -1633,3 +1633,60 @@ curl -fsSL https://journals.openedition.org/caravelle/docannexe/image/672/img-2.
 pdfimages -png -f 33 -l 34 "$sample/mena.pdf" "$sample/scan"
 python town_loops.py "$sample/scan-000.png" "$sample/scan-001.png" "$sample/verso.png"
 ~~~
+
+## 13 December 2026 · The price and the town noun after s
+
+Positions 202 and 431 are the only places in the literal working
+decode where s follows s. The pairs are `18 24` and `chi 24`.
+The proposed *toneladas por* and *unos pueblos* both need sp.
+I found four literal sp pairs in the 606 positions, including one
+inside *Española*. All four start with 24, followed by 35 at 13,
+69 at 117 and 517, and 64 at 270. Thus all six pairs contain 24,
+but it changes sides in the two doubtful cases. The observation
+depends on the proposed readings. It gives no general rule for
+converting 24 to p. The opening *La [?presente]* also needs p at
+3 without a preceding s. A literal ss across two words is entirely
+possible, as in the alternative *toneladas son*.
+
+### Searching continuous prose without a list of place words
+
+I used the later narrative of Bernal Díaz del Castillo, a different
+author from Rodrigo del Castillo. I chose this work after considering
+the town reading. Its references to Honduras include a passage about
+Sandoval and Olancho in [volume III](https://www.gutenberg.org/files/64947/64947-h/64947-h.htm).
+This is evidence for phrasing only.
+
+Build the two keys separately from accepted words on each face.
+Exclude 417–455 and every instance of *a, unos, pueblos, que, estan*
+on either face. Both yield `aunossuebios?ue` at 426–440. Compare
+every sequence of complete words totalling 15 letters within each
+volume, ignoring punctuation and allowing boundaries between sentences.
+Count mismatched known letters, with no internal word divisions supplied.
+The downloaded texts include headings and notes. Repetition counts
+are occurrences in those texts, not independent testimonies.
+
+| Span | Windows in I, II, III | Nearest wording | Substitutions |
+| --- | --- | --- | --- |
+| 426–440 | 30,032 / 32,424 / 23,887 | *a unos pueblos que* (6) | 2 |
+| 426–445 | 30,298 / 32,446 / 23,722 | *a unos ranchos que estan* (1), *otros pueblos que estan* (2) | 5 |
+
+For 15 letters the next candidates cost five. Even dropping both
+endpoint restrictions, the sole closest string is *aunospueblosque*
+(seven matches, including the end of *para*). The extended mask adds
+`estan`. The proposed full sequence is absent from the sample and
+the winners change. In particular, [volume I](https://www.gutenberg.org/files/64945/64945-h/64945-h.htm)
+provides an actual competing noun, *ranchos*. The shorter result
+supports the wording, leaving both the written 24 at 431 and V at
+435 in conflict. Keep *pueblos* and the price connector provisional.
+
+Run from this folder with Python 3.10 or later. The script prints
+hashes of the normalized token streams.
+
+~~~sh
+sample=$(mktemp -d)
+for id in 64945 64946 64947
+do
+    curl -fsSL "https://www.gutenberg.org/cache/epub/$id/pg$id.txt" -o "$sample/$id.txt"
+done
+python town_frames.py "$sample/64945.txt" "$sample/64946.txt" "$sample/64947.txt"
+~~~
