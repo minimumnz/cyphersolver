@@ -496,6 +496,68 @@ curl -fsSL "$base/f160/4800,0,4800,3000/max/0/default.jpg" -o "$work/h152.jpg"
 python waves.py "$work"
 ~~~
 
+## 13 December 2026 · What follows the conversation at R17
+
+The same four signs **c 4 tt e** occur exactly twice across the
+filed text, including line joins. Both recto passes agree. They
+give literal **Cale**. The second occurrence links the subject of
+the conversation to a warning immediately before the writer replies.
+
+| Positions | Reading | Limits |
+| --- | --- | --- |
+| R17 end and R18.1–6 | *su[r] le fai[?]t du Cale* | Second pass f for r in *sur*. The small dark sign remains open. |
+| R23.17–44 and R24.1–2 | *ie n’entreprince rien contre le Cale* | SLH as n at R23.19. Retain c in *entreprince*, probably *entreprinse*. |
+| R24.3–29 | *ou aultrement ie m’ataquerois a luy* | Plain 6 as m at 11 and 17 and DBL as a at 20. Dp at 21 supplies the whole syllable que. |
+| R24.30–41 | *ie luy feis res…* | The next word is already supplied as *response* in the marked text. The p is problematic at the join. |
+
+Provisional sense of the reported request and response, with the
+uncertain intervening words left out and spelling normalized in English:
+
+> … that I undertake nothing against Le Cale, or else I would be
+> taking him on. I replied to him …
+
+The switch to *ie luy feis* supports a change of voice. The first
+*luy* might refer to the person making the request. I cannot settle
+that pronoun, or the subject before *la parole* at R18. The word
+*Cale* here names the apparent object of action.
+
+### Historical candidate for Cale
+
+Three pages of Berger de Xivrey’s edition of Henri IV’s *Recueil
+des lettres missives*, vol. I, give a specific reason to test
+**Le Casse**.
+
+- [Printed p. 543](https://archive.org/details/recueildeslettre01henr/page/543/mode/1up)
+  puts *le fait du Casse* and the return of the castle of Comiac
+  belonging to the sieur de Saint-Sulpice in the same letter from
+  Navarre to Matignon. The editor places it under 19 July 1583.
+  This independently supports the association of place and title
+  at R03–04. The report of restitution predates the cipher and
+  cannot establish who held Comiac in 1584.
+- [Printed p. 654](https://archive.org/details/recueildeslettre01henr/page/654/mode/1up)
+  in the first letter under 10 May 1584 mentions Bellièvre and
+  asks that Navarre himself be allowed to punish Le Casse.
+- [Printed p. 659](https://archive.org/details/recueildeslettre01henr/page/659/mode/1up)
+  in the second letter explains why having someone else undertake
+  that task would diminish Navarre’s authority. Matignon is named.
+  This fits the reported warning, though it does not date the
+  conversation or establish its exact wording.
+
+The difficulty is the repeated tt. Its crossed stems look much
+like those of the l in *le* just before the second name. I have
+no independent basis to assign ss to that sign. Preserve *Cale*
+in the replay and keep the historical identification conjectural.
+
+Run `python cale.py` here to compare the passes and the four local
+changes. Use `python cale.py "$work"` with the Comiac downloads to
+inspect R18 and R23–25 in `cale.png`. For the printed pages:
+
+~~~sh
+for page in 543 654 659; do
+  curl -fsSL "https://archive.org/download/recueildeslettre01henr/page/$page/mode/1up" -o "$work/print-$page.jpg"
+done
+~~~
+
 ## Escalation
 
 - [x] known-keys: Tomokiyo's Matignon's Cipher-1 table applied and extended. It is a different cipher from the
