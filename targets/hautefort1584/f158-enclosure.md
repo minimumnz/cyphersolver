@@ -16,7 +16,7 @@ This piece occupies 26 cipher lines on f. 158r and 11 on f. 158v. Its address to
 
 On the recto the older transcription read the numerical pairs in ll. 4, 8 and 11 as separate figures. Grouping them gives *il [14] [P2] ce …*, *pour le [15] Quirieu* and *[15] que [12] trouvés bon*. The first suggests *fait* for 14 and *tout* for P2, as discussed below. In the next two contexts *dit* fits code 15 respectively as adjective and verb, and 12 already has the value *vous*. The two leading marks (# and a box) have unknown functions. Each is provisionally counted as one unknown word. The opening *pour ceste [fois]* is a conjectural supplement.
 
-The clearest words on ll. 17–19 are *parti*, *ouïr*, *mandé* and *je m’aseure*. The name after *mon [17]* reads approximately *Ruie*. The short phrase after *parti* and the verb after *mandé* need emendation. On ll. 21–25 *fourrera* is legible but its intended sense is uncertain. Code 13 could represent *sa* or *la* before *compagnie* and *dite compagnie*. The last letters in *taus seuli* are normalized to *tous seuls*. The reading *ne s’en [?done] poinct de peine* substitutes n for the t of *dote*. The writer's precise description of the company across ll. 24–25 is lost. Cotgrave’s 1611 dictionary lists *fourrer* in the sense of *fourrager*, which can mean to forage or plunder. This offers a possible sense for the boast. [Cotgrave, entries for both verbs](https://en.wikisource.org/wiki/Page:A_dictionarie_of_the_French_and_English_tongues_-_Cotgrave_-_1611.djvu/463)
+The clearest words on ll. 17–19 are *parti*, *ouïr*, *mandé* and *je m’aseure*. The name after *mon [17]* reads approximately *Ruie*. The short phrase after *parti* and the verb after *mandé* need emendation. On ll. 21–25 *fourrera* is legible but its intended sense is uncertain. Code 13 could represent *sa* or *la* before *compagnie* and *dite compagnie*. The last letters in *taus seuli* are normalized to *tous seuls*. The reading *ne s’en [?done] poinct de peine* substitutes n for the t of *dote*. The word at the line break is provisionally read as *nette* below. Cotgrave’s 1611 dictionary lists *fourrer* in the sense of *fourrager*, which can mean to forage or plunder. This offers a possible sense for the boast. [Cotgrave, entries for both verbs](https://en.wikisource.org/wiki/Page:A_dictionarie_of_the_French_and_English_tongues_-_Cotgrave_-_1611.djvu/463)
 
 The figures 3 and z (2), grouped as 32, stand where *mais* gives sense three times in this piece. On f. 208v l. 14 of the other hand, Larry Beck’s French already supplies *mais* at the corresponding join in the *discours* sentence. This is a candidate expansion. On the verso, the form taken as *aimons* has an e-shaped sign for m, *scache* follows an uncertain pronoun, and *charge* is written like *charie*. [Earlier second-hand edition](beck/reading.md)
 
@@ -58,6 +58,33 @@ The [previous review](f158r/earlier-review.json) covered a gap here.
 Replacing one bracketed position by a conjecture keeps 171 of 213
 space-separated words unbracketed. The automatic French check
 accepts five of nineteen segments. A fresh review is pending.
+
+## The word across lines 24 and 25
+
+I suggest *ele se sent si [?nette] que l’en ne s’en [?done] poinct de peine*. The reading “free of blame” assumes *ele* refers to the company. [Cotgrave, Net (1611)](https://en.wikisource.org/wiki/Page:A_dictionarie_of_the_French_and_English_tongues_-_Cotgrave_-_1611.djvu/659) gives senses including clean and spotless. The intended sense here remains open.
+
+The [end of line 24](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f164/7630,4820,780,430/max/0/default.jpg) has L and an overwritten sign, possibly 8 for e. The [start of 25](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f164/4760,5070,1030,440/max/0/default.jpg) has y and 8. This y has a forked head and a long stroke returning to the left. Two signs labelled Z have the same features. The other Z has an oval head and the three remaining y signs have short feet.
+
+I tested a common value for the three long forked signs in the project French lexicon. Each underscore allows one or two letters and each question mark one letter.
+
+| Site | Pattern | Matches |
+| --- | --- | --- |
+| 158r.24–25 | n?_e | 70, reduced to *nette* if the fork gives tt |
+| [160r.16](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f166/5100,5040,1220,420/max/0/default.jpg) | coeba_e | none |
+| same, allowing an error at sign 7 | co?ba_e | *combatte* |
+| [160v.12–13](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/3430,3100,900,530/max/0/default.jpg) | a_endent | *attendent* |
+| [158v.1–2, oval head](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f165/3650,660,795,515/max/0/default.jpg) | _oulse | *poulse* |
+
+Both comparisons suggest tt and so predict e under the overwrite. They depend on the chosen word breaks. *Combatte* requires m for e, and the test of *attendent* excludes the preceding m where the proposed French needs s. This is a check of readings already considered. The lexicon misses historical spellings and cannot establish doubling by itself. Only the three individual sites receive [tt?] in proposed replay. The transcription retains the unknown sign.
+
+Run from the repository root with curl and Pillow available.
+
+```sh
+d=$(mktemp -d)
+python targets/hautefort1584/f158r/tails.py "$d"
+```
+
+The script lists all seven y and Z sites and runs the word tests even without a directory argument. With one it also builds tails.png. From left to right are the overwrite, the three forked signs in table order, the oval sign and the short forms at 160r.8 and 161r-end.17 (twice).
 
 ## Reproduction and credit
 

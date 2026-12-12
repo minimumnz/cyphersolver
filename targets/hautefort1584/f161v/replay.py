@@ -25,7 +25,16 @@ with (folder.parent / args.folio / 'lines.tsv').open() as source:
             # Compare 158r.18. Keep both figures separate in the literal replay.
             assert signs[7:17] == 'S 8 1 4 P X ^ O v W'.split()
             signs[9:11] = ['14']
-        for sign in signs:
+        # Forked head and broad returning tail, unlike the round-headed p on 158v.
+        tails = {('f158r', '25'): (1, 'y'), ('f160r', '16'): (10, 'Z'),
+                 ('f160v', '12'): (24, 'Z')}
+        tail = tails.get((args.folio, row['line'])) if args.proposed else None
+        if tail:
+            assert signs[tail[0]-1] == tail[1]
+        for index, sign in enumerate(signs, 1):
+            if tail == (index, sign):
+                output.append('[tt?]')
+                continue
             if sign.startswith('clear-'):
                 output.append('⟨' + sign[6:] + '⟩')
             elif sign in ('/', 'DEL'):

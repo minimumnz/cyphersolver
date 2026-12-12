@@ -5,3 +5,4 @@
 - 2026-12-13. Replayed the first-hand key. Collated the glossed portions, proposed Revol and checked independent references to his correspondence with Villeroy. No copy of the cited fr. 16911 correspondence inspected.
 - 2026-12-13. Checked the connected French, frozen output and count against lines.tsv. No change to the preregistered test or its inputs.
 - 2026-12-13. Compared the four signs after retour with the opening of 207r and the other box on 158r. Tested all orders with and without the boxes at three cutoffs. Kept the separate labels and gaps in both hands.
+- 2026-12-13. Proposed the doubled t of attendent across lines 12–13 after comparing the returning stroke with 158r.25 and 160r.16. The initial pronoun remains uncertain.

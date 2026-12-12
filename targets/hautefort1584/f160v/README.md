@@ -83,7 +83,8 @@ This is a retrospective reading.
   gives *auoint emtat de mon altese*. Read *avoint estat de son
   Altese* provisionally. *Estat* could also refer to pay or standing.
 * Lines 12–15. The working output *mapendent* needs two changes
-  for *s’atendent*. The sign Z could have another value. The next
+  for *s’attendent*. The [comparison of the forked signs](../f158-enclosure.md#the-word-across-lines-24-and-25)
+  suggests tt for Z. Initial s instead of m remains conjectural. The next
   clause begins *ie mca[◊]*, probably *je scay*. Line 14 contains one
   plain and one barred descender after L. Pass 2 had an extra divider
   and Q here. I read the initial curled stem as b (f, compare *fault*

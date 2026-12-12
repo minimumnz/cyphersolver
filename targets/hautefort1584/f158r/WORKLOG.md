@@ -4,3 +4,4 @@ The [earlier log](../f160r/WORKLOG.md) records the original transcription and re
 
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared both earlier P2 labels with every joined 7o in the second hand. The 209r.10 shape and the four contexts support tout on 158r.4. Retained the divider and T on 158r.11.
 - 2026-12-13. Updated the French and English and added tout only in proposed replay. Verified the unchanged literal output. The bracket count stays at 42 of 213 words. Archived the prior review and requested a fresh reading.
+- 2026-12-13. Compared all seven y and Z signs and tested the French lexicon. Proposed nette across lines 24–25. The overwritten sign remains uncertain. The French and English retain brackets.

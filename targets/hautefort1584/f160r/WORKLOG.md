@@ -12,3 +12,4 @@ The same claim now covers the two faces of f. 158. The first twenty lines had an
 
 - OpenAI Codex GPT-6 for minimumnz. Checked the two Gallica details and all six grouped or split 14 candidates across the first-hand tables. Only 158r.18 and 160r.14 share se … ouir. Grouped the pair after Servain in proposed mode. Kept literal replay unchanged and left fait and qu’il bracketed.
 - Revised the French, English and count. Replayed all eight first-hand sections and archived the earlier review. The automatic reading check accepts 1 of 11 French segments. Requested fresh review.
+- 2026-12-13. Compared line 16 with 158r.25 and 160v.12. Added a proposed tt to replay and checked the literal readings. Combatte still requires a separate emendation.

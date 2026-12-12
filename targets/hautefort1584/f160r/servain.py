@@ -39,7 +39,7 @@ assert len(sites) == 6 and matches == ["f158r.18.11", "f160r.14.10"]
 proposal = subprocess.check_output([sys.executable, BASE / "f161v/replay.py",
                                     "--folio", "f160r", "--proposed"], text=True)
 assert "seruainse[fait?]ouirilauoitgrand" in proposal
-assert "icoebape" in proposal
+assert "icoeba[tt?]e" in proposal  # 1 and 4 still give ba here
 with (HERE / "lines.tsv").open(encoding="utf8") as src:
     words = " ".join(row["reading"] for row in csv.DictReader(src, delimiter="\t")).split()
 assert words == (HERE / "reading_fr.txt").read_text().split()
