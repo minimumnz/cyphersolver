@@ -2425,3 +2425,70 @@ OCR hits for *basta que* reads *hasta que* in print on
 [XVI, p. 512](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo16.pdf#page=514).
 Retain the tentative division. The sample establishes possible
 endings without identifying the singleton at 151 or the blot at 148.
+
+### The title after sin with Granada and poblados withheld
+
+Two letters in the title depend on a single
+word each. Withhold *Granada* at 492 and *poblados* at 446, the first
+governor title at 356 and everything from the second *pueblos* at
+533 onward. Use only accepted words entirely on one face. The
+reviewed rows give `sin?o?rnador` from the recto and `s?n?o?rnad?r`
+from the verso. Both leave the initial and the third letter of the
+title open.
+
+The [previous vocabulary test](verso_collation/README.md#the-governor-in-the-report-about-león-and-granada)
+gave four equally close words for the weakened title alone. Here I
+test the preceding word as well, without requiring a particular office
+or a particular deletion. Run `python office_prose.py "$sample"/??.txt`
+with the seventeen Somoza layout files. Join line-end hyphens within
+each page. Search alphabetic tokens of eight to ten letters, first
+alone and then following a three-letter word separated by whitespace.
+Match the first word exactly at resolved positions. Score the second
+by edit distance, allowing each unknown to match any one letter.
+Normalize accents, y/i and v/u as in capacity_check.py. Keep b distinct.
+
+| Reviewed evidence | Candidate forms | Occurrences | Minimum cost | Nearest forms |
+|---|---:|---:|---:|---|
+| Either face, title alone | 26,908 | 485,807 | 0 | goernador, gournador |
+| Recto, after sin | 187 | 675 | 1 | gouernador |
+| Verso, after s?n | 420 | 1,767 | 1 | gouernador |
+
+The original labels predict t at 550 on both faces. They give the
+same winner with the preceding word at cost two. Both hits concern
+the possibility of a province without a governor.
+
+* Diego López de Salcedo’s statement read at León on 15 April 1528
+  gives *syn governador ny justiçia* while arguing for his return
+  to Honduras. [I, document LXXVIII, pp. 313–314](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo01.pdf#page=320)
+* Granada’s council wrote *estando syn gouernador la tierra* after
+  the death of Pedrarias. Its letter of 21 November 1531 recommends
+  Castañeda. [III, document CCIX, pp. 110–111](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo03.pdf#page=112)
+
+These are parallels for the expression. Neither reports the situation
+in León and Granada in Castillo’s dispatch. Both print the full vowel
+and neither supplies b.
+
+#### Which missing letter survives a check of the page?
+
+The two exact forms in the title-only search suggest different omissions.
+I compared every hit with the printed pages.
+
+* Both *goernador* hits have a visible v in print. Compare *señor
+  governador* in [II, p. 530, answer I](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo02.pdf#page=532)
+  and *litigar con el dicho governador* near the foot of
+  [V, p. 315](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo05.pdf#page=317).
+  The competing *tovernador* admitted by the original labels also
+  reads *governador* after *theniente de* on [X, PDF p. 42](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo10.pdf#page=42).
+* All three *govrnador* hits lack the e in print. In addition to the
+  [earlier example, V, p. 284, XIV](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo05.pdf#page=286),
+  [V, p. 389, VI](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo05.pdf#page=391)
+  prints *go-* at the line end and *vrnador* on the next line.
+  The same answer also has the full title. On
+  [XII, p. 312](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo12.pdf#page=314)
+  the same page has *governador* and *pide el govrnador*.
+
+The scans thus favor the missing **e** over a missing consonant among
+these printed forms. The third sign at 552 still depends on *poblados*
+for b. The shortened examples all have v there, and typesetting could
+itself account for a missing vowel. Keep the literal *gobrnador* and
+the probable expansion *gobernador* separate.
