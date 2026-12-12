@@ -23,3 +23,4 @@
 - Compared three uoleurs groups and both ruyner readings. Replayed the break after ensemble a les and the return to war. Kept the negative, pronouns and ueul division open.
 - Compared the R02 crossed diamond at larger scale with H5 and R09. Proposed du Casse and apartient, checked the two later Cale forms unchanged, and joined the opening to R04.
 - Compared the q signs of quatre and possible cinq. Replayed the R19–23 request including the conditional reference to royal orders. Kept the first speaker and genaral uncertain.
+- Joined the reply on R24–30. Compared both lambda signs in comand-, the two crossed forks for que and the diamond for ss. Preserved the doubled p, deburoiet, zlant and the J-like sign.

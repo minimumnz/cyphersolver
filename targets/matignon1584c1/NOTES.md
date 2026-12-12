@@ -1541,6 +1541,70 @@ that such an order had arrived. See cale.py for the rest.
    a and the unusual c in *entreprince*. Original keys and scores
    are unchanged.
 
+## Matignon's answer about royal service (R24.30–R30.34)
+
+The preceding request asks Matignon to refrain from acting even
+if he has an express order. I read the answer as a refusal to give
+that assurance. The sense of the reply through R29.33 is approximately
+
+> I answered him that I would be very sorry if he held this opinion,
+> but that I owed service to the king alone and that, even if heaven
+> and earth were to come crashing down on my shoulders, I would never
+> fail to undertake and carry out His Majesty's orders.
+
+This is reported speech. It does not say that an order had been
+given or carried out. Dudout's marked reading already anticipates
+the heaven and earth passage and the general sense of the orders.
+The comparison here connects the reported answer to *qu'encores
+que* in the request, particularly the two forms of *comandement*.
+
+### Local replay
+
+> ie luy feis resp |
+> ponce que ie seroys tre[s] mary qu'il eust ceste opinion m |
+> ais que ie ne debuoys seruice que au [le roy] seul et que quand le |
+> ciel et la terre se deburoiet renuersar sur mes es |
+> paules ie ne failirois iamais d'entreprendre et |
+> e[x]acuter les comandemans de sa maieste ne zlant |
+> failir a [J] dire que i'ay recongneu aussi …
+
+Run `python service.py` for the local changes. Add the following
+details from [view 159](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f159.item)
+to r151.jpg and rlow.jpg to produce service.png.
+
+~~~sh
+base=https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n
+for x in 5730 7230; do
+  curl -fsSL "$base/f159/$x,4540,1500,900/1500,/0/default.jpg" -o "$work/rep$x.jpg"
+done
+python service.py "$work"
+~~~
+
+- The top row of details shows both filed lam signs. In both, lambda
+  follows co and precedes the same 4 n D group. Tomokiyo's m value
+  gives *comand-* twice with two different o signs. R29.19 uses a
+  plain 6 for the second m. Compare the [key comparison](contributor_tydverk/key_comparison.tsv)
+  and paisans.py. The proposed x in *e[x]acuter* is contextual. I see
+  an alpha shape here, distinct from the low loop in *expres*.
+- The middle row resolves a sign left open in cesser.py. R26.33 has
+  the open top and crossed foot of R10.35 in *qu'enfin*. Reading QC
+  as que gives *et que quand*. Compare the closed diamond of ss at
+  R30.33. At R26.10 I read epsilon from the image. Take the title
+  as a single reference to the king, retaining the duplicated article
+  from the full word sign in the replay.
+- At R27.16 I see a diamond, epsilon and a loop on a stem. The
+  proposed alignment skips filed .18–19 before rho and .25 before e.
+  The resulting *deburoiet* lacks n for a plural reading. The sense
+  above interprets it as *deburoient* and *renuersar* as *renverser*.
+  The pair of strokes at R28.35 gives n in *entreprendre*.
+- Keep the two p readings across the first break visible. The final
+  6 on R24 is faint. See qui.py for R25 and *iamais*. The last two
+  panels show the unresolved R29.36 and R30.8. Pass two has a single
+  J-like sign before T 7 f e (*dire*) where pass one has six signs.
+  I follow pass two and leave J unexpanded. *Ne zlant* remains
+  unexplained. Resume with *que i'ay recongneu aussi* as in impuny.py.
+  Keys, source streams and scores are unchanged.
+
 ## Escalation
 
 - [x] known-keys: Tomokiyo's Matignon's Cipher-1 table applied and extended. It is a different cipher from the
