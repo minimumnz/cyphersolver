@@ -19,3 +19,4 @@
 - Compared all nine Pr sites. Tested l in voleurs and volonte, alternate par in la plus part and faictz [par] la, and two further crossed diamonds. Left the garrison attribution and the V11–12 verb open.
 - Replayed all seven lines on f. 152r. Compared H2.36 with two and three waves, and H5.27–31 with V19.2–5 and DBL. Proposed soubz main a and left oprert unresolved.
 - Compared all three P f e groups, retaining oprert. Replayed R05–08 and checked the double negative and des places against both passes. The manuscript gives no clear count here.
+- Compared the forked que and f in R10 and joined ozeront across R10–11. Tested the two 4 signs and both readings of R10.9, leaving praguerie tentative and R09.38 open.

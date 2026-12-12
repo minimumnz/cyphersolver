@@ -1305,6 +1305,55 @@ open. The final *zar* may mean *car*. Keep the literal z for now.
   Do not infer a number from this line. The replay leaves out the
   extra filed sign locally and preserves all source streams.
 
+## The two forks in qu'enfin (R08.33–R11)
+
+Run `python ozeront.py` to compare eight readings of R10.3–11 and
+replay the continuation of the payment warning. With r151.jpg as
+above, `python ozeront.py "$work"` writes ozeront.png. The central
+finding is the contrast between two dark forks just three positions
+apart in the second row of details. R10.35 has a crossed foot (QC,
+que), R10.38 a plain stem (Y, f). Compare the two forms in
+[Tomokiyo's Cipher-1 chart](https://cryptiana.web.fc2.com/code/henryiii.htm#Matignon1)
+and Kvant's key. The chart comparison concerns shape. The readings
+here are local to this passage.
+
+> car ilz ne taschent |
+> que a [s] metre ceste prouince aussi mal ou pis que le [?] et toute |
+> [e]n praguerie et se sentent tant suportez qu'enfin ilz oze |
+> ront entreprendre toutes choses ie recongnoy que la plus …
+
+The most secure new clause is “they feel so well supported that in
+the end they will dare to undertake anything.” The line break falls
+inside *ozeront*. R11.3 has the filled pair of strokes of impuny.py.
+Read the open slashes as n at R10.21 and R11.13 and .35. R10.24
+is DBL for a. R11.36 looks like the plain 4 for g, yielding the
+spelling *recongnoy*. The last two words join *part* in voleurs.py.
+Nothing in this clause identifies the people denoted by *ilz*.
+
+- R08.33–38 uses Kvant's split between c in *car* and z in *ilz*
+  for the two CG signs, resolving the literal *zar* above. Kvant
+  also reads *des places* immediately before this. R08.39 is the
+  slash pair before e.
+- R09.3 looks like a dark linked pair (pass two oo), but the s
+  is awkward. At .7 the return stroke resembles R10.9. Use the
+  second pass R and retain the following epsilon. Before *ceste*
+  I see no separate 3 for u. This removes the extra first-pass
+  sign at .9. For *aussi mal ou pis* see cesser.py. At .38 a
+  long upper stroke with a small loop curls down on the right.
+  I cannot identify what follows the article *le*. The next e M
+  gives *et* and the other M begins *toute*.
+- R10.3–11 is a possible **praguerie**. The first 4 has a sloping
+  extension (C4, a), the second looks plain (P4, g). For .9 use
+  the second pass R. The script varies both 4 values and both
+  readings of .9, holding the other signs fixed. Only this choice
+  yields *praguerie*. The initial e of *en* still needs a correction
+  from c. [Larousse](https://www.larousse.fr/encyclopedie/divers/Praguerie/139478)
+  attests the name of the 1440 revolt. I have no independent
+  example of Matignon using the term figuratively. Treat the idea
+  of the province in revolt as conjecture. The alternatives were
+  compared after seeing the text and are no independent test of
+  the word. Scores and source transcriptions are unchanged.
+
 ## Escalation
 
 - [x] known-keys: Tomokiyo's Matignon's Cipher-1 table applied and extended. It is a different cipher from the
