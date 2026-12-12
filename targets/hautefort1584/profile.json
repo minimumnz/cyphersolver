@@ -118,7 +118,7 @@
   "models": [
    "Claude Opus 5.5",
    "Claude Fable 5.2",
-   "OpenAI Codex GPT-6 (f. 160v unmasked reading)"
+   "OpenAI Codex GPT-6 (ff. 160v and 161r unmasked readings)"
   ],
   "sessions": 2,
   "first_date": "2026-11-16",
@@ -238,6 +238,16 @@
    ],
    "what": "minimumnz with OpenAI Codex GPT-6. Collated f. 160v lines 1–15 against both earlier passes and the BnF image. Restored the glossed passages. Of 58 aligned glossed signs 51 retain the pass 2 label. Proposed de Revol after two sign revisions. The blind test is unchanged.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "minimumnz with OpenAI Codex GPT-6. Restored f. 161r lines 1–14 including haïr rien. Compared the Glandaige dispute on 208v and measured all 15 diamonds on 158v and 161r. Blind test unchanged.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -249,7 +259,7 @@
     "records": "BnF fr. 15567 f. 161r",
     "method": "read with known key",
     "extent": "partial",
-    "basis": "key_hand1.json, preregistered measurement MESURE-B-f161r.json"
+    "basis": "key_hand1.json, preregistered measurement MESURE-B-f161r.json. The current edition uses key_hand1_v3.json and restores the glossed passages from the image."
    },
    {
     "label": "f. 160v ll. 1-15",
@@ -321,30 +331,27 @@
    "matched control"
   ],
   "provenance": "contributed",
-  "notes": "Brice Dudout's session (Claude), 16-17 Nov 2026. Status: in progress. Reading reviews of ff. 161r, the earlier masked 160v and 207v by the integration review of PR #711 (AI agent, 27 Nov 2026; grade B), replacing the contributor's own; no person has checked the work. Blind tests: B 0.519 vs 0.246 (contributor's earlier thresholds 0.40/+0.20), C 0.787 vs 0.505 (pre-registered test failed), D not measurable (287 signs), H (second hand, f. 207v) 0.879 vs 0.536 (passed). Strict read shares (sure words): 0.711, 0.649, 0.712. The freeze order rests on file times in the contributor's folder (protocol/README.md): by the contributor's record. Both transcription passes of each portion are by the same agent. Images: Source gallica.bnf.fr / BnF. ff. 207r, 208r-209r are training material (single LLM pass), read only in Fable's unvalidated draft. The six-page document fr15568-f207-209 has a continuous French and English edition in f207-209. Its strict unmarked share is 896/972 minimum word positions (92.2%); this figure applies to that document alone.",
+  "notes": "Brice Dudout's session (Claude), 16-17 Nov 2026. Status: in progress. Reading reviews of the earlier masked ff. 161r and 160v and of f. 207v by the integration review of PR #711 (AI agent, 27 Nov 2026; grade B), replacing the contributor's own; no person has checked the work. Blind tests: B 0.519 vs 0.246 (contributor's earlier thresholds 0.40/+0.20), C 0.787 vs 0.505 (pre-registered test failed), D not measurable (287 signs), H (second hand, f. 207v) 0.879 vs 0.536 (passed). Strict read shares (sure words): 0.711, 0.649, 0.712. The freeze order rests on file times in the contributor's folder (protocol/README.md): by the contributor's record. Both transcription passes of each portion are by the same agent. Images: Source gallica.bnf.fr / BnF. ff. 207r, 208r-209r are training material (single LLM pass), read only in Fable's unvalidated draft. The six-page document fr15568-f207-209 has a continuous French and English edition in f207-209. Its strict unmarked share is 896/972 minimum word positions (92.2%); this figure applies to that document alone.",
   "texts": [
    {
     "doc": "f158-161",
     "label": "fr. 15567 f. 161r ll. 1-14, March 1584",
     "transcription": [
-     "f161/read1.txt",
-     "f161/read2.txt"
+     "f161r/lines.tsv"
     ],
     "decryption": [
-     "f161/read_final.txt"
+     "f161r/decryption.tsv"
     ],
-    "summary": "Hautefort reports from Grenoble on Lesdiguières' estrangement, suspicion of the Huguenots and the threat of Spain and the Duke of Savoy in Dauphiné.",
+    "summary": "Hautefort recalls the Gouvernet dispute and reports an argument against suspecting the Huguenots. The proposed reference to the Inquisition remains conjectural.",
     "language": "fr",
-    "reading": "f161/reading_en.md",
-    "translation": "f161/reading_en.md",
-    "reading_review": {
-     "grade": "B",
-     "by": "integration review of PR #711 (AI agent, for the maintainers); not a person",
-     "date": "2026-11-27",
-     "note": "Read as sentences against f161/read_final.txt and f161/reading_en.md: Lesdiguières estranged, suspicion of the Huguenots, the Spaniard and the Duke of Savoy are in the decode and build sentences; holes at codes 15 and 17, C2, f2 and several runs without sure sense, more in ll. 1-5 and 12. Strict share 64/90 = 0.711, read in part. Not a second transcription; the images were checked in part on 16 Nov (about 110 signs of view 167); no person has checked the work."
-    },
-    "read_share": 0.711,
-    "state": "read in part"
+    "reading": "f161r/reading_fr.txt",
+    "translation": "f161r/reading_en.txt",
+    "read_share": 0.74,
+    "state": "read in part",
+    "note": "Earlier blind reading and review preserved separately. New edition awaits review.",
+    "clear_markup": "⟨⟩",
+    "cipher_words": 100,
+    "holes": 26
    },
    {
     "doc": "f158-161",
@@ -786,9 +793,9 @@
     "who": "minimumnz",
     "role": "solution",
     "date": "2026-12-11",
-    "covers": "fr. 15567 ff. 158r–158v, 160r, 160v, 161r ll. 15–26, 161v",
+    "covers": "fr. 15567 ff. 158r–158v, 160r, 160v, 161r, 161v",
     "source": "f161v/README.md",
-    "note": "With OpenAI Codex, sign transcription and partial reading of f. 161v, recto junction and first-hand evidence for C2 and 15. F. 160r, independent historical and dating comparisons, and evidence for 14. Middle leaves, evidence for y, C2 and the star, and primary-source comparisons. Also the addressed letter on both faces of f. 158, see f158-enclosure.md. Unmasked 160v lines 1–15 and proposed Revol with OpenAI Codex GPT-6 on 13 December."
+    "note": "With OpenAI Codex, sign transcription and partial reading of f. 161v, recto junction and first-hand evidence for C2 and 15. F. 160r, independent historical and dating comparisons, and evidence for 14. Middle leaves, evidence for y, C2 and the star, and primary-source comparisons. Also the addressed letter on both faces of f. 158, see f158-enclosure.md. Unmasked 160v lines 1–15 and proposed Revol with OpenAI Codex GPT-6 on 13 December. Restored 161r lines 1–14 and compared 208v and the diamond forms on 13 December."
    }
   ]
  }

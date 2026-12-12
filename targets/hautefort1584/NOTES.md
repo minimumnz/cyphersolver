@@ -233,7 +233,13 @@ On [f. 208r](f208r/README.md) Lesdiguières says he could accept nothing without
 
 The [unmasked reading of f. 160v lines 1–15](f160v/README.md) restores passages deliberately excluded from the earlier test. The report continues across *en cele cour et* and *mande en outre*. On line 14, seven signs after 15 give *de Reuol* with two revised identifications. Revol was in touch with Villeroy in early 1584. The identification, title and several pronouns are tentative. The earlier [reading and score](f160/reading_en.md) and its [review](f160v/earlier-review.json) refer to the masked version. The new edition counts 55/92 unbracketed words, with one gap of unknown extent.
 
+## F. 161r, lines 1–14, 13 December 2026
+
+The [restored passage](f161r/README.md) gives *haïr rien* and a probable parallel to the Glandaige dispute on 208v. A rising stroke on three diamonds may distinguish g from i. The literal output retains the earlier key.
+
 ## Remaining gaps
+
+- F. 161r line 8 after *sieur de*, compare the clear interruption on 207v.5. Codes 15 and 17 and the role of the isolated s remain uncertain. See [the comparison](f161r/README.md). - blocker: open-codes
 
 - F. 160v lines 1–15, especially the group after *retour* on line 10 and the title on line 14 — blocker: open-codes. See [the comparison](f160v/README.md). Check the reference to Revol against BnF fr. 16911.
 

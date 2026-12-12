@@ -1,0 +1,5 @@
+# F. 161r, lines 1–14 · minimumnz with OpenAI Codex GPT-6
+
+- 2026-12-13. Compared the November transcriptions with the right page of Gallica view 167 and enlarged details. Restored the masked signs and kept the interruption in clear script.
+- 2026-12-13. Compared the dispute with 208v and the interruption with 207v. Checked the proposed staff distinction on 158v and both portions of 161r. The third example is sensitive to contrast.
+- 2026-12-13. Replayed the unchanged key and recorded editorial conjectures separately. No changes to the blind test.
