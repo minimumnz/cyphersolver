@@ -2120,3 +2120,64 @@ For example both masks replace *en harto peligro* at 243 by
 `onhartopeligro` across a boundary. Unique answers can be wrong even
 with ten positions given. These overlapping controls include fragments
 of words and use the draft as reference. Keep both date words probable.
+
+### Price of passage without a list of numbers in Somoza I–XVII
+
+A bid for seized goods at León on 9 July 1544 supplies the full
+*quinientos e veinte pesos de oro* in [XVI, p. 266, third proclamation](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo16.pdf#page=268).
+Six pages later, [Pedro de los Ríos, f. 274](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo16.pdf#page=274)
+gives *quinientos e veinte e quinientos e treinta pesos* while
+discussing his uncertain recollection of what Miguel Martín had
+collected. These passages concern different transactions within a
+single case. Neither records Castillo's fare. I inspected the printed
+pages. The extracted text inserts *tava* inside the second passage
+after the first *quinientos e*, losing one occurrence of 520.
+
+I found these examples while searching the volumes, then tested how
+well prose selects the number. Run `python price_prose.py` for the
+masks or `python price_prose.py "$sample"/??.txt` with the seventeen
+layout files described above. The script normalizes v/u and y/i,
+rejoins words hyphenated across lines, and removes nonletters within
+each page. It takes every string of 17 letters immediately before
+*pesos*, even across word boundaries, without requiring a numeral.
+The stricter currency search requires *pesos de oro* at the same
+offset. For each face separately, withhold 137–277 from sign training.
+The last row also removes all words with the same normalized spelling
+as a word at 205–231. Unknown letters match anything.
+
+| Training, signs 205–221 | Before pesos, two lowest distinct mismatch counts | Before pesos de oro |
+| --- | --- | --- |
+| Initial recto | 0, 1 | 0, 6 |
+| Initial verso | 2, 3 | 2, 7 |
+| Reviewed recto, either exclusion | 0, 1 | 0, 7 |
+| Reviewed verso | 0, 1 | 0, 6 |
+| Reviewed verso, price words removed | 0, 1 | 0, 5 |
+
+All six choose the same unique string *quinientoseueinte* among
+4,186 distinct strings in 5,701 windows. Requiring the longer currency
+leaves 1,635 strings in 2,155 windows and only the León bid for the
+winner. With the shorter currency the other exact example is
+[XIII, p. 147, answer VIII](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo13.pdf#page=149).
+Compare [XV, p. 220](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo15.pdf#page=222).
+Both describe 907 pesos of low-grade gold sent with Rodrigo González.
+The parallel uses *y* where XIII uses *e*, explaining the runner-up.
+Counting these reports as independent testimony would overstate the
+evidence. With lengths 16–18 and edit distance, only the same 520
+string scores zero on the reviewed masks. The shorter *trinta*
+costs three edits on the reviewed verso, two when removing price
+words also removes the e at 491, the only verso witness for 217.
+
+**The boundary at 202.** Extending to 20 letters before *pesos*
+leaves no exact hit. The closest reviewed result begins with *sen*
+from *bienes en*, two disagreements with *sor*. As a separate
+word-level check, 319 tokens of *quinientos* have a predecessor and
+*pesos* within the next six tokens on that page. Of 64 predecessors,
+only *por* is three letters long and within one change of *sor*.
+Both hits are *cada vno por quinientos pesos* in the same surety
+record for Juan de Ampudia. Rodrigo del Castillo appears among the
+witnesses to Ampudia's acceptance of office on [that page, XVII,
+p. 310](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo17.pdf#page=312).
+A per-person obligation differs from a charter price. This comparison
+neither gives p for the sign at 202 nor rules out *son* in a different
+construction. Keep *por* probable and retain the separate 530 in
+Castillo's memorial.
