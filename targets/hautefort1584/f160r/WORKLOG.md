@@ -7,3 +7,8 @@
 5. Compared the end of the recto with the first signs of the verso, replayed all 18 lines, and counted good and doubtful words. A further reader compared the French and English as sentences and independently checked the physical page turn. The royal title or stray d, the Chastillon clause and the run after Servain remain open.
 
 The same claim now covers the two faces of f. 158. The first twenty lines had an unreviewed mechanical output. Rechecking them and transcribing the rest yielded 26 recto and 11 verso rows. Three AI readers separately worked from sections of the manuscript, then another checked the two assembled readings and translations. Counting the two opening marks and each of the two recto gaps as one estimated word gives 171/213 unmarked on the recto. The verso has 57/70. See [the sources, readings and replay commands](../f158-enclosure.md).
+
+# 13 December 2026
+
+- OpenAI Codex GPT-6 for minimumnz. Checked the two Gallica details and all six grouped or split 14 candidates across the first-hand tables. Only 158r.18 and 160r.14 share se … ouir. Grouped the pair after Servain in proposed mode. Kept literal replay unchanged and left fait and qu’il bracketed.
+- Revised the French, English and count. Replayed all eight first-hand sections and archived the earlier review. The automatic reading check accepts 1 of 11 French segments. Requested fresh review.

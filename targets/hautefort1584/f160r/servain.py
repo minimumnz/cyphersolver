@@ -1,0 +1,51 @@
+"""Find all first-hand 14 candidates, including unjoined figures."""
+import csv
+import json
+from pathlib import Path
+import subprocess
+import sys
+
+HERE = Path(__file__).resolve().parent
+BASE = HERE.parent
+key = json.loads((BASE / "key_hand1_v3.json").read_text())
+matches = []
+sites = []
+for path in sorted(BASE.glob("f1*/lines.tsv")):
+    with path.open(encoding="utf8") as src:
+        rows = list(csv.DictReader(src, delimiter="\t"))
+    # Keep the row and original token index even after collapsing adjacent 1 and 4.
+    seq = []
+    for row in rows:
+        for i, sign in enumerate(row["signs"].split(), 1):
+            if sign == "4" and seq and seq[-1][1] == "1":
+                seq[-1] = seq[-1][0], "1 4"
+            else:
+                seq.append((f"{path.parent.name}.{row['line']}.{i}", sign))
+    for i, (site, sign) in enumerate(seq):
+        if sign not in {"1 4", "14"}:
+            continue
+        sites.append(site)
+        left = [s for _, s in seq[max(0, i-2):i]]
+        right = [s for _, s in seq[i+1:i+5]]
+        text = "".join(key.get(s, "?") for s in left + right)
+        print(site, left, sign, right, text)
+        if text == "seouir":
+            matches.append(site)
+    raw = subprocess.check_output([sys.executable, BASE / "f161v/replay.py",
+                                   "--folio", path.parent.name], text=True)
+    assert raw == (path.parent / "decryption.tsv").read_text()
+
+assert len(sites) == 6 and matches == ["f158r.18.11", "f160r.14.10"]
+proposal = subprocess.check_output([sys.executable, BASE / "f161v/replay.py",
+                                    "--folio", "f160r", "--proposed"], text=True)
+assert "seruainse[fait?]ouirilauoitgrand" in proposal
+assert "icoebape" in proposal
+with (HERE / "lines.tsv").open(encoding="utf8") as src:
+    words = " ".join(row["reading"] for row in csv.DictReader(src, delimiter="\t")).split()
+assert words == (HERE / "reading_fr.txt").read_text().split()
+entry = next(e for e in json.loads((BASE / "profile.json").read_text())["outcome"]["texts"]
+             if e.get("reading") == "f160r/reading_fr.txt")
+holes = sum("[" in w for w in words)
+assert (len(words), holes) == (entry["cipher_words"], entry["holes"])
+assert round(1 - holes/len(words), 3) == entry["read_share"]
+print(len(words) - holes, "of", len(words), "unbracketed")

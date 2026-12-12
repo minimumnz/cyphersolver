@@ -631,16 +631,11 @@
     "translation": "f160r/reading_en.txt",
     "summary": "Espiart’s cousin and the warning conveyed through Plesis. Hautefort suspects Servain because he spent so long in Montpellier. Chastillon’s role is discussed.",
     "language": "fr",
-    "read_share": 0.833,
+    "read_share": 0.835,
     "state": "read in part",
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #1829 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "independent": true,
-     "note": "Replay reproduces decryption.tsv; French sentences on Espiart's cousin, Servain, Chastillon and Montpellier; 105 of 125 words unmarked (0.84). B: code 14 and Chastillon's role conjectural."
-    }
+    "cipher_words": 127,
+    "holes": 21,
+    "note": "The comparison with 158r.18 suggests grouping 1 and 4 after Servain. Previous review archived at f160r/earlier-review.json. Revised passage awaits review."
    },
    {
     "doc": "f158-161",

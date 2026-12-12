@@ -8,7 +8,7 @@ Hautefort tells Villeroy that Espiart's cousin could clear up a doubt about a wa
 
 All eighteen cipher lines on the recto are included. The clear salutation and the reference to another enclosed cipher precede line 1. The first enciphered group reads `40`. The last word on the page is *entendement*. The earlier edition supplies *du [personnaige] joinct …* on the verso. The image confirms the first twelve signs as `9 X 3 8 O S P 2 4 H + Q`, giving *dupersonaige* (single n). The `3` under a small interlinear mark is missing from the earlier masked transcription. The English includes these first two words to finish the phrase. [Verso detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/680,790,3620,1330/1300,/0/default.jpg) We inspected the high-resolution BnF scans and used Brice Dudout’s first-hand key derived from Satoshi Tomokiyo’s chart. This recto was part of Dudout’s key-development material. Its complete cipher text and reading did not appear in the target at revision `a613365d6`. [Earlier verso reading](../f160/reading_en.md) · [Tomokiyo’s chart](https://cryptiana.web.fc2.com/code/henryiii.htm#Hautefort)
 
-The editorial column assigns each word to the line where it starts, except *n’estoit*, placed together on line 13. Manuscript dividers are `/`. Conjectures appear in brackets, including expansions of codes still under review. Contractions count as one word. The unresolved run in line 14 is estimated at two words. On that convention, 105 of 126 words on this page are unbracketed (83.3%). No document-wide percentage follows from this count. The labels `g` and `◊` preserve visible shapes with unassigned values.
+The editorial column assigns each word to the line where it starts, except *n’estoit*, placed together on line 13. Manuscript dividers are `/`. Conjectures appear in brackets, including expansions of codes still under review. Contractions count as one word. Count a word with any bracket, including the contraction in line 13, as a hole. In this revision 106 of 127 words are unbracketed (83.5%). No document-wide percentage follows from this count. The labels `g` and `◊` preserve visible shapes with unassigned values.
 
 ## Historical cross-checks
 
@@ -26,8 +26,44 @@ Larry Beck’s proposed title for `17` works on three distinct names here, *le [
 
 - **Lines 1–5.** We retain the initial `40` and the star-shaped sign as separate, unresolved groups. Plain and round-headed variants of the s/m sign can be hard to distinguish, particularly in *Espiart, esclaircisiés, vous* and *ainsi*. The looped t-form in *doubtois* recurs in *estre* on line 7 and fits Tomokiyo's t column. The mark before line 4’s initial **e** resembles a small caret where the sense calls for *de*. The frozen output *le roi d en donoit au [*]* admits more than one division. *Le roi de N. donoit* is also possible. The independent February account identifies the two kings in that episode but cannot decide the sign's value.
 - **Lines 6–11.** *Aparence* requires changes to *auarsnce*. *Mesme* requires a value for the penultimate sign of the word, transcribed `y`. Two further examples in *mesmement* and *Marseile* supply that probable value, **m**, on f. 161r (see [comparison](../middle-leaves.md#key-evidence-and-remaining-doubts)). The relative after *sejour* is implicit. *Penser* spans lines 9–10. The initial consonant is an unassigned looped shape and the fourth letter is obscured by the library stamp. Line 10 has *quele autre cause*, probably modern *quelle autre cause*. *Ocasion* is a contextual reading of *onamion*.
-- **Lines 12–16.** *Sobsoner* suggests *soupçonner*. The letter **n** after *Chastilon* is visible at the end of line 12. Line 13 begins *esoit*. The likely *n’estoit* can be read literally as negative, but the force of *ne* after the expression of suspicion is uncertain. Line 14 has `sebaouir` between *Servain* and *il avoit*. Its word division and meaning are open. The following *conversation* can mean habitual association. Line 16 gives `i coebape`; *qui combatte* makes sense in the clause about what weighs against suspicion, but remains conjectural.
+- **Lines 12–16.** *Sobsoner* suggests *soupçonner*. The letter **n** after *Chastilon* is visible at the end of line 12. Line 13 begins *esoit*. The likely *n’estoit* can be read literally as negative, but the force of *ne* after the expression of suspicion is uncertain. Line 14 has `sebaouir` after *Servain*. The comparison below suggests *se [?fait] ouïr*. The following *conversation* can mean habitual association. Line 16 gives `i coebape`; *qui combatte* makes sense in the clause about what weighs against suspicion, but remains conjectural.
 - **Lines 17–18.** The two shapes after *cognoisance que* form the number `20`, matching *nous* on f. 161v. The frozen key and the existing verso reading give the join *de la groseur de l’entendement | du personnaige*. [Comparison on f. 161v](../f161v/README.md)
+
+## What Servain said
+
+In the sentence about Chastillon, the former gap after Servain has a
+parallel in the preceding letter. Compare the two crops of Français
+15567. The numbered positions count both figures separately on 160r
+and count the grouped code once on 158r, as in the sign tables.
+
+| Page | Before | Figures | After | Following signs |
+|---|---|---|---|---|
+| [158r.18, starting at sign 9](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f164/5680,3790,1350,395/max/0/default.jpg) | S Q | 14 | P X ^ O | B W Q |
+| [160r.14, starting at sign 8](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f166/5100,4660,1950,400/max/0/default.jpg) | S 8 | 1 4 | P X ^ O | v W |
+
+Both have a short upright and a crossed 4 before the same four
+signs. Q and 8 both give e. The frozen key thus gives *se … ouir*
+twice. [158r.18](../f158r/lines.tsv) continues *que le roi l’a
+mandé*. Here the hook and barred loop give literal *il*. Reading
+the hook as *qui* before l, as in [161r.12](../f161r/README.md),
+gives *qu’il*. I propose *le dit Servain se [fait] ouïr [qu’il]
+avoit grand conversation avec luy*. The English takes this as
+Servain making it known that he associated closely with the man
+under discussion. Who exactly the pronouns denote, the force of
+the preceding negative and the idiom remain uncertain.
+
+This comparison supports grouping the digits. The expansion *fait*
+remains a conjecture in both sentences. The earlier reading of 14
+in *du long sejour il a [fait] à Montpelier* supplies a separate
+grammatical check. Two other adjacent 1 and 4 pairs in the first
+hand do not have the same frame. On line 16 the proposed *combatte*
+needs ba, as does *bastilon* on 161v.3. The proposed replay groups
+only the newly identified occurrence and leaves the hook as i.
+The literal output and sign columns stay unchanged.
+
+The [earlier review](earlier-review.json) covered the text with
+a two-word gap. The new reading awaits review. The automatic French
+check flags ten of eleven segments, including ones with conjectures.
 
 ## Replay
 
@@ -36,6 +72,7 @@ Run from the repository root. The proposed mode displays tentative code values, 
 ```sh
 python targets/hautefort1584/f161v/replay.py --folio f160r | diff - targets/hautefort1584/f160r/decryption.tsv
 python targets/hautefort1584/f161v/replay.py --folio f160r --proposed
+python targets/hautefort1584/f160r/servain.py
 ```
 
 Source gallica.bnf.fr / Bibliothèque nationale de France. Transcription and reading by minimumnz with OpenAI Codex, 11 December 2026.

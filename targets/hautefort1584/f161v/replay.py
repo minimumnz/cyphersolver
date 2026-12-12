@@ -18,7 +18,12 @@ if args.proposed:
 with (folder.parent / args.folio / 'lines.tsv').open() as source:
     for row in csv.DictReader(source, delimiter='\t'):
         output = []
-        for sign in row['signs'].split():
+        signs = row['signs'].split()
+        if args.proposed and args.folio == 'f160r' and row['line'] == '14':
+            # Compare 158r.18. Keep both figures separate in the literal replay.
+            assert signs[7:17] == 'S 8 1 4 P X ^ O v W'.split()
+            signs[9:11] = ['14']
+        for sign in signs:
             if sign.startswith('clear-'):
                 output.append('⟨' + sign[6:] + '⟩')
             elif sign in ('/', 'DEL'):
