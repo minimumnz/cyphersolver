@@ -136,7 +136,7 @@ This is a retrospective reading.
 * Lines 12–15. The working output *sapendent* needs one change
   for *s’attendent*. The [comparison of the forked signs](../f158-enclosure.md#the-word-across-lines-24-and-25)
   suggests tt for Z. The upper loop at 12.22 supplies the initial s. The next
-  clause begins *ie sca[◊]*, probably *je scay*. Line 14 contains one
+  clause begins *ie sca[◊]*, read as *je scay* by [comparison of the short diamonds](../diamonds.md). Line 14 contains one
   plain and one barred descender after L. Pass 2 had an extra divider
   and Q here. I read the initial curled stem as b (f, compare *fault*
   on line 11) and the figure with a horizontal top as T (q, compare
@@ -166,9 +166,9 @@ The check compares every line with pass 2, allowing for the two
 segmentation changes. Of 58 aligned positions previously marked with
 !, 48 keep the same label. It checks the count of 387 groups excluding
 dividers and the cancellation, the literal output and the connected
-reading. Words can cross lines. **65 of 92**
+reading. Words can cross lines. **68 of 92**
 space-separated words have no brackets, including normalized accents
-and u/v or i/j. The other 27 include the gap of unknown extent.
+and u/v or i/j. The other 24 include the gap of unknown extent.
 This is a count for the passage only. The earlier review assessed the
 masked text. The automatic French reading check flags all six sentences
 (0/6 clean). The new reading awaits review.

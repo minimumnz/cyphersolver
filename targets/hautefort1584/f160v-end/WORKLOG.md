@@ -1,0 +1,1 @@
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared all nine ◊ sites with short ^ forms and the clear diray. Updated the French, English and counts as documented in ../diamonds.md. No changes to the frozen key or literal output.

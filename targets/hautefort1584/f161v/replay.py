@@ -15,7 +15,7 @@ if args.proposed:
         key['P2'] = '[tout?]'
     key.update({'C2': '[f/ff?]', '15': '[dit?]'})
     key.update({'14': '[fait?]', '17': '[sieur?]', 'y': '[m?]', '*': '[roi?]',
-                '33': '[est?]', '32': '[mais?]', '◊': '[y?]'})
+                '33': '[est?]', '32': '[mais?]', '◊': '[i/y]'})
 
 with (folder.parent / args.folio / 'lines.tsv').open() as source:
     for row in csv.DictReader(source, delimiter='\t'):

@@ -366,10 +366,10 @@
     "language": "fr",
     "reading": "f160v/reading_fr.txt",
     "translation": "f160v/reading_en.txt",
-    "read_share": 0.706522,
+    "read_share": 0.73913,
     "state": "read in part",
     "cipher_words": 92,
-    "holes": 27,
+    "holes": 24,
     "note": "Unmasked edition after comparing the upper and lower curls. One gap after retour of unknown extent, counted once. The previous B review applies to the masked text only, preserved in f160v/earlier-review.json."
    },
    {
@@ -631,10 +631,10 @@
     "translation": "f160r/reading_en.txt",
     "summary": "Espiart’s cousin and the warning conveyed through Plesis. Hautefort suspects Servain because he spent so long in Montpellier. Chastillon’s role is discussed.",
     "language": "fr",
-    "read_share": 0.835,
+    "read_share": 0.843,
     "state": "read in part",
     "cipher_words": 127,
-    "holes": 21,
+    "holes": 20,
     "note": "The comparison with 158r.18 suggests grouping 1 and 4 after Servain. Previous review archived at f160r/earlier-review.json. Revised passage awaits review."
    },
    {
@@ -650,16 +650,11 @@
     "translation": "f160v-end/reading_en.txt",
     "summary": "Hautefort will inquire about what Espiart’s cousin delivered to Gouvernet and leans toward Councillor Marquet’s opinion.",
     "language": "fr",
-    "read_share": 0.857,
+    "read_share": 0.898,
     "state": "read in part",
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #1829 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "independent": true,
-     "note": "Replay reproduces decryption.tsv; 42 of 49 words unmarked (0.86); joins the measured ll. 1–15. B: the m-shaped value and the star (roi?) are proposals."
-    }
+    "note": "Diamond comparison in diamonds.md. Previous review archived at f160v-end/earlier-review.json. Revised text awaits review.",
+    "cipher_words": 49,
+    "holes": 5
    },
    {
     "doc": "f158-161",
@@ -717,16 +712,11 @@
     "translation": "f158v/reading_en.txt",
     "summary": "The writer questions a man’s integrity. Maugiron left yesterday and fell ill at probable Moyrenc (Moirans). News from Languedoc is enclosed.",
     "language": "fr",
-    "read_share": 0.814,
+    "read_share": 0.829,
     "state": "read in part",
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #1829 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "independent": true,
-     "note": "Replay reproduces decryption.tsv; French sentences (Maugiron left yesterday, fell ill at Moyrenc, news from Languedoc enclosed); 58 of 71 words unmarked (0.82). B: ◊ = y rests on interlinear marks, 33 = est is a proposed expansion."
-    }
+    "note": "Diamond comparison in diamonds.md. Previous review archived at f158v/earlier-review.json. Revised text awaits review.",
+    "cipher_words": 70,
+    "holes": 12
    }
   ],
   "key_file": [
