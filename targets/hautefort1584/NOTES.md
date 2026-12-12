@@ -2,7 +2,7 @@
 
 Status: in progress
 
-The [complete French and English edition of Hautefort’s letter to Villeroy](f207-209/README.md) covers all 136 lines of Français 15568, ff. 207r–209v (#2841). The PR review of #1831 recounted 896 unmarked words in 972 minimum positions. The document is read in part. The figures below also cover separate letters and earlier stages of work.
+The [complete French and English edition of Hautefort’s letter to Villeroy](f207-209/README.md) covers all 136 lines of Français 15568, ff. 207r–209v (#2841). The PR review of #1831 recounted 896 unmarked words in 972 minimum positions. The [currency ending](f207r/escus.md) brings the revised text to 897/972 pending review. The document is read in part. The figures below also cover separate letters and earlier stages of work.
 
 **Read in part** (16 Nov 2026). Reading review of ff. 161r, 160v and 207v: integration review of PR #711 (AI agent for the
 maintainers, 27 Nov 2026, grade B), replacing the contributor's own; **no person has checked the work**, and no second

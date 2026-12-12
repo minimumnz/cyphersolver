@@ -1,0 +1,1 @@
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared 6.27 against 22 labelled S and K signs in lines 1–14. Read S, regenerated the literal output and both joined texts, and archived the earlier page and whole-letter reviews. See escus.md. The double z on line 5 remains unresolved.

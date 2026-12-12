@@ -396,15 +396,10 @@
     "summary": "Calignon reports the duke of Savoy’s offer to Lesdiguières and the warning sent to the king of Navarre. Hautefort assesses what he heard and the risk to France if the young prince falls.",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.922,
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #1831 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "independent": true,
-     "note": "All six replays with the unchanged key_hand2.json reproduce their decryption.tsv; join_reading.py reproduces the joined French and English. Recount: 896 unmarked, 70 conjectural, 6 gaps of 972 minimum positions (0.922). French narrative (fr-1600-letters first) across the five page joins; f. 209v ll. 4, 5, 9 checked sign by sign on view 218. Per page: 207r 183/202, 207v 148/165, 208r 177/191, 208v 166/184, 209r 166/172, 209v 60/63. B, read in part: gaps at f. 207r (4), the f. 207v interruption and f. 208v l. 24; codes 13, 14, 15, 16, 32, 33 and the rr/c/p/t sign values are proposals; the earlier blind test covered f. 207v ll. 1-11 only."
-    }
+    "read_share": 0.923,
+    "cipher_words": 972,
+    "holes": 75,
+    "note": "207r.6.27 read as S in escus. Previous review archived in f207-209/earlier-review.json. Revised text awaits review."
    },
    {
     "doc": "fr15568-f207-209",
@@ -420,15 +415,10 @@
     "summary": "Calignon reports how Lesdiguières came to meet Seigneur Alexandre at modern Remollon near Gap. The next morning Lesdiguières went out for recreation in the direction from which Alexandre was expected.",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.906,
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #1831 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "independent": true,
-     "note": "Page of the continuous edition (whole-letter entry, read in part, 0.922). Replay with the unchanged key_hand2.json reproduces f207r/decryption.tsv; 183 of 202 French words unmarked in the recount. Gaps at four places on the page. B: graded with the whole letter; codes and the rr/c/p/t sign values are proposals."
-    }
+    "read_share": 0.911,
+    "cipher_words": 202,
+    "holes": 18,
+    "note": "207r.6.27 read as S in escus. Previous review archived in f207r/earlier-review.json. Revised text awaits review."
    },
    {
     "doc": "fr15568-f207-209",
