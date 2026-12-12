@@ -1636,8 +1636,8 @@ and positions, every [local change](texts/working_changes.tsv), the
 letters of each spaced line, and the separately aligned Comiac report.
 Use one-based indices in texts/transcription.txt. A dash in the value
 column means no output. A replacement may expand a group at one site
-and leave the other sites empty, as at R30.8–13. The 361 changes
-include 51 such empty values or omissions. A question mark includes
+and leave the other sites empty, as at R30.8–13. The 366 changes
+include 52 such empty values or omissions. A question mark includes
 labels without a key entry. Spaces, apostrophes and angle quotes are
 editorial and ignored for the letter check.
 
@@ -1738,6 +1738,59 @@ curl -fsSL "$base/f159/6810,5350,1100,400/1100,/0/default.jpg" -o "$work/garde2.
 curl -fsSL "$base/f160/1520,3890,1150,220/1150,/0/default.jpg" -o "$work/bien.jpg"
 curl -fsSL "$base/f160/1580,1390,1350,220/1350,/0/default.jpg" -o "$work/bien2.jpg"
 python bien.py "$work"
+~~~
+
+## A possible *peu de chose* across R18 and R19
+
+I propose *c’estoict [p]eu de | de c[h][o]se*, possibly “it was a
+small matter” if one *de* is repeated in error. Both remain in the
+working text. This fits the later comparison of four or five peasants
+with the wider interests of the kingdom. The intervening words are
+damaged and I cannot tell who said it.
+
+Run `python chose.py` to check all five-sign windows within each
+filed line. Require c at the first site and se at the last two
+under the original key. No changes from the working text enter
+this search.
+
+| Site | Filed | Key |
+| --- | --- | --- |
+| R11.23 | c + 3h W s | chose |
+| R19.3 | c 3 ? W s | cu?se |
+| V10.9 and V14.6 | c + 3h oo e | chose |
+
+The verso pair repeats one spelling. The closest comparison is
+R11 in *toutes choses*. The damaged group has a strong upright
+and a crossing stroke after c, then a low curve before omega.
+The upright could be part of a plus. The tall top of R11’s 3h
+is missing here. Pass one saw just one sign in the middle,
+pass two saw two. Even accepting two leaves *cause* or *cesse* possible on length alone.
+The table describes the sample in this letter and cannot select
+the missing letters by itself.
+
+At the end of R18 I follow pass two’s 6 e and read two waves
+as u with Kvant’s WAV2. Compare the three distinct waves earlier
+on the same line for *par* in *parole*. The faint loop before
+epsilon could be a circle, so p remains tentative. In the filed
+numbering this replaces 42 with e and leaves 43 empty. It keeps
+the u at 44. All three streams agree on diamond and epsilon
+twice. Of the 69 adjacent line pairs in filed order only this
+pair repeats two identical signs at the boundary. A repetition
+is one explanation. The letters could also belong to a different
+word division.
+
+For the visual comparison use [Gallica view 159](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f159.item).
+The strips in chose.png show the end of R18, start of R19, R11
+and R19 again with grey values below 80 in black. The last strip
+isolates dark ink without assigning a writing order.
+
+~~~sh
+base=https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n
+for x in 5790 7230; do
+  curl -fsSL "$base/f159/$x,3480,1500,400/1500,/0/default.jpg" -o "$work/mot$x.jpg"
+done
+curl -fsSL "$base/f159/6980,2510,900,200/900,/0/default.jpg" -o "$work/chose11.jpg"
+python chose.py "$work"
 ~~~
 
 ## Escalation

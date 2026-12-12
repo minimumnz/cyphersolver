@@ -54,14 +54,16 @@ R16 ‹ueul antreprendre› les armes et rentrer a la guerre ‹lao›
 
 Bellièvre and the writer address the king, probably Navarre. The
 opening spelling *Casse* and later *Cale* differ. The damaged passage
-appears to mention four or five peasants. The speaker is uncertain.
+may call it a small matter to ruin four or five peasants. This
+interpretation treats the second *de* as a repetition. The words
+linking the two phrases and the speaker’s identity remain uncertain.
 The writer reports a request to refrain from action even under express
 orders. He answers that he owes service to the king alone.
 
 ~~~
 R17 ‹?› lors que [Mr] de belieure et moy parlions au leroy hl sur le fai?t
-R18 du cale ‹le pun?int› la parole et dist que c'estoict ‹punu de›
-R19 ‹decu?se die ce parbre de popoict› ruyner que quatre ou c
+R18 du cale ‹le pun?int› la parole et dist que c'estoict [p]eu de
+R19 de c[h][o]se ‹die ce parbre de popoict› ruyner que quatre ou c
 R20 in[q] paisans qu'il n'y failoict auoir tant d[e]sguart
 R21 au pris du ‹g[e][n]aral› de ce royaume et sur ce leroy hl me dis
 R22 t qu'il me prioit qu'encores que ie usse plus particulier et expr
