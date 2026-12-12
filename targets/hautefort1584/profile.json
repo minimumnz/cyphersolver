@@ -396,10 +396,10 @@
     "summary": "Calignon reports the duke of Savoy’s offer to Lesdiguières and the warning sent to the king of Navarre. Hautefort assesses what he heard and the risk to France if the young prince falls.",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.925,
+    "read_share": 0.945,
     "cipher_words": 972,
-    "holes": 73,
-    "note": "Read G in Alexandre and vous a pleu. 207r.6.27 read as S in escus. Previous review archived in f207-209/earlier-review.json. Revised text awaits review."
+    "holes": 53,
+    "note": "Read 15 as dict. Read G in Alexandre and vous a pleu. 207r.6.27 read as S in escus. Previous review archived in f207-209/earlier-review.json. Revised text awaits review."
    },
    {
     "doc": "fr15568-f207-209",
@@ -415,10 +415,10 @@
     "summary": "Calignon reports how Lesdiguières came to meet Seigneur Alexandre at modern Remollon near Gap. The next morning Lesdiguières went out for recreation in the direction from which Alexandre was expected.",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.911,
+    "read_share": 0.926,
     "cipher_words": 202,
-    "holes": 18,
-    "note": "207r.6.27 read as S in escus. Previous review archived in f207r/earlier-review.json. Revised text awaits review."
+    "holes": 15,
+    "note": "Read 15 as dict. 207r.6.27 read as S in escus. Previous review archived in f207r/earlier-review.json. Revised text awaits review."
    },
    {
     "doc": "fr15568-f207-209",
@@ -434,10 +434,10 @@
     "language": "fr",
     "summary": "Alexandre offers Lesdiguières a cavalry or infantry command or the means to make war on his own. The looped lambda in guerre and guerres helps identify rr in five further words.",
     "state": "read in part",
-    "read_share": 0.903,
-    "note": "Read G in Alexandre on line 8. Earlier B review archived in f207v/earlier-review.json. Revised text awaits review.",
+    "read_share": 0.939,
+    "note": "Read 15 as dict. Read G in Alexandre on line 8. Earlier B review archived in f207v/earlier-review.json. Revised text awaits review.",
     "cipher_words": 165,
-    "holes": 16
+    "holes": 10
    },
    {
     "doc": "fr15568-f207-209",
@@ -453,15 +453,10 @@
     "summary": "Lesdiguières asked about the king of Navarre’s role. His insistence on the king’s knowledge and consent ended the exchange. Calignon said he later regretted speaking so soon and alerted the king at once.",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.927,
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #1831 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "independent": true,
-     "note": "Page of the continuous edition (whole-letter entry, read in part, 0.922). Replay with the unchanged key_hand2.json reproduces f208r/decryption.tsv; 177 of 191 French words unmarked in the recount. B: graded with the whole letter; codes and the rr/c/p/t sign values are proposals."
-    }
+    "read_share": 0.963,
+    "note": "Read 15 as dict. Earlier B review archived in f208r/earlier-review.json. Revised text awaits review.",
+    "cipher_words": 191,
+    "holes": 7
    },
    {
     "doc": "fr15568-f207-209",
@@ -477,10 +472,10 @@
     "summary": "Hautefort distinguishes the kings of Navarre and France. He explains why he hesitated to report what Lesdiguières said while they were settling a quarrel.",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.908,
-    "note": "Read G in a on line 8. Earlier B review archived in f208v/earlier-review.json. Revised text awaits review.",
+    "read_share": 0.924,
+    "note": "Read 15 as dict. Read G in a on line 8. Earlier B review archived in f208v/earlier-review.json. Revised text awaits review.",
     "cipher_words": 184,
-    "holes": 17
+    "holes": 14
    },
    {
     "doc": "fr15568-f207-209",
@@ -496,15 +491,10 @@
     "summary": "Calignon volunteered his account. Hautefort fears that the prince still expects to profit from the ruin of France, sustained by his prospect of marriage to a Spanish infanta.",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.965,
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #1831 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "independent": true,
-     "note": "Page of the continuous edition (whole-letter entry, read in part, 0.922). Replay with the unchanged key_hand2.json reproduces f209r/decryption.tsv; 166 of 172 French words unmarked in the recount. Labelled read in part, not read: one page of a letter read in part, with proposed code values; the author's A grade was self-review. B: graded with the whole letter; codes and the rr/c/p/t sign values are proposals."
-    }
+    "read_share": 0.971,
+    "note": "Read 15 as dict. Earlier B review archived in f209r/earlier-review.json. Revised text awaits review.",
+    "cipher_words": 172,
+    "holes": 5
    },
    {
     "doc": "fr15568-f207-209",
