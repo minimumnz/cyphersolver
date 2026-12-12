@@ -1480,6 +1480,67 @@ of the phrase about other places in Rouergue is less clear.
   the ones after *Suplice* and *Rouergue*. The proposed negative
   depends on those choices. All edits are local to the replay.
 
+## Four or five peasants and a qualification to the request (R19–23)
+
+Run `python paisans.py` to compare the two occurrences of *quatre*
+and replay the text up to *contre le*. To make paisans.png, use
+r151.jpg and rlow.jpg above plus these details of [view 159](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f159.item).
+
+~~~sh
+base=https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n
+for x in 5730 7230; do
+  curl -fsSL "$base/f159/$x,3480,1500,650/1500,/0/default.jpg" -o "$work/dit$x.jpg"
+done
+python paisans.py "$work"
+~~~
+
+> … ruyner que quatre ou c |
+> in[q] paisans qu'il n'y failoict auoir tant d[e]sguart |
+> au pris du g[e][n]aral de ce royaume et sur ce le roy hl me dis |
+> t qu'il me prioit qu'encores que ie usse plus particulier et expr |
+> es comand[e]ment du [le roy] ie n'entreprince rien contre le …
+
+A speaker seems to dismiss the ruin of “four or five peasants”
+as a small matter compared with the wider interests of the kingdom.
+That is a proposed sense of reported speech. R18–19 is overwritten
+and I cannot identify that speaker or establish a count of victims.
+After *sur ce* the king with the hl modifier (probably Navarre)
+asks the writer to do nothing against the man called Cale here,
+even if the writer should have a more specific and express order
+from the king. This is a conditional clause. It does not establish
+that such an order had arrived. See cale.py for the rest.
+
+### Checks on the sheet
+
+1. Compare the long lower curves of R19.39 and R20.3 with R33.40
+   in *quatre*. R19.39 is y in pass two. R20.3 could be y per the
+   same pass. This would extend q to a word ending, outside the
+   before-u cases in comiac.py. The loop is less complete here,
+   so keep the q tentative.
+2. Use the second pass ending 3h 3 c (ou c). The faint trace
+   after c might be another 7, as filed. Keeping both gives
+   *ciin[q]*. After the heavy vertical line I see the arch of
+   P and a separate barred sign, as in pass one's P ±. Use that
+   pair for *pa* in place of the filed / ft group. The rest of
+   *isans* is unchanged. At R20.17 read the short 7 as i. For
+   *d[e]sguart* the filed c needs e and the apparent plus looks
+   like plain P4. R20.11 follows bowl.py.
+3. At R21.9–15 the first pass gives e after the plain 4. The
+   next sign resembles the slashed oval for n of impuny.py.
+   Keep the following A as a. *Genaral* for *general* is still
+   conjectural. Take the first pass *e M* after *royaume* and
+   its *sur ce* without the extra 3. Use plain m at .25 and .38.
+4. The crossed diamond on R22 supplies ss in *ie usse*. Pass
+   two has one following epsilon and also supports the shorter
+   *me prioit* in bowl.py. Read the waves as par and the low
+   loop as x (vingtz.py). The first sign on R23 is partly under
+   the stamp. The dark lambda at R23.5 fits m in [Tomokiyo's
+   chart](https://cryptiana.web.fc2.com/code/henryiii.htm#Matignon1).
+   The contributors disagree on lambda elsewhere. This trial is
+   local and needs an e for the c at R23.9. Keep single m before
+   a and the unusual c in *entreprince*. Original keys and scores
+   are unchanged.
+
 ## Escalation
 
 - [x] known-keys: Tomokiyo's Matignon's Cipher-1 table applied and extended. It is a different cipher from the
