@@ -908,6 +908,75 @@ The first two rows compare the names and the possible x. The
 last two show the blotted sign and three loop comparisons.
 
 
+## 13 December 2026 · En or ne in the reported threat, V06–11
+
+I would retain the written order **en** at V07.14–15. Reversing
+the signs to *ne* changes what would prompt retaliation. The
+surrounding condition now has a possible positive reading.
+
+> … il s’altera for | t et dist que si l’on en faisoit prendre ou mourir
+> | un [?] il auroict reuenche de deux. Ce prince a tousiours
+> | a ceste heure a la bouche qu’il montera a c[?]eual …
+
+A possible sense is “He became very agitated and said that if
+one of them were seized or put to death, he would take revenge
+on two. This prince keeps saying these days that he will mount
+his [horse] …” The French has no noun after *deux*. The apparent
+one-for-two threat is reported speech. Its precise meaning, the
+identity of the two and whether anything followed are open.
+The preceding complaint about Puymirol is consistent with the
+request for justice described by [Navarre on 10 May 1584](https://fr.wikisource.org/wiki/Recueil_des_lettres_missives_de_Henri_IV%2F1584%2F10_mai_%E2%80%95_Au_Roy%2C_mon_souverain_seigneur_%282%29).
+That letter is background only. It does not verify the threat.
+
+### Three order checks on one leaf
+
+[Dudout’s reading](reading.md) has *ne* and supplies *le* before
+*laissoit*. [Kvant’s ledger](contributor_tydverk/reading_f151v_words.tsv)
+recovers *faisoyt* but treats the written *en* as a reversal.
+Both verso passes and the filed stream agree on all three pairs
+below. The image shows the same two strokes after an epsilon on
+V07 and V09, and before one on V11.
+
+| Filed signs | With SLH as n | Context |
+| --- | --- | --- |
+| V07.14–15 e // | en | si l’on en faisoit … un |
+| V09.42–43 e // | en | en followed by V10 *treprent* |
+| V11.1–2 // e | ne | *ie* at the end of V10, then *ne luy en uoy grand moyen* |
+
+The last line gives a plausible reaction, “I see little means for
+him to do so.” The same line then writes *en* again with an epsilon
+and three dots at 6–7. Read V11.11 as the plain 4 for g, distinct
+from the crossed 4 two positions later. Plain 6 at 16 gives m.
+This is still a reading in context. The sign order alone cannot
+exclude a mistake by the encipherer.
+
+### Other local decisions
+
+- V06.33–34. The second pass and Kvant have a single linked pair
+  for s. Their reading gives *s’altera*. Compare the forked stems at
+  V06.41 and V07.16. Kvant calls both CY. Reading f joins *fort*
+  across the break and gives *faisoit* with the filed short y.
+- Keep p in *prendre*. The f-shaped r immediately after it is
+  visible. Compare the open 6 of *mourir* with the m in *impuny*.
+  This leaves the earlier question of whether the act ought to
+  remain unpunished unresolved.
+- V08.3 is a crossed sign after *un*. It resembles the l two places
+  later. I cannot establish a final g or a reason to omit it.
+  Use epsilon at V08.22 as in pass two and Kvant. The b-shaped
+  sign at 26 gives x as in the numeral comparison.
+- V09.21–36 uses the long *qui*, plain 6 as m and DBL as a.
+  The dark oval at 32 differs from the plus in *bouche*. Treat
+  *cheual* as a guess. V10 still gives *qui lua desolaise* and
+  the replay leaves the intervening condition unresolved.
+
+Run `python reuenche.py` for the order checks, the alternative
+transposition and the local readings. With the Gallica detail
+used for Comiac run `python reuenche.py "$work"`. The upper area
+of `reuenche.png` shows the passage. The lower rows compare the
+three pairs, two f signs and the unknown after *un*. The prior
+transcriptions, keys and scores remain unchanged.
+
+
 ## Escalation
 
 - [x] known-keys: Tomokiyo's Matignon's Cipher-1 table applied and extended. It is a different cipher from the
