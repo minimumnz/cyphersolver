@@ -1430,3 +1430,72 @@ skip 71, placing its y at the newly isolated sign. The month therefore
 depends on whether an extra sign is plausible and on the chronology.
 Likewise, the capacity comparison locates a gap more consistently than
 it identifies a number. No transcription or word status changes here.
+
+## 13 December 2026 · How precise is dos meses?
+
+The letter reports that the governor had left two months earlier.
+I would keep *dos meses* in the reading and avoid using it to date
+either end of the interval to the day.
+
+Run `python elapsed.py` in this directory. For each group of words
+marked read, build a key from that group alone. Search all 596
+eleven-sign windows for *dos meses que* without using the filed
+word breaks to position it. Repeat with each set of sign labels,
+removing leading uncertainty marks in the original.
+
+| Training positions | Distinct normalized words | Only start | Mask at 343–353 |
+| --- | ---: | ---: | --- |
+| 101–328 | 34 | 343 | dos?esesque |
+| 278–328 alone | 11 | 343 | dos?esesque |
+| 386–606 | 29 | 343 | dos?esesque |
+
+Both label sets agree. The small middle sample is part of the
+first, and excludes the freight, capacity and price. Removing any
+one word type from the first sample leaves the mask intact.
+Removing *que* from the verso sample loses the q. The reviewed
+label of 346 occurs only here. Its original companion at 278 is
+itself uncertain and contributes no value to these keys.
+
+The s at 348 matters. Recto *Española*, *pesos*, *nras* and *es*
+and verso *sabiendo*, *ciertas*, *personas* and *sin* support it.
+Thus *dos vezes que* and *dos veces que* conflict at 348. If one
+allows *dos veses que*, the signs alone cannot separate it from
+*dos meses que*. This is a spelling test. I have no witness for
+*veses* in these two texts.
+
+### Two other uses by Castillo
+
+With the optional files below the script takes contiguous triples
+of alphabetic words separated by whitespace on a single PDF page.
+It retains eleven letters after the usual normalization, including
+u for v. Headings are included. Of 112 distinct strings in document
+47 and 4,738 in document 838, only *dos meses que* fits in each.
+The counts depend on the PDF text layer. I checked the matches on
+the printed pages.
+
+- [26 May 1527, document 47, PDF p. 2](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=2).
+  Castillo reports the discovery of mines. The print has *puede
+  aver dos meses que* where extraction gives *puecle* for *puede*.
+- [7 January 1529, document 838, PDF p. 4](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=4).
+  Castillo and Cereceda use *puede aber dos meses que* for Diego
+  de la Tovilla’s arrival in León. On [the next page](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=5)
+  the same petition restates this as *son pasados dos meses*.
+  The same document uses [*vezes* for occasions](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=6).
+  [Cereceda’s later account, pp. 100–101](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=100)
+  gives November 1528 for Tovilla’s arrival, without specifying a day.
+
+The second example shows the same writers moving from an estimate
+to an unqualified duration within one petition. It cannot establish
+whether the interval reported at Trujillo was rounded or by how much.
+Neither parallel dates Salcedo’s departure.
+
+~~~sh
+sample=$(mktemp -d)
+base=https://sajurin.enriquebolanos.org/docs/AVB-CS
+for item in 1:47 17:838; do
+  n=${item#*:}
+  curl -fsSL "$base-T${item%:*}-DOCUMENTO%20$n.pdf" -o "$sample/$n.pdf"
+  pdftotext -layout "$sample/$n.pdf" "$sample/$n.txt"
+done
+python elapsed.py "$sample/47.txt" "$sample/838.txt"
+~~~
