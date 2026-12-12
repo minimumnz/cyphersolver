@@ -1499,3 +1499,79 @@ for item in 1:47 17:838; do
 done
 python elapsed.py "$sample/47.txt" "$sample/838.txt"
 ~~~
+
+## 13 December 2026 · Testing fletes hasta at full length
+
+Diego Álvarez Osorio’s petition gives a tempting eleven-letter
+match for the length of signs 145–155. He writes of *otros fletes
+hasta* Nicaragua from Panama. Here *hasta* introduces a destination.
+In Castillo it would have to introduce a clause with *que*.
+[Document sewn to the preceding letter, Somoza III, printed p. 115](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo03.pdf#page=117)
+
+Even without the capacity reading, **fletes hasta fails at 150**.
+Withhold 137–277 and build a key from words marked read on each
+face separately. The reviewed groups give these alignments.
+
+~~~text
+start        145  150  155
+recto         ?le??e?as?a
+verso         ?le??e?asta
+Osorio        fleteshasta
+long singular fleytehasta
+long plural   fleytesasta
+short sing.   fle-tehasta
+short plural  fle-tesasta
+~~~
+
+The ff sign at 150 gives e five times in the remaining recto
+sample and twelve in the verso sample. The original groups
+also give e there. Their verso key separately gives u at 151,
+where review distinguishes the curled cross. With t transferred
+from *toneladas* at 193, the Osorio wording also conflicts at
+149, where it needs e. The two short readings above assume the
+dark mark at 148 does not count. Skipping it and taking *asta*
+instead of *hasta* still allows a plural. None of these comparisons
+supplies the initial f.
+
+### Printed spellings and the limits of this sample
+
+- Castillo’s [26 May letter, I, PDF p. 233](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo01.pdf#page=233)
+  prints *caravela que yo traxe fletada*. The separate
+  [document 47, p. 2](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=2)
+  has *lletada* in its text layer. The image reads *fletada*.
+  These are two reproductions of one passage. Castillo’s
+  [memorial, I, PDF p. 300](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo01.pdf#page=300)
+  has singular *el flete* for the Honduras passage.
+- On 19 March 1529 the accountant Andrés de Cereceda refers to
+  *los fletes de su camino* in a declaration about his resources.
+  This is a close example of the plural for travel costs. It
+  gives no price or spelling for the 1527 charter.
+  [Somoza XVII, document 838, PDF p. 153](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=153)
+
+In the four full-volume text layers, whole-word counts for
+*flete / fletes* are I 3/1, II 1/4, III 4/4 and IV 13/1.
+No *fleite(s)* or *fleyte(s)* appears by this search. The
+extraction error in the verb illustrates why absence is weak
+evidence. Nor can a printed edition establish the spelling
+of a different text in cipher.
+
+Run `python freight_local.py` here for the sign test. The optional
+files below add all pairs of alphabetic words separated only by
+whitespace on the same PDF page, including headings. Count distinct
+lowercase pairs before accent and y/i normalization. Test the 23,262
+eleven-letter pairs as written and the 25,279 ten-letter pairs
+skipping 148 only. Neither reviewed mask admits an exact pair.
+Each admits twelve pairs with one conflicting letter. Adding only
+the unit’s t at 149 leaves just [*pleyto hasta*, IV, PDF p. 533](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo04.pdf#page=533)
+at one conflict. That legal passage requires o at 150. This
+search tests adjacent wording. The earlier Academy comparison
+allows words drawn from separate passages.
+
+~~~sh
+sample=$(mktemp -d)
+for i in 01 02 03 04; do
+  curl -fsSL "https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo$i.pdf" -o "$sample/$i.pdf"
+  pdftotext -layout "$sample/$i.pdf" "$sample/$i.txt"
+done
+python freight_local.py "$sample"/0?.txt
+~~~
