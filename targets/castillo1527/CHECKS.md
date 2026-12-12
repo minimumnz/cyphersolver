@@ -2068,3 +2068,55 @@ Leaving it unknown admits the feminine version on both faces.
 This supports the proposed expansion of the ordinary writing at 456
 and the noun at 431. The two mismatches in `suebios` at 431 and 435
 remain. A lexical parallel cannot settle the strokes at 456.
+
+### The landing date without a calendar list in Somoza I–XVII
+
+[Alonso Maldonado to the Crown, 31 December 1545, Somoza XII,
+doc. DCLXXVIII, pp. 460–463](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo12.pdf#page=462)
+has *en çinco de março deste año* on [printed p. 462, f. 2](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo12.pdf#page=464).
+I checked the printed line. This letter from Gracias a Dios concerns
+orders given to Rogel eighteen years after Castillo's letter. It attests
+the short date formula in a regional letter, without *días del mes*.
+It cannot confirm the landing.
+
+I found the example while searching these volumes and then measured
+its uniqueness. Reuse the seventeen layout files from the freight test
+and run `python date_prose.py "$sample"/??.txt`. As in day_context.py,
+remove 37–96 and all *en*, *de*, *causa* and *cinco* from training on
+each face. At each offset within a PDF page compare the normalized
+letters after stripping everything outside a–z. Keep headings, running
+text and cross-word matches. No date vocabulary or internal boundaries
+enter the comparison. The proposed start and length are supplied.
+
+The two masks from the initial transcription give zero hits over 16,940,883
+fourteen-letter windows. In particular they require a at 65.
+The reviewed recto gives `?n?in?odemar?o` and the verso
+`?n?in?odema??o`. Both have exactly one hit, `encincodemarco`
+on the page above. Neither mask supplies c at 62, 65 or 72.
+
+* Through 68 there are 27 hits, including 23 *encincode* strings.
+  Extending through 69 leaves *encincodem* and *antiniodem*.
+  The latter comes from the name printed *antinio de mendoça*
+  in [XI, p. 58](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo11.pdf#page=60).
+  At 70 only the date remains.
+* Starting with the full verso mask, erasing 61, 63 or 70 separately
+  raises the count to 11, 3 or 2. No other single erasure adds a hit.
+  The m at 69 has just one witness per face, in *tomamos* and *mui*.
+  Dropping it alone preserves the result. Dropping both 69 and 70
+  admits four July strings, two June strings and the name alongside
+  the March string.
+
+For a check on false completions use all 232 overlapping fourteen-letter
+spans wholly inside accepted text on one face. Reveal the same offsets
+as in the target mask and compare the full normalized string with the
+draft. The program prints all unique disagreements.
+
+| Given offsets | Absent | Multiple | Unique, agrees | Unique, disagrees |
+|---|---:|---:|---:|---:|
+| Verso | 112 | 70 | 30 | 20 |
+| Recto | 120 | 57 | 38 | 17 |
+
+For example both masks replace *en harto peligro* at 243 by
+`onhartopeligro` across a boundary. Unique answers can be wrong even
+with ten positions given. These overlapping controls include fragments
+of words and use the draft as reference. Keep both date words probable.
