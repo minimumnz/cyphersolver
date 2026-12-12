@@ -834,6 +834,80 @@ bottom row shows the dots on V25, the inverted T at the end of
 V30 and the V26 verb group. Both keys and scores are unchanged.
 
 
+## 13 December 2026 · The Comiac report in sequence, V21.12–V30.37
+
+The [alignment](texts/comiac_report.tsv) puts the proposals together
+across ten lines, from the first *le sieur de Saint Suplice* here
+through the separate notice of La Rochefoucault. Each filed position
+appears once in the source column. The 386 labels include 36 local
+changes, counting each omitted or expanded source label once. This
+is a transcription audit. Neither number measures decipherment success.
+
+### Provisional English reading
+
+Brackets in the translation mark the least certain interpretations.
+I have expanded abbreviations and supplied modern punctuation.
+
+> The sieur de Saint-Sulpice sent me word of the raids and [abuses]
+> committed by those who seized his house at Comiac in Quercy. I
+> [pressed the matter] with the king [of Navarre], who assured me
+> he had written to put a stop to it. Yet nothing has been done
+> about it, for I have just received letters from Saint-Sulpice in
+> which he tells me that where there were thirty of them, there
+> are now more than a hundred and twenty in his house.
+>
+> The sieur de La Rochefoucault has arrived at the side of the king
+> [of Navarre], resolved to [follow] his party in all things.
+
+*Sa maison* at V29.1–8 completes the preceding count. The following
+*le sieur* begins a new subject. I have no evidence here that La
+Rochefoucault took part in the seizure. The reading gives neither a
+first name nor independent confirmation of the numbers. Both royal
+groups are retained as `leroy hl` in the table. The identification
+of the king as Navarre is inherited from the earlier readings.
+
+### New comparisons and remaining gaps
+
+- V21.21–33. After omega and the double-barred stem I see a 7
+  directly, consistent with [Kvant’s sequence](contributor_tydverk/transcription_f151v.txt).
+  Drop the second filed omega. Keep the dark mark before M as
+  conjectural n only by comparison with the clearer name on V26.
+  The two open 6 signs that follow the name give *ma mande*.
+- V22.9–16. There is a single small e between the omega and the
+  underlined m. Follow Kvant’s sign count there. Compare the dark
+  sign at 13 with the low bowl of the proposed x in *six*. This
+  would give *a[x]ces*, possibly *excès*. The initial is a under
+  both keys. The spelling and meaning are uncertain. I have kept
+  the filed c for *courses*, where Kvant has a p.
+- V23–24. The literal result is *ien feiz insanze*. The translation
+  adopts the existing suggestion *instance*, leaving the missing t
+  and the z/c problem open. See the crossed diamond and numeral
+  checks above for V24–29. The table preserves *lien* for *lieu*
+  and the visible uncertainty at the end of *escript*.
+- V30.21. A horizontal link survives between two loops, with a blot
+  over the left one. Compare the s in *plus* (V28.22) and *maison*
+  (V29.6). The nearby r at V30.17 has a higher arch around the
+  pair. I propose oo for s. With short y as i this gives *[s]uire*,
+  compatible with Kvant’s suggested *suyure* in sense. The expected
+  second u of *suiure* is absent. Keep the verb conjectural.
+
+### Reproduction
+
+Run `python comiac_report.py --check` from the target directory.
+It checks each span against the filed tokens and key, including
+the original token at every change, then compares the resulting
+table with the saved version. Without arguments it prints the TSV.
+The column of proposed readings retains cipher spelling. Brackets
+there flag selected uncertain letters. All changes, including the
+unbracketed ones, are listed in the last column. Earlier local
+tests remain separate and both source streams are intact.
+
+With the Gallica verso crop from the Comiac commands, run
+`python comiac_report.py --sheet "$work"` for `report.png`.
+The first two rows compare the names and the possible x. The
+last two show the blotted sign and three loop comparisons.
+
+
 ## Escalation
 
 - [x] known-keys: Tomokiyo's Matignon's Cipher-1 table applied and extended. It is a different cipher from the
