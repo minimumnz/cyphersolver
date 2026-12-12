@@ -2306,3 +2306,60 @@ omission is three for 15 March, including the spelling in the
 audiencia report. The extra letter assumption matters. Neither
 reading improves on the one-conflict fit without omissions. The
 date, first *Honduras* and freight spelling remain provisional.
+
+### Does the last letter of the month constrain the next clause?
+
+The new evidence for *con harto trabajo* comes from sign 73. Its
+`tDouble` gives o without using the proposed month or even assuming
+that a word ends there. This matters because a real rival for the next
+15 letters begins inside *pasaron*.
+
+Run `python hardship.py "$sample"/??.txt` on the seventeen Somoza
+layout files above. Train separately on accepted words wholly on each
+face after 96, excluding all *con* and *harto*. Keep single-witness
+values. Drop nonletters within each PDF page after normalization and
+try all 16,930,849 overlapping 15-letter windows for 74–88. No
+internal spaces are given.
+
+| Signs | Recto | Verso | Matches per mask |
+|---|---|---|---:|
+| Initial | `tonhartotra?ano` | `tonh?r?otr?bano` | 0 |
+| Reviewed | `?onhartotra?a?o` | `?onhartotraba?o` | 9 |
+
+* Stopping at 81 gives ten *ronharto*, nine *conharto* and two
+  *sonharto* strings. Continuing to 88 gives four *ronhartotrabajo*
+  and five *conhartotrabajo*. All four r examples come from
+  *pasaron harto trabajo* in III, PDF pp. 297, 299, 301 and 303.
+  The [first printed page, p. 295](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo03.pdf#page=297)
+  even concerns hardship at sea.
+* Require o at 73. Only *piçarro con harto trabajo* survives,
+  [V, p. 284, answer XV](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo05.pdf#page=286).
+  The o ends a surname. It supplies no independent date. The other
+  c matches occur in IX, PDF p. 503, XI, PDF pp. 352 and 432, and
+  [XIV, p. 349](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo14.pdf#page=351).
+  The last printed page has *biuen con harto trabajo*. I checked
+  the three linked pages against the scans.
+* Spelling remains uncertain at 87. Across the volumes, whole
+  seven-letter tokens matching `traba?o` include 389 *trabajo* and
+  24 *trabaxo*. The neighboring phrase favors j in this edition.
+  The earlier loop test distinguishes 87 from n without assigning j.
+
+As a check, take all 209 overlapping sixteen-letter spans within
+accepted text on one face. Use the first letter as optional context
+for the remaining fifteen. Hide the same offsets as in each reviewed
+mask. Count distinct completions of the fifteen letters, ignoring
+variation in the context when it is withheld.
+
+| Mask | Preceding letter given | Absent | Multiple | Unique agrees with draft | Unique disagrees |
+|---|---|---:|---:|---:|---:|
+| Recto | no | 128 | 34 | 35 | 12 |
+| Recto | yes | 150 | 18 | 36 | 5 |
+| Verso | no | 129 | 28 | 38 | 14 |
+| Verso | yes | 151 | 14 | 38 | 6 |
+
+Even with the preceding letter and the stronger verso pattern, the
+span starting at 296 replaces *que es en* with *que es un* after
+*Truxillo*. The extra letter was tested after observing the competing
+matches. The samples overlap and include repeated testimony and OCR
+errors. Both 74 and 87 are singletons in the reviewed transcription.
+Keep *con* and *trabajo* probable.
