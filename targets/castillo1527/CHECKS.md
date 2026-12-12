@@ -1986,3 +1986,42 @@ python historical_control.py "$sample"
 
 In each pair row the script prints the masked word first, then its
 neighbor. Under the left heading the neighbor precedes the masked word.
+
+### Extending the freight comparison to Somoza I–XVII
+
+After *toneladas* returned to probable, the accepted-word filter in
+`freight_local.py` silently left 149 unknown in both runs. The
+conditional run now reads the proposed initial directly and checks
+for t and the shared sign at 149 and 193. The baseline still excludes
+both. Rerunning I–IV reproduces the twelve and one near matches above.
+
+Run the same download and extraction loop above with
+`for i in $(seq -w 1 17); do` and pass `"$sample"/??.txt` to the script.
+All seventeen volumes yield 71,961 ten-letter and 67,989 eleven-letter
+pairs after pooling. Neither reviewed face gives an exact match.
+Each gives 26 pairs with one disagreement. Assuming t reduces that to
+five on each face. *Siete fasta* and *siete hasta* require i at 146.
+*Pleito fasta*, *pleyto hasta* and *fleto hasta* require o at 150.
+The last is a real shipping parallel, but [XIII, PDF p. 261,
+article IV](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo13.pdf#page=261)
+has the verb *se fleto* in testimony on transporting a prisoner to
+Seville. It cannot supply a noun after Castillo's *traer por*.
+
+Two more occurrences of *fletes hasta* represent the same question VII
+about Rodrigo de Contreras transporting provisions on other people's
+brigantines. Compare [XIII, p. 39](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo13.pdf#page=41)
+and [XV, p. 173](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo15.pdf#page=175).
+Here *hasta* introduces an estimate of 500 pesos, repeated in the
+question put to witnesses. It supplies no independent price for Castillo.
+On the latter page witness III uses singular *flete* for the rate per
+measure and plural *fletes* for the estimated total. Witness I also
+uses plural for the maize carried on one vessel.
+
+A more direct check on grammatical number comes from [XIV, p. 52,
+first petition](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo14.pdf#page=54).
+Before the signature of Íñigo López, the same claim for expenses
+between Nicaragua and Seville uses *salario e fletes* twice and then
+*salario e flete y comida*. A single journey therefore cannot decide
+whether 151 is a final s or begins the next word. These are checks of
+the printed pages. OCR omissions, line breaks and repeated documents
+limit the pair search. Keep both the blot and the boundary open.

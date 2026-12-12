@@ -1,4 +1,4 @@
-"""Check fletes hasta against f. 179r and four regional volumes."""
+"""Check fletes hasta against f. 179r and regional volumes."""
 from collections import Counter, defaultdict
 from pathlib import Path
 import re
@@ -51,7 +51,9 @@ def main(paths):
                 print("Exact pairs:", sorted(s for s in forms if not conflicts(mask, s)))
                 unit = next(w for w in words if w["first"] == "193")
                 assert signs[148] == signs[192] and mask[4] == "?"
-                unit_value = pattern_at(signs, sign_evidence(signs, [unit]), 149, 149)[0]
+                # Conditional only. The accepted-word filter excludes the proposed unit.
+                unit_value = normalize(unit["reading"])[0]
+                assert unit_value == "t"
                 for value in ("?", unit_value):
                     probe = mask[:4] + value + mask[5:]
                     near = {s: sites for s in sorted(forms)
