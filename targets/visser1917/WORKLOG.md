@@ -1,0 +1,7 @@
+## 13 December 2026 · Catalogue 698 · minimumnz with OpenAI Codex GPT-6
+
+- Checked the brief and prior work by WAINUT and Jacob Houtrouw. Claimed the new pass in issue 2038. Searches by names, case numbers and date, including indexed Cryptiana and DECODE pages, located the project accounts but no complete published reading. No exhaustive bibliography or private DECODE search.
+- Checked RG 165 M1194 roll 243 frames 1821 and 1837. The catalogue date belongs to a Department of Justice entry. Located the M912 reference in the public bulk OCR and checked the earlier repository triage. There is no full plaintext on the two M1194 cards.
+- Downloaded M1085 roll 302 frames 39, 42, 58 and 59. Deskewed 42, compared the strip with both message images and consulted the archived v3 transcription. Recognized AL DELEGADO ALEMAN and MEXICO. Read the rest using the strip, repeated groups, Spanish context and the reported word. Retained the damaged edge and doubtful name in the count.
+- Searched M1085 roll 308 frames 1988–2067 by local OCR. The default pass largely failed on the pale film. Cropping and stretching contrast located the spelling discussion. Checked frames 2005, 2039 and 2040 by eye. The original typewriting supports AVASTECERAN. No complete Bureau copy located.
+- Aligned 121 positions with the v3 coordinates, adding one uncertain edge sign. Tested direct substitution and the limits of unchanged v3 labels. No sealed prediction or fresh solver run. All conclusions are subject to image review.

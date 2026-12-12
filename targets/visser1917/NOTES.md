@@ -173,3 +173,138 @@ or in MID files 9140-103 and 4131-44, which are not digitised. A web search (Olg
 - `NOTES.md`, `profile.json`. No images are included; every frame is linked above.
 - `houtrouw2026/`: Jacob Houtrouw's report of a failed attempt (section 5), with its plan, results, blind
   transcriptions and time-stamp receipts.
+
+## 13 December 2026 · A Spanish reading of the Laredo message
+
+**Read in part, 13/16 words.** minimumnz with OpenAI Codex GPT-6,
+[claim 2038](https://github.com/dbourdeau/cyphersolver/issues/2038).
+This updates the earlier open status. WAINUT located the images and
+Bureau evidence. Jacob Houtrouw supplied the earlier blind sign
+classes and the position anchors used below. His time-stamped files
+are unchanged. The Bureau had already read the message in 1917.
+
+[Spanish](minimumnz/reading_es.txt) · [English](minimumnz/translation_en.txt) ·
+[signs](minimumnz/transcription.txt) · [strip values](minimumnz/key.tsv) ·
+[literal output](minimumnz/decryption.txt) · [position comparison](minimumnz/positions.tsv)
+
+> Al delegado alemán.
+>
+> México [?aceptó] proposiciones. Submarinos avastecerán puerto pronto.
+>
+> Ataque [?frontera] Chihuahua. Esperen órdenes.
+>
+> [?Horotswischka]
+
+The message addresses a German delegate, reports apparent acceptance
+of proposals by Mexico, mentions submarines supplying a port and ends
+with instructions to await orders. The telegram style leaves the
+syntax of *ataque* open. It might be a noun or an imperative. The
+position of *pronto* and sentence boundaries are editorial. No port
+is named in the surviving text. The story told by the message and the
+identity of its author are separate questions.
+
+### What the primary documents establish
+
+The [Henry card, M1194 roll 243 frame 1821](https://catalog.archives.gov/medialz/dc-metro/rg-165/2824985_M1194/M1194-243/M1194-243-1821.jpg)
+and [Olga card, frame 1837](https://catalog.archives.gov/medialz/dc-metro/rg-165/2824985_M1194/M1194-243/M1194-243-1837.jpg)
+both index file 9140-103 under **DJ, 22 February 1917**. This dates
+the indexed communication. The symbol sheet itself has no visible date.
+The Olga card says an original and key were burned and a duplicate
+was furnished. The Henry card records a later assessment that the case
+was a fake. Neither supplies the text.
+
+In [M1085 roll 308 frame 2005](https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-308/M1085-308-2005.jpg),
+the paragraph comparing *livertad* with *libertad* gives **avasteceran**
+and the correction **abasteceran**. The image resolves the earlier
+OCR *avantaceran*. Turn the frame about 13° clockwise to read it.
+[Frame 2040](https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-308/M1085-308-2040.jpg)
+discusses the same v for b on 16 April. This was a known clue before
+the new transcription. It especially affects the choice at 52 and 58.
+[Frame 2039](https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-308/M1085-308-2039.jpg)
+gives Swift's translation of Kolbeck's statement about making a family
+key and telling Olga a false story about the document. A name at the
+foot of a copy cannot authenticate its sender.
+
+### Applying the strip
+
+Method: read with known key. The surviving strip was filed with the
+case and identified in the project before this attempt. I used the
+strip and contextual reconstruction together. Rotate [frame 42](https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-302/M1085-302-0042.jpg)
+about 6° clockwise. The upper register has letters above signs.
+K, L and LL anchor the right portion. Moving left, the coil at I,
+the angle and detached slash at H and the jagged form at E help
+establish the order. The lower register begins near O. The ticked
+diagonal at U, dotted X, round-headed diagonal at T and open flag
+at R are useful. The large V at the right sits in the label row.
+[Frame 59](https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-302/M1085-302-0059.jpg)
+loses much of the left side. The table gives only values needed here.
+Some labels, especially on the left, depend on alphabetical order and
+context. I have not established which person made the surviving copy.
+
+Compare [frame 39](https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-302/M1085-302-0039.jpg)
+and [frame 58](https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-302/M1085-302-0058.jpg)
+at the same line. On L1 the same arc precedes the upright barred stem
+twice, at 1–2 and 11–12. Read AL in both places. The sign at 5 is
+the same L. The folded stem at 3 and 9 and the jagged form at 4,
+6 and 13 then give DELE…AD… and ALE…A…. The sloping rather than
+horizontal cap at 14 recurs at the start of L2. With M, the dotted X
+and the coil, the six signs on L2 give MEXICO. The three wedge-plus-slash
+groups in CHIHUAHUA recur twice in the signature. In L2–3 the line break
+cuts PROPOSI/CIONES after SI (zig and coil). L3 opens with CI
+(hook and coil).
+
+## Transcription doubts
+
+Positions count letters across all eight lines, excluding dividers.
+The x coordinates in `positions.tsv` come from [Houtrouw's v3](houtrouw2026/blind_readings/READING_visser698_blind_v3_two_frames_2026-11-16_0238Z.md)
+on frame 39. The added x near 790 on L5 is approximate. Refer to v3 for
+the small marks above the text. A leading ? in the sign file flags a
+proposed class. The replay prints the selected value even at those
+positions. The word file separately grades the sense of each word.
+
+* L1–2, 7, 14, 17 and 26. The G resembles a filled P. The M cap
+  can be mistaken for L or O. At 26 a rounded head on the slant
+  suggests T as at 415 on L4. A small wedge above it may matter.
+  The five main signs give ACETO. I supply a p in *[?aceptó]*.
+  I cannot separate an additional full sign here.
+* L3–4, 43, 52 and 58. The fork for B in SUBMARINOS is faint on
+  the strip. V differs from the open flag at R by its small oval
+  and detached mark. At x502 on L4 the angular form looks more
+  like an arc or kite than a typical E. Swift's spelling guides the
+  E here. The Spanish edition keeps the nonstandard v and adds accents.
+* L5, 77, 80 and 85. The flag at Q is a singleton. Initial F of
+  FRONTE is reconstructed from the angular loop. At the torn right
+  edge frame 58 shows part of a jagged sign after T, provisionally E.
+  I supply *ra* in *[?frontera]*. No separate signs for those letters
+  are claimed. The extent of any further loss at the edge is unknown.
+* L6, 86 and 98. The first sign is blotted. The three H groups and
+  intervening I, U and A signs support *Chihuahua*. At x646 the proposed
+  E in ESPEREN is damaged. The last visible roof gives N. There is no
+  secure further sign on that line. L7 reads ORDENES.
+* L8, 115 and 120. W depends on the lower right of the strip and the
+  expected name. K could resemble X. The 13-sign proposal gives
+  HOROTSWISCHKA, with S between T and W. I retain that extra letter
+  and mark the entire name uncertain rather than silently regularize it.
+
+### Reproduction and controls
+
+Run `python targets/visser1917/minimumnz/replay.py` from the repository
+root. The script checks all [word spans](minimumnz/words.tsv), the
+position table and the literal output. The 121 proposed letters include
+the damaged L5 ending. There are 23 used classes and 14 doubtful sign
+assignments. The three tentative words cover 24 positions. The other
+13 cover 97. This is a word-level count and includes contextual sign
+readings within intelligible words.
+
+The old v3 class Q covers seven proposed T, five P and one G. In the
+photostats look for the small round eye in T versus the usually solid
+triangular head in P. Some remain hard to separate. Even allowing
+multiple old classes per letter, a single value for each unchanged
+v3 class can agree with at most 100 of 118 classified positions.
+Leaving out each line and assigning the unique most frequent proposed
+value from other lines gives 89 agreements among 112 assignments.
+The unmodified classes then give `?HIHUAHUAEET?REQ` on L6 and
+`HOROTSU?SCHXA` on L8. These are compatibility checks against this
+draft. They use the same images and are neither blind validation nor
+a reproduction of Houtrouw's solver. No new language-model attack was
+used. Please review the strip assignments and the damaged edges.
