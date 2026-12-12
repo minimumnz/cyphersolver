@@ -977,6 +977,83 @@ three pairs, two f signs and the unknown after *un*. The prior
 transcriptions, keys and scores remain unchanged.
 
 
+## 13 December 2026 · The request for justice before the threat
+
+The same small loop between two rising strokes occurs at V03.30
+and V06.8. Try **n** in both places. The first finishes the
+proposed *garnison*. The second gives *ne* before *deuoict
+demeurer impuny*. This contrasts with the actual order *en* in
+the following condition at V07.14–15.
+
+### Proposed sense, V01.32–V06.30
+
+> On the [request] Monsieur de Bellièvre made to the king [of
+> Navarre] … the murders and burnings that took place … the
+> garrison of Puymirol, for which the king wished justice to be
+> done, something he himself ought to desire … an act … [that]
+> should not go unpunished.
+
+This is a fragment. I leave out the unclear links after the first
+royal title and before *la garnison*. The latter sign, V03.20,
+does not resemble the triple wave proposed for *par*. I cannot
+attribute the acts to the garrison from that sign. The second
+royal title on V04 lacks the modifier after the first one. The
+referent of *luy mesmes* remains uncertain.
+
+[Navarre’s account, Xivrey I, printed p. 657](https://archive.org/details/recueildeslettre01henr/page/657/mode/1up)
+describes the demand for justice from La Sauvetat near Puymirol,
+a soldier’s death, a fire and deaths in the house. He says the
+incident deserves punishment. This is independent context for the
+subject and the proposed negative. It neither resolves V03.20
+nor establishes what words were spoken.
+
+### Comparison of the slashes
+
+| Filed position and token | Trial | Other readings used |
+| --- | --- | --- |
+| V06.8 A | ne deuoict demeurer impuny | plain 6 as m at 19 and 26. The preceding sign is uncertain. |
+| V03.30 A | garnison | Kvant already gives SLH here. His other signs for the beginning of the word are discussed below. |
+| R25.41 D | opinion | previously proposed at the line join before *mais* |
+| R30.28 D | iay recongneu aussi | plain 4 at 27 gives g. Read crossed diamond at 33 as ss. |
+| R14.10 4 | la main a bon essient | DBL for a, plain 6 for m and the low cross for ss. The strokes are faint. |
+
+Compare the unfilled parallel strokes at V05.28 in *ung*.
+These five sites were selected with the contexts visible and
+do not establish a general substitution for A, D or 4.
+
+### From the request to the negative
+
+- V01.38–39. Compare the two connected bowls with the s ending
+  *meurtres* at V02.39. The [second pass](retest_C/v_pass2.txt)
+  explicitly allows oo. It yields *sur lin[s]tance* across the
+  break, agreeing with Kvant’s contextual suggestion.
+- V02.30–V03.19. The [first pass](retest_C/v_pass1.txt) gives
+  one wave group after `6 e`. I see no separate `3 rho` before
+  it. The filed r after the double stems completes *meurtres*.
+  Join *brule* to *mentz*, then read the long stroke as *qui*.
+- V03.23–30. The trial takes [Kvant’s sequence](contributor_tydverk/transcription_f151v.txt)
+  for *garnison*. His first three signs P4 C4 IF conflict with
+  the filed `4 X 4`. The middle hourglass is particularly clear,
+  so this remains a contextual reading. The following *de Puymirol*
+  only needs the second 6 as m.
+- V04. Vary the overwritten 8 at position 10 to o as suggested
+  in pass two and read in Kvant’s stream. Keep Dudout’s *laquele*
+  after *faicte*. With Dp as que, `w 4 Dp tt e` gives this directly.
+  The two initial articles in literal *le leroy* reflect expansion
+  of the royal word sign and are rendered once.
+- V05–06. With m for the initial 6, the line starts *mesmes
+  deuoict desirer*. Later *ung [?] tres malais acte et [?] ne*
+  is incomplete. The plain 4 makes g plausible. I see damage at
+  V05.30, and V06.5 resembles the preceding epsilon. *Mauvais*
+  is tempting but is not recovered letter by letter.
+
+Run `python impuny.py` for the paired readings and
+`python impuny.py "$work"` with the three Comiac crops to produce
+`impuny.png`. Below the passage the first five strips follow
+the table, then V05.28, the linked pairs and V04.35 in *laquele*.
+This comparison leaves existing keys, readings and scores unchanged.
+
+
 ## Escalation
 
 - [x] known-keys: Tomokiyo's Matignon's Cipher-1 table applied and extended. It is a different cipher from the
