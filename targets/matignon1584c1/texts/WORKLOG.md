@@ -14,3 +14,4 @@
 - Aligned V21.12 through V30.37 in one table. Compared the V21 name, V22 possible x and V30 loop pair with neighboring signs. Recorded the literal readings and the proposed sense separately. Verified complete source coverage and preserved the original scores.
 - Tested the written en in V07 against V09 and V11 in both passes and the two contributor streams. Compared the two f shapes and replayed the one/two reading. Left V08.3, V09.32 and the precise sense of the threat open. Checked the image sheet and earlier tests.
 - Compared five looped slash groups with the unfilled pair on V05. Replayed the request for justice, including the negative before impuny and the alternate V01 reading. Checked Xivrey I p. 657 and kept the link before the garrison and the royal pronouns open.
+- Compared all eight 3h tt pairs against V06.7 and ordinary o. Replayed the proposed qui and the warning before Comiac. Kept the V20 r and R32 reading tentative.

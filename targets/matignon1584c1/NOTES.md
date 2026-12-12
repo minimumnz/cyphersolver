@@ -1054,6 +1054,44 @@ the table, then V05.28, the linked pairs and V04.35 in *laquele*.
 This comparison leaves existing keys, readings and scores unchanged.
 
 
+## A second form of qui before l
+
+Run `python bowl.py` to enumerate all eight filed `3h tt` pairs and replay
+local readings. With the four image details above (r151, rlow, v151,
+h152), `python bowl.py "$work"` writes bowl.png there. The first two
+rows follow file order. Compare the lower stroke with V18.2 in the third
+row. Ordinary o sweeps left into an open foot. In the first seven examples
+the lower stroke appears to return to the upright, forming a small bowl
+on its right. R32 is particularly narrow. H6 has the open foot in
+*[s]olic[i]ter* (Kvant includes the preceding s). Retain o there.
+
+I propose **qui** for the bowl, alongside the long diagonal in qui.py.
+Kvant already suggests *qu'il* in context at R01 and V20. The strongest
+check outside the selected pairs is V06.7, filed simply as 3. Its bowl
+before the looped n of impuny.py gives *qui ne deuoict demeurer impuny*
+without any following l. The shape assignments are visual judgments.
+The script checks the transcription and consequences of those choices.
+
+- R01 *[besoin]g qu'il plaise*, with the previous sign taken as Kvant's
+  P4. R13 *qu'il pleust a sa maieste*, R15 *et qu'il fault*, R20 *qu'il
+  n'y fa…*. R22 *qu'il me prioit* follows the second pass, which omits
+  first-pass positions 6–8. R32 *tant qu'ilz pouront* remains tentative.
+- V18–20 *possede du tout que s'il n'est desuelope et hors des mains de
+  teles gens il ne fault pas esperer qu'il face bien ny [r]ien de bon
+  a le seruice du [le roy] et repos…*. The bracketed title represents
+  the whole word sign. Roughly, unless he gets free of these people's
+  grip, one cannot expect him to do any good in the king's service.
+  The identity of the person exercising this influence remains open.
+
+At V19.17 the s completes *gens*, leaving *il* at 18–19. This removes
+a second conditional. Read V19.11 as looped l, .14 as P4 and V20.7 as
+forked b. Compare V20.13 with the last r of *esperer* above it. Both
+have a lower loop but the upper strokes differ, so keep [r] tentative.
+The replay uses ss at V18.3, plain m at V19.2, SLH and DBL at V20.11
+and .22, and skips the disputed 3 at V18.20 and V20.37. The latter
+choice gives *repos*, with the middle vowel still uncertain. All changes
+are local to this replay. Source streams and scores are unchanged.
+
 ## Escalation
 
 - [x] known-keys: Tomokiyo's Matignon's Cipher-1 table applied and extended. It is a different cipher from the
