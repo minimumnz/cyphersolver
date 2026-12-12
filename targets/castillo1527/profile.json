@@ -71,7 +71,7 @@
       "OpenAI Codex (GPT-6)"
     ],
     "first_date": "2026-12-10",
-    "last_date": "2026-12-11"
+    "last_date": "2026-12-13"
   },
   "solution": [
     {
@@ -507,7 +507,7 @@
     "class": "read in part",
     "key": "partial",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "The initial letter assignments came from the two cipher faces and a Spanish language model. No historical plaintext or fixed crib was supplied to the solver.",
+    "method_basis": "The initial letter assignments came from the two cipher faces and a Spanish language model. No historical plaintext or fixed crib was supplied to the initial solver. Subsequent contextual assignments use outside texts including Castillo’s May letters and the Justiniano protocols. The c at 62 and 74, t at 193 and b at 462 remain conjectural.",
     "key_evidence": "Separate Muñoz memorial, doc. LXVIII, confirms a ship taken by the factor and treasurer, a payment in the hundreds of pesos, arrival at Honduras and the departure of the governor. Its amount differs. No parallel text or recovered archival key. A dated account registers Castillo in person at Trujillo on 20 March 1527 and at León on 7 May. Cereceda dated the party’s arrival in León to 6 May and named Francisco Hernández as founder of León and Granada. Castillo’s May 20 letter repeats the naming formula for León and Granada and supports the singleton e in León.",
     "contribution": [
       "transcription",
@@ -521,7 +521,7 @@
     "provenance": "contributed",
     "key_file": "key.tsv",
     "fraction_read_unit": "words",
-    "fraction_read": 0.84507,
+    "fraction_read": 0.816901,
     "fraction_read_method": "measured",
     "fraction_read_source": "word_alignment.tsv. Each probable cipher word counts as a hole. The five clear abbreviations and two editing marks are outside the cipher count.",
     "texts": [
@@ -535,10 +535,10 @@
         "reading": "reading_es.txt",
         "translation": "translation_en.txt",
         "summary": "The voyage from Hispaniola, cost and risks of passage to Honduras, and the governor’s departure on horseback.",
-        "read_share": 0.84507,
+        "read_share": 0.816901,
         "cipher_words": 142,
-        "holes": 22,
-        "note": "Partial reading under review. The 13 December revision counts toneladas, con before harto, pobló and cinco as read. The day relies on context. The month and tonnage remain conjectural. Of 147 body words, five are in ordinary script, two read and three conjectural. Human reading review pending.",
+        "holes": 26,
+        "note": "Partial reading under review. The round 33 grade applies to the earlier 27-hole text. The current 26 holes include toneladas, con before harto, pobló and cinco. The month and tonnage remain conjectural. Of 147 body words, five are in ordinary script, two read and three conjectural. Human reading review pending.",
         "clear_markup": "⟨⟩",
         "reading_review": {
           "grade": "B",
@@ -553,7 +553,7 @@
         "who": "minimumnz",
         "role": "solution",
         "date": "2026-12-10",
-        "note": "Partial ciphertext-only key and working reading with OpenAI Codex. In progress."
+        "note": "Initial partial key and working reading with OpenAI Codex. PR #1986 with GPT-6 adds manuscript comparisons, freight, date, capacity and town tests and contextual proposals from parallel texts."
       },
       {
         "who": "dudout",

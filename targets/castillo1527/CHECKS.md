@@ -1,5 +1,25 @@
 # Castillo, folio 179
 
+**Counting correction, 13 December 2026.** The current edition has 116/142 words read. The four contextual proposals below each lack independent evidence for one letter. Commit `b061b0fb5` preserves the exploratory 120-word run, including its training sets. Earlier totals in this log describe interim runs. The working key keeps the hypotheses so that the literal decode is reproducible.
+
+Run `python targets/castillo1527/context_check.py` to rebuild the sign values
+from the 451 positions in accepted words, ignoring all proposed letters in
+the working key. The sign segmentation still comes from the reviewed
+transcription, so this checks reuse within that transcription.
+
+| First position | From accepted words | Missing value |
+| --- | --- | --- |
+| 62 | `?inco` | 62 kinkOne |
+| 74 | `?on` | 74 unbarredDoubleLoop |
+| 193 | `?oneladas` | 193 smallM |
+| 460 | `po?lo` | 462 fSingle |
+
+The proposed freight word gives `?le??e`. Its position 149 and position
+193 share smallM. Using the proposed unit to fill the freight word and
+then citing that word to confirm the unit would count the same inference
+twice. A complete match alone also cannot confirm word boundaries, as
+the unfinished final `lo` illustrates.
+
 ## 12 December 2026 · What follows from repeated signs alone?
 
 Run `python targets/castillo1527/joint_check.py` from the repository root.
@@ -1020,8 +1040,7 @@ python freight_protocols.py /tmp/acts1.txt /tmp/acts2.txt /tmp/accounts.txt
 
 ## 13 December 2026 · The unit before the price
 
-I now read *toneladas* at 193–201. This adds one word to the working
-reading, bringing it to **117 of 142**. It leaves the quantity in
+I propose *[?toneladas]* at 193–201. The exploratory run counted **117 of 142**. It leaves the quantity in
 *[?quinze] toneladas* open. The initial t is inferred from the word.
 The other eight letters follow from the recto even when the passage
 from *traer* through *personas* is excluded.
@@ -1088,8 +1107,7 @@ a singleton. The c comes from the phrase, with the final two letters
 supplied by either face. Castillo's [26 May letter](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=3)
 uses the plural construction *con hartos trabajos*. The earlier
 [image review](NOTES.md) distinguished the first sign from the barred
-t in *puerto* and *setenta*. This adds one contextual word to the draft,
-bringing it to 118/142. The spelling at 87 remains open between such
+t in *puerto* and *setenta*. The exploratory run counted 118/142. The spelling at 87 remains open between such
 forms as *trabajo* and *trabaxo*.
 
 Withhold 37–96, including the cape, date and hardship clause. Train
@@ -1249,7 +1267,7 @@ python vessel_span.py /tmp/acts1.txt /tmp/acts2.txt /tmp/pg56452.txt /tmp/accoun
 
 ## 13 December 2026 · The verb before the founder’s name
 
-I now read *que pobló* at 457–464. The b at 462 is contextual.
+I propose *que [?pobló]* at 457–464. The b at 462 is contextual.
 [Castillo on 26 May, p. 1](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=1)
 uses this verb for the same towns, placing Francisco Hernández
 between *que* and *pobló*. This text informed the hypothesis.
@@ -1311,8 +1329,8 @@ two barred stems”. At 462 the stem curls back up on the left. At 488
 it stops just below the crossbar. The independent reader grouped
 them together. A merged sign would require the same letter in
 *po?lo* and *L?ón*. The contextual b depends on the distinction.
-No other occurrence independently supplies it. The revised reading
-counts 119/142 cipher words. For the earlier 33-word closing training
+No other occurrence independently supplies it. The exploratory run
+counted 119/142 cipher words. For the earlier 33-word closing training
 set use commit `3cc67c988`. Adding *pobló* gives 34 training words
 and leaves the longest closing matches unchanged.
 
@@ -1693,8 +1711,8 @@ python town_frames.py "$sample/64945.txt" "$sample/64946.txt" "$sample/64947.txt
 
 ## 13 December 2026 · The day without the month
 
-I now read *cinco* at 62–66 on contextual evidence. This brings
-the draft to 120/142 words. The reading is *en cinco de [?março]*.
+The exploratory run counted *cinco* at 62–66 on contextual evidence,
+giving 120/142 words. The edition reads *en [?cinco] de [?março]*.
 The evidence for the numeral does not establish a 5 March landing.
 
 **Manuscript check.** The first c still depends on the word. In the
