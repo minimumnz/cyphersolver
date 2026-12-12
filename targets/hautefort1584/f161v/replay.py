@@ -7,7 +7,7 @@ from pathlib import Path
 folder = Path(__file__).resolve().parent
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--proposed', action='store_true', help='show candidate expansions in brackets')
-parser.add_argument('--folio', choices=['f158r', 'f158v', 'f160r', 'f160v-end', 'f161r-end', 'f161v'], default='f161v')
+parser.add_argument('--folio', choices=['f158r', 'f158v', 'f160r', 'f160v', 'f160v-end', 'f161r-end', 'f161v'], default='f161v')
 args = parser.parse_args()
 key = json.loads((folder.parent / 'key_hand1_v3.json').read_text())
 if args.proposed:

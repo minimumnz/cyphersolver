@@ -229,7 +229,13 @@ The [lower half of f. 207v](f207v/README.md) gives Alexandre’s offer of a cava
 
 On [f. 208r](f208r/README.md) Lesdiguières says he could accept nothing without the king of Navarre’s knowledge and consent. The conversation stopped there. Calignon says Lesdiguières regretted losing the opportunity to hear more and reported the approach immediately. Later in the account the captain who served as marshal of his company is probably Esprit Michel, sieur de Beauregard.
 
+## The report from the court of Savoy (13 December 2026)
+
+The [unmasked reading of f. 160v lines 1–15](f160v/README.md) restores passages deliberately excluded from the earlier test. The report continues across *en cele cour et* and *mande en outre*. On line 14, seven signs after 15 give *de Reuol* with two revised identifications. Revol was in touch with Villeroy in early 1584. The identification, title and several pronouns are tentative. The earlier [reading and score](f160/reading_en.md) and its [review](f160v/earlier-review.json) refer to the masked version. The new edition counts 55/92 unbracketed words, with one gap of unknown extent.
+
 ## Remaining gaps
+
+- F. 160v lines 1–15, especially the group after *retour* on line 10 and the title on line 14 — blocker: open-codes. See [the comparison](f160v/README.md). Check the reference to Revol against BnF fr. 16911.
 
 - ff. 158v-161v of the first hand, beyond the measured lines (f. 158r ll. 21-24, f. 160r cipher, f. 160v l. 16-end, f. 161r l. 15-end, f. 161v) - blocker: not-attempted; untranscribed or transcribed once, workable with the present key
 - ff. 207r–209v have a continuous reading. Six gaps and 70 conjectural words remain, including the interruption after Monsieur de on f. 207v.5–6. [Edition and remaining gaps](f207-209/README.md) - blocker: illegible; the f. 207v interruption (exceptional signs of unknown extent) and the nine structurally different groups at f. 208v l. 24 are not read; the conjectural words rest on proposed codes 13, 14, 15, 16, 32, 33

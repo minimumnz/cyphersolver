@@ -117,11 +117,12 @@
   ],
   "models": [
    "Claude Opus 5.5",
-   "Claude Fable 5.2"
+   "Claude Fable 5.2",
+   "OpenAI Codex GPT-6 (f. 160v unmasked reading)"
   ],
   "sessions": 2,
   "first_date": "2026-11-16",
-  "last_date": "2026-12-02"
+  "last_date": "2026-12-13"
  },
  "solution": [
   {
@@ -227,6 +228,16 @@
    ],
    "what": "PR #1829 (minimumnz with OpenAI Codex): sign transcriptions, decodes with the unchanged key_hand1_v3.json, French readings and English translations of the first-hand blocks f. 158r (26 lines, 171/213 words), f. 158v (57/70), f. 160r (105/126), f. 160v ll. 16-23 (42/49), f. 161r ll. 15-26 (65/78) and f. 161v (67/81), made with the contemporary interlinear values visible. PR review: replay of each lines.tsv reproduces its decryption.tsv exactly; recounts agree within three words; fr-1600-letters first on all six; f. 161v ll. 1-3 and the f. 158r opening checked on the BnF scans. All six read in part (80-86%).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "minimumnz with OpenAI Codex GPT-6. Collated f. 160v lines 1–15 against both earlier passes and the BnF image. Restored the glossed passages. Of 58 aligned glossed signs 51 retain the pass 2 label. Proposed de Revol after two sign revisions. The blind test is unchanged.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -245,7 +256,7 @@
     "records": "BnF fr. 15567 f. 160v",
     "method": "read with known key",
     "extent": "partial",
-    "basis": "key_hand1_v3.json, preregistered measurement MESURE-C-f160v.json (failed the contributor's pre-registered bar)"
+    "basis": "key_hand1_v3.json, preregistered measurement MESURE-C-f160v.json (failed the contributor's pre-registered bar). The current edition restores the glossed passages from the image and compares both passes."
    },
    {
     "label": "f. 207v ll. 1-11",
@@ -310,7 +321,7 @@
    "matched control"
   ],
   "provenance": "contributed",
-  "notes": "Brice Dudout's session (Claude), 16-17 Nov 2026. Status: in progress. Reading reviews of ff. 161r, 160v and 207v by the integration review of PR #711 (AI agent, 27 Nov 2026; grade B), replacing the contributor's own; no person has checked the work. Blind tests: B 0.519 vs 0.246 (contributor's earlier thresholds 0.40/+0.20), C 0.787 vs 0.505 (pre-registered test failed), D not measurable (287 signs), H (second hand, f. 207v) 0.879 vs 0.536 (passed). Strict read shares (sure words): 0.711, 0.649, 0.712. The freeze order rests on file times in the contributor's folder (protocol/README.md): by the contributor's record. Both transcription passes of each portion are by the same agent. Images: Source gallica.bnf.fr / BnF. ff. 207r, 208r-209r are training material (single LLM pass), read only in Fable's unvalidated draft. The six-page document fr15568-f207-209 has a continuous French and English edition in f207-209. Its strict unmarked share is 896/972 minimum word positions (92.2%); this figure applies to that document alone.",
+  "notes": "Brice Dudout's session (Claude), 16-17 Nov 2026. Status: in progress. Reading reviews of ff. 161r, the earlier masked 160v and 207v by the integration review of PR #711 (AI agent, 27 Nov 2026; grade B), replacing the contributor's own; no person has checked the work. Blind tests: B 0.519 vs 0.246 (contributor's earlier thresholds 0.40/+0.20), C 0.787 vs 0.505 (pre-registered test failed), D not measurable (287 signs), H (second hand, f. 207v) 0.879 vs 0.536 (passed). Strict read shares (sure words): 0.711, 0.649, 0.712. The freeze order rests on file times in the contributor's folder (protocol/README.md): by the contributor's record. Both transcription passes of each portion are by the same agent. Images: Source gallica.bnf.fr / BnF. ff. 207r, 208r-209r are training material (single LLM pass), read only in Fable's unvalidated draft. The six-page document fr15568-f207-209 has a continuous French and English edition in f207-209. Its strict unmarked share is 896/972 minimum word positions (92.2%); this figure applies to that document alone.",
   "texts": [
    {
     "doc": "f158-161",
@@ -339,24 +350,20 @@
     "doc": "f158-161",
     "label": "fr. 15567 f. 160v ll. 1-15, March 1584",
     "transcription": [
-     "f160/read1.txt",
-     "f160/read2.txt"
+     "f160v/lines.tsv"
     ],
     "decryption": [
-     "f160/read_final.txt"
+     "f160v/decryption.tsv"
     ],
-    "summary": "Hautefort on a person's anger at having had no answer from the Duke of Savoy, and hopes of his own early return.",
+    "summary": "The wait for an answer from Savoy, an apparent warning about posts under His Highness, and a possible reference to Revol as a source of information.",
     "language": "fr",
-    "reading": "f160/reading_en.md",
-    "translation": "f160/reading_en.md",
-    "reading_review": {
-     "grade": "B",
-     "by": "integration review of PR #711 (AI agent, for the maintainers); not a person",
-     "date": "2026-11-27",
-     "note": "Read as sentences against f160/read_final.txt and f160/reading_en.md: the anger at no answer from the Duke of Savoy and the hope of an early return build sentences; most probables are the ∂ forms read m where sense wants s (plum, emperance), and runs such as 'ecrementement', 'abutreil', 'iaumonalte' have no sure sense. Strict share 50/77 = 0.649, read in part. The pre-registered test on this leaf failed (0.787 < 0.85). No person has checked the work."
-    },
-    "read_share": 0.649,
-    "state": "read in part"
+    "reading": "f160v/reading_fr.txt",
+    "translation": "f160v/reading_en.txt",
+    "read_share": 0.597826,
+    "state": "read in part",
+    "cipher_words": 92,
+    "holes": 37,
+    "note": "Unmasked edition. One gap after retour of unknown extent, counted once. The previous B review applies to the masked text only, preserved in f160v/earlier-review.json."
    },
    {
     "doc": "fr15568-f207-209",
@@ -779,9 +786,9 @@
     "who": "minimumnz",
     "role": "solution",
     "date": "2026-12-11",
-    "covers": "fr. 15567 ff. 158r–158v, 160r, 160v ll. 16–23, 161r ll. 15–26, 161v",
+    "covers": "fr. 15567 ff. 158r–158v, 160r, 160v, 161r ll. 15–26, 161v",
     "source": "f161v/README.md",
-    "note": "With OpenAI Codex, sign transcription and partial reading of f. 161v, recto junction and first-hand evidence for C2 and 15. F. 160r, independent historical and dating comparisons, and evidence for 14. Middle leaves, evidence for y, C2 and the star, and primary-source comparisons. Also the addressed letter on both faces of f. 158, see f158-enclosure.md."
+    "note": "With OpenAI Codex, sign transcription and partial reading of f. 161v, recto junction and first-hand evidence for C2 and 15. F. 160r, independent historical and dating comparisons, and evidence for 14. Middle leaves, evidence for y, C2 and the star, and primary-source comparisons. Also the addressed letter on both faces of f. 158, see f158-enclosure.md. Unmasked 160v lines 1–15 and proposed Revol with OpenAI Codex GPT-6 on 13 December."
    }
   ]
  }

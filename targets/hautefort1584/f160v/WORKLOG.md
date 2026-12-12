@@ -1,0 +1,6 @@
+# F. 160v, lines 1–15 · minimumnz with OpenAI Codex GPT-6
+
+- 2026-12-13. Compared low and steep hook forms in fr. 15567. A single change of v everywhere fails at the plural endings. No secure identification of the name on f. 158r line 17.
+- 2026-12-13. Inspected Gallica view 167, left, with the interlinear text visible. Compared both earlier passes. Retained the crossed sign on line 3 as a cancellation and the unresolved line 10 group as a gap.
+- 2026-12-13. Replayed the first-hand key. Collated the glossed portions, proposed Revol and checked independent references to his correspondence with Villeroy. No copy of the cited fr. 16911 correspondence inspected.
+- 2026-12-13. Checked the connected French, frozen output and count against lines.tsv. No change to the preregistered test or its inputs.

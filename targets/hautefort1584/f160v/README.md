@@ -1,0 +1,122 @@
+# A possible reference to Revol in Hautefort’s report on Savoy
+
+[Manuscript, left page](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f167.item) ·
+[Signs and French by line](lines.tsv) · [Frozen-key output](decryption.tsv) ·
+[French](reading_fr.txt) · [English](reading_en.txt)
+
+Hautefort to Villeroy, Grenoble, 16 March 1584. BnF Français 15567,
+f. 160v, lines 1–15. Source gallica.bnf.fr / Bibliothèque nationale
+de France. The passage continues the [end of the recto](../f160r/reading_fr.txt)
+and leads into the [inquiries about Espiart’s papers](../f160v-end/reading_fr.txt).
+
+A man waiting for an answer from the duke of Savoy reportedly writes of
+his discontent at court and hopes of an early return. There is an
+apparent warning to people who held posts under His Highness. The
+writer then names a possible source of further information. Which man
+is the subject of each clause remains uncertain. Servain and Chastillon
+both appear on the preceding page.
+
+## The name at the end of line 14
+
+In the [enlargement](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/1030,3670,3100,280/max/0/default.jpg),
+look just after 15 and the point, up to the oblique divider.
+
+| Group | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Earlier pass 2 | 9 | D | O | q | X | P | W |
+| Revised | 9 | 8 | O | Q | X | P | W |
+| Frozen values | d | e | r | e | u | o | l |
+
+The earlier pass would give *dmrtuol*. At 2 the downstroke crosses
+the curved head like the 8 just after X in *frequente*. At 4 a short
+transverse stroke cuts the descender. Compare the barred Q after O in the *-re-*
+sequence in *frequente*, and the adjacent plain q and barred Q at the
+end of that word. The earlier reader marked all seven groups as lying
+under glosses. The first pass omitted the entire name. The seven sign
+values already occur elsewhere on this page. This comparison depends
+on reading the shapes correctly.
+
+With period u for v, *de Reuol* suggests **de Revol**. An independent
+reason to test this name is [“Neither Politique nor Patriot?”, notes 18
+and 37](https://www.cambridge.org/core/journals/historical-journal/article/abs/neither-politique-nor-patriot-henri-duc-de-montmorency-and-philip-ii-15821589/02E1FC392775414BB949CC93A38E2725).
+The author identifies Revol as French ambassador in Turin and cites
+his letter to Villeroy of 21 January 1584 and Villeroy’s letter to Revol of 18 February, BnF fr. 16911, ff. 106 and 144.
+I have not seen those two letters. The [Épitaphier du vieux Paris,
+no. 2059, note 2](https://upload.wikimedia.org/wikipedia/commons/b/bd/%C3%89pitaphier_du_vieux_Paris_-_Tome_V_Fascicule_1_%28IA_epitaphierduvieu00raun%29.pdf#page=82)
+also places Louis Revol on a royal mission to Turin and Saluces in
+1580. A [review of his correspondence](https://www.persee.fr/doc/bec_0373-6237_2005_num_163_1_463620_t12_0315_0000_2)
+dates his use of the particle *de* to 1590. The reading here is someone
+else’s wording, with an uncertain title and two revised sign readings.
+I leave the identification conjectural.
+
+## From the masked passages to sentences
+
+Brice Dudout’s [second pass](../f160/read2.txt) preserves 59 marked
+positions on seven lines. The [blind measurement](../MESURE-C-f160v.json)
+excluded glossed signs. The [earlier edition](../f160/reading_en.md)
+counted 50/77 and the preregistered test failed. Those files, the
+measurement and the first-hand key are unchanged. Here I compared
+both passes with the image, including the writing above the signs.
+This is a retrospective reading.
+
+* Lines 1–4. Restore 3 after *du* to give *personaige*. The sign after
+  *fascho-* appears struck through. The bare key gives *oui tire*.
+  I propose *ouï dire*. The preceding recto ends *de l’entendement*.
+* Lines 5–6. [After Savoye](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/2360,1840,1900,510/max/0/default.jpg)
+  the output *crementement* could represent *présentement*, requiring
+  p for c and s for m. The first sign also starts *cour* on line 8,
+  where c works. Restoring r O and Q D z O H q gives *il ceur emcrit*.
+  The reading *il leur escrit* uses the second hand’s l for c and
+  s for one curved sign. I treat the thin oblique at the hook as a
+  divider, previously +. The pronoun’s referent is uncertain.
+* Lines 7–9. The six omitted groups give *cour et*. The following
+  T X H W writes *qu’il* in full. In *qu’a me retirer* both *me*
+  and *se* deserve consideration. The translation follows *se*,
+  which keeps the same man as the one expecting to return.
+* Lines 10–12. [After retour](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/2380,2810,1850,320/max/0/default.jpg)
+  a barred pair of small loops, a box and two groups resembling a and b
+  interrupt the sentence. The earlier passes omit the barred pair.
+  Their function and extent are unknown. The bare gap counts once.
+  The next eight signs give *mande en o-* and line 11 begins *-utre*.
+  At the [next turn](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/950,3150,1650,330/max/0/default.jpg)
+  I read a diamond-like ^ after P, where both passes used r. This
+  gives *auoint emtat de mon altese*. Read *avoint estat de son
+  Altese* provisionally. *Estat* could also refer to pay or standing.
+* Lines 12–15. The working output *mapendent* needs two changes
+  for *s’atendent*. The sign Z could have another value. The next
+  clause begins *ie mca[◊]*, probably *je scay*. Line 14 contains one
+  plain and one barred descender after L. Pass 2 had an extra divider
+  and Q here. I read the initial curled stem as b (f, compare *fault*
+  on line 11) and the figure with a horizontal top as T (q, compare
+  line 8). This gives *frequente*. The gloss above it begins with
+  what looks like f and r. The title *mon [15]* is especially
+  uncertain. The final *ce qu-* joins *en [33]* at line 16.
+
+The low hook v gives i in the frozen key. In these 15 lines, five
+instances precede W (l) where *qu’il* fits. The other two precede
+forms of *avoir* where *qui* fits. The second hand independently
+uses [v for qui](../f207-209/SIGN-MAP.tsv). Compare line 4 *de ce
+qu’il*, line 11 *ceux qui* and line 14 *qui aura*. I do not apply
+that change globally. The same transcription label covers a much
+steeper descending stroke at [f. 158r](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f164.item)
+line 17, twice, and at f. 161r line 24 in *fauxbour-*.
+
+## Reproduction
+
+From the repository root run
+
+~~~sh
+python targets/hautefort1584/f161v/replay.py --folio f160v
+python targets/hautefort1584/f160v/check.py
+~~~
+
+The check compares every line with pass 2, allowing for the two
+segmentation changes. Of 58 aligned positions previously marked with
+!, 51 keep the same label. It checks the count of 387 groups excluding
+dividers and the cancellation, the literal output and the connected
+reading. Words can cross lines. **55 of 92**
+space-separated words have no brackets, including normalized accents
+and u/v or i/j. The other 37 include the gap of unknown extent.
+This is a count for the passage only. The earlier review assessed the
+masked text. The automatic French reading check flags all six sentences
+(0/6 clean). The new reading awaits review.
