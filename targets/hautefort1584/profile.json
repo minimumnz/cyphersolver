@@ -664,11 +664,11 @@
     "translation": "f161r-end/reading_en.txt",
     "summary": "Captain Hercule on the coast of Provence, with Marseille and Toulon. Advice on earthworks at Carmagnola, probably addressed to Laficte.",
     "language": "fr",
-    "read_share": 0.846,
+    "read_share": 0.859,
     "state": "read in part",
     "note": "Hook comparison in hooks.md. Previous review archived at f161r-end/earlier-review.json. Revised text awaits review.",
     "cipher_words": 78,
-    "holes": 12
+    "holes": 11
    },
    {
     "doc": "f158-161",

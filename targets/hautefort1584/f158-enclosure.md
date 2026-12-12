@@ -16,7 +16,7 @@ This piece occupies 26 cipher lines on f. 158r and 11 on f. 158v. Its address to
 
 On the recto the older transcription read the numerical pairs in ll. 4, 8 and 11 as separate figures. Grouping them gives *il [14] [P2] ce …*, *pour le [15] Quirieu* and *[15] que [12] trouvés bon*. The first suggests *fait* for 14 and *tout* for P2, as discussed below. In the next two contexts *dit* fits code 15 respectively as adjective and verb, and 12 already has the value *vous*. The two leading marks (# and a box) have unknown functions. Each is provisionally counted as one unknown word. The opening *pour ceste [fois]* is a conjectural supplement.
 
-The clearest words on ll. 17–19 are *parti*, *ouïr*, *mandé* and *je m’aseure*. The [steep hook](hooks.md) changes literal *Ruie* to *Ruze*, possibly François Ruzé of the Parlement of Dauphiné. The short phrase after *parti* and the verb after *mandé* need emendation. On ll. 21–25 *fourrera* is legible but its intended sense is uncertain. Code 13 could represent *sa* or *la* before *compagnie* and *dite compagnie*. The last letters in *taus seuli* are normalized to *tous seuls*. For *done* see the [comparison of 2 and K](#the-n-in-done-on-line-25). The word at the line break is provisionally read as *nette* below. Cotgrave’s 1611 dictionary lists *fourrer* in the sense of *fourrager*, which can mean to forage or plunder. This offers a possible sense for the boast. [Cotgrave, entries for both verbs](https://en.wikisource.org/wiki/Page:A_dictionarie_of_the_French_and_English_tongues_-_Cotgrave_-_1611.djvu/463)
+The clearest words on ll. 17–19 are *parti*, *ouïr*, *mandé* and *je m’aseure*. The [steep hook](hooks.md) changes literal *Ruie* to *Ruze*, possibly François Ruzé of the Parlement of Dauphiné. The short phrase after *parti* and the verb after *mandé* need emendation. The [comparison of the two initials](#the-initial-of-bourrera) suggests *bourrera* on line 21. Code 13 could represent *sa* or *la* before *compagnie* and *dite compagnie*. The last letters in *taus seuli* are normalized to *tous seuls*. For *done* see the [comparison of 2 and K](#the-n-in-done-on-line-25). The word at the line break is provisionally read as *nette* below.
 
 The figures 3 and z (2), grouped as 32, stand where *mais* gives sense three times in this piece. On f. 208v l. 14 of the other hand, Larry Beck’s French already supplies *mais* at the corresponding join in the *discours* sentence. This is a candidate expansion. On the verso, the form taken as *aimons* has an e-shaped sign for m, *scache* follows an uncertain pronoun, and *charge* is written like *charie*. [Earlier second-hand edition](beck/reading.md)
 
@@ -57,6 +57,52 @@ have only one P2. The separate figures labeled 40 stay unchanged.
 The [previous review](f158r/earlier-review.json) covered a gap here.
 The conjecture *tout* stays bracketed. With the hook readings and correction of *done* on line 25, 177 of 213 space-separated words are unbracketed. The automatic French check accepts seven of nineteen segments. A fresh review is pending.
 
+## The initial of bourrera
+
+The [first sign after qu’il on line 21](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f164.item)
+has a long upper stroke extending right and a loop at the base.
+It resembles the 6 of *bon* on line 11. The sign in *fort* twelve
+positions later has a short head and a foot extending left, like
+the b of *fere* on line 4. The labels are easy to confuse because
+the key reads **6 as b** and **b as f**.
+
+| Site | Revised signs | Key output |
+| --- | --- | --- |
+| 158r.11.21 | 6 5 L | bon |
+| 158r.21.12 | 6 P X n O Q n 4 | bourrera |
+| 158r.21.24 | b P n q | fort |
+| 161r.23.13 | q O 4 X S2 H k Q O | trauailer |
+
+The boast now reads *il se vente qu’il [?bourrera] bien fort tant
+sur …*. [Cotgrave (1611), Bourrer](https://en.wikisource.org/wiki/Page:A_dictionarie_of_the_French_and_English_tongues_-_Cotgrave_-_1611.djvu/132)
+includes the sense of beating someone. The [Académie’s etymology](https://www.dictionnaire-academie.fr/article/A9B1856?history=0)
+dates the broader sense of ill-treatment to the fourteenth century.
+I suggest “come down very hard on”. I have no close parallel for the
+construction with *sur*. The form of the letter is clearer than the
+intended action. The earlier suggestion of plundering depended on f.
+
+A second correction follows from the same comparison. The shape on
+[161r.23, sign 17](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f167.item)
+has a bend in the middle and an open bowl. Compare the first of the
+two curved signs in [the surname on line 22](middle-leaves.md).
+This is S2 for a. The old label 6 gave *traubiler*. The revised
+*trauailer* reads directly, with u for v and a single l.
+
+Run from the repository root with curl and Pillow available.
+
+~~~sh
+d=$(mktemp -d)
+python targets/hautefort1584/f158r/feet.py "$d"
+~~~
+
+In feet.png the first five rows show every b or 6 in the eight
+first-hand tables before these two changes. The last row shows all
+five pre-existing S2 signs on 161r.15–26, then the Y of the surname.
+Labels give folio, line and position counting dividers. The [inventory](f158r/feet.tsv)
+records the earlier labels and half-size view coordinates. In forks.png
+compare 158r.25, 160r.16, 160v.12 and 161r.22 in that order. Omit
+the directory for the text checks alone.
+
 ## The word across lines 24 and 25
 
 I suggest *ele se sent si [?nette] que l’en ne s’en [?done] poinct de peine*. The reading “free of blame” assumes *ele* refers to the company. [Cotgrave, Net (1611)](https://en.wikisource.org/wiki/Page:A_dictionarie_of_the_French_and_English_tongues_-_Cotgrave_-_1611.djvu/659) gives senses including clean and spotless. The intended sense here remains open.
@@ -73,7 +119,7 @@ I tested a common value for the three long forked signs in the project French le
 | [160v.12–13](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/3430,3100,900,530/max/0/default.jpg) | a_endent | *attendent* |
 | [158v.1–2, oval head](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f165/3650,660,795,515/max/0/default.jpg) | _oulse | *poulse* |
 
-Both comparisons suggest tt and so predict e under the overwrite. They depend on the chosen word breaks. *Combatte* requires m for e, and the test of *attendent* excludes the preceding m where the proposed French needs s. This is a check of readings already considered. The lexicon misses historical spellings and cannot establish doubling by itself. Only the three individual sites receive [tt?] in proposed replay. The transcription retains the unknown sign.
+Both comparisons suggest tt and so predict e under the overwrite. They depend on the chosen word breaks. *Combatte* requires m for e, and the test of *attendent* excludes the preceding sign, now [read as s](f160v/README.md#which-end-curls-inward). This is a check of readings already considered. The lexicon misses historical spellings and cannot establish doubling by itself. These three sites and the [fourth example in Lafitte](middle-leaves.md) receive [tt?] in proposed replay. The transcription retains the unknown sign.
 
 Run from the repository root with curl and Pillow available.
 

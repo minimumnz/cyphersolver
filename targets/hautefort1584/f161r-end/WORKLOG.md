@@ -1,1 +1,2 @@
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared all 30 v sites with four examples from 208r. Updated French, English and counts using the low and steep forms in hooks.md. The literal replay stays unchanged.
+- 2026-12-13. Compared 23.17 with all five S2 forms on lines 15–26. Corrected 6 to S2 for trauailer. Compared the fork at 22.23 to three proposed tt signs and retained brackets around Lafitte. 67/78 unbracketed.
