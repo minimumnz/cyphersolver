@@ -1,0 +1,6 @@
+# 13 December 2026 · minimumnz with OpenAI Codex GPT-6
+
+- Compared both R9610 transcriptions for the treasury and procurator clauses. Checked DECODE P2. Only the thumbnail was accessible.
+- Searched Sanuto volumes XXIX–XXXV for Rizo. Checked the printed pages of XXXIII for the two sons and the procurator's reported payment. Found no independent jewel valuation.
+- Compared cu with the numeral run and the parallel R9613 copy. The date is omitted and 15 conflicts with the simplest extrapolation.
+- Compared mo = i from the R9593 legend against mo = h on four transcriptions and the parallel June court copy. Kept doubtful words marked and counted the entire R9610 trial separately.

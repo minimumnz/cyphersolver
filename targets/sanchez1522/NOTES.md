@@ -415,12 +415,14 @@ Closed items (moved out of Remaining gaps):
 - R9635 f. 22r tear across ll. 9-11 - closed 23 Oct 2026 (r2i): filled from the cipher of f. 20r ll. 11-14, read sign by sign
 
 ## Remaining gaps
+
+- R9610 f. 133v.1, 4, 27 and R9614 f. 210r.22, [the two sons](r9610/README.md) - blocker: open-codes. Check x versus xa on P2 and cu against other dated letters. The court copy omits the date.
 - R9653 cipher, second paragraph (f. 299v ll. 7-12) and single groups of the first, decoded, not read - blocker: no-key-material; xug, zi, tac, lud, qef, sob, ca, nu absent from Tomokiyo's table, single contexts, no decipherment bound or imaged
 - R9653 second copy (f. 300v) and R9654 (ff. 301-302, same date) - blocker: needs-physical-access; f. 300v only as faint bleed-through, R9654 not imaged on DECODE (rechecked 23 Oct 2026)
 - R9635 four uncertain words of the decipherment ([?bastar], [?tenido], [?Menorami], [?Lucerna]) - blocker: illegible; cramped court hand at DECODE's resolution
 - R9613 and R9641: three and two uncertain words of their decipherments ([?nescia], [?nemora], [?sus pagos]; [?conversacion], [?vera]) - blocker: illegible; fast cursive at DECODE's resolution
 - R9593 (5 March 1522) f. 27r ll. 26-33, f. 27v ll. 11-13 and about twenty open code groups (xe, vub, lud, fug, la, lif, ni, fu, sag, nif, ram, tag, zom, fag, pil, dug, nad, mug, tem, nog, ca, ce) - blocker: no-key-material; read sign by sign 23 Oct 2026 (r2o), groups absent from the published key and mostly met once, no decipherment bound or imaged, not in CSP Spain 2
-- the other Sánchez records of 9/23-9/26, 48 records (some duplicates: R9626/R9627, R9628/R9629; R9625 and R9638 mostly clear): R9594, R9595, R9596, R9597, R9598, R9599, R9600, R9601, R9602, R9603, R9604, R9606, R9607, R9608, R9609, R9610, R9611, R9612, R9614, R9615, R9616, R9617, R9618, R9619, R9620, R9621, R9622, R9623, R9624, R9625, R9626, R9627, R9628, R9629, R9630, R9631, R9632, R9633, R9636, R9637, R9638, R9639, R9640, R9643, R9647, R9651, R9655, R9657 - blocker: not-attempted; no decipherment imaged (r2i); R9594 is next in date order (5 pp., = CSP 396, whose decipherment is in the Gayangos papers); each readable sign by sign with the key as R9593 was
+- the other Sánchez records of 9/23-9/26, 47 records besides R9610 (some duplicates: R9626/R9627, R9628/R9629; R9625 and R9638 mostly clear): R9594, R9595, R9596, R9597, R9598, R9599, R9600, R9601, R9602, R9603, R9604, R9606, R9607, R9608, R9609, R9611, R9612, R9614, R9615, R9616, R9617, R9618, R9619, R9620, R9621, R9622, R9623, R9624, R9625, R9626, R9627, R9628, R9629, R9630, R9631, R9632, R9633, R9636, R9637, R9638, R9639, R9640, R9643, R9647, R9651, R9655, R9657 - blocker: not-attempted; no decipherment imaged (r2i); R9594 is next in date order (5 pp., = CSP 396, whose decipherment is in the Gayangos papers); each readable sign by sign with the key as R9593 was
 - R9614 45 dagger and 151 unresolved words, R9640 85 dagger and 239 unresolved words (ff. 140r-141r without a second pass), R9647 119 dagger words - blocker: not-attempted; the label slips of R9614 are settled by the sign plates of 25 Nov 2026 (PR #1204), but 69 + 12 of their places were seen by the AI agent alone; a person's blind check of those places, of R9640 ff. 140r-141r and of R9647 on the DECODE images is not done; 15 R9640 dagger words (z/d, xo/x, 3/c) are a question of the table, not of the transcription
 - Lope Hurtado records R9634, R9644-R9646, R9648-R9650, R9652, R9656 - blocker: no-key-material; a third cipher, finals p/z absent from Sánchez's key; groups not in Tomokiyo's Juan Manuel table (see the lopehurtado1522 target)
 
@@ -560,3 +562,11 @@ regenerated after the plates.
 ## December 2026 supplement to the shared key
 
 The August 1523 court copies supply `pem` = *mos*. On 7 November 1522 it completes *lo que les havíamos de dezir* and *y ahun lo sabíamos* (R9647, f. 257r, ll. 24 and 28). The December comparison records all nine occurrences in the 1522 transcriptions examined and the older key needed to reproduce the November measurements. [Cipher groups, translations and reproduction](../sanchez1523/august_key_check.md)
+
+## R9610, the Venetian and the procurator, 13 December 2026
+
+[Comparison and full trial](r9610/README.md) by minimumnz with OpenAI Codex GPT-6.
+The second pass gives the same four signs twice for probable *hijo*.
+Sanuto reports the detention of a son of Simplicio Rizo and the succession
+of Marco da Molin to his father's office. The sum for the jewels remains
+unresolved. The separate trial retains 691 sure words and splits two gaps.
