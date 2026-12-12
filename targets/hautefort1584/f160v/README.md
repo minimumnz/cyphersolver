@@ -120,3 +120,64 @@ and u/v or i/j. The other 37 include the gap of unknown extent.
 This is a count for the passage only. The earlier review assessed the
 masked text. The automatic French reading check flags all six sentences
 (0/6 clean). The new reading awaits review.
+
+## A second occurrence of the group after *retour*
+
+Compare the [gap before *mande* on 160v](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/2380,2810,1850,320/max/0/default.jpg)
+with the [opening after *Monsieur* on 207r](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f215/6030,1990,1530,400/max/0/default.jpg).
+The hands use a similar sequence of four shapes. A horizontal bar
+crosses two small loops. Then come an oblique box, a curved S-like
+form with an inward turn at the foot, and a short upright with a
+leftward tick at the head. The two loops on 207r are much smaller.
+These are the only three boxes labeled in the fourteen sign tables.
+
+| Location | Four labels in the existing rows | Next |
+|---|---|---|
+| [158r.1.1–4](../f158r/lines.tsv) | # box D P | S |
+| [160v.10.15–18](lines.tsv) | barredPair box S2 1 | divider |
+| [207r.1.2–5](../f207r/lines.tsv) | W box G straight1 | G |
+
+The [158r opening](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f164/4840,775,1320,350/max/0/default.jpg)
+instead has a double cross before the box and the start of *Mosieur*
+after it. On 160v the diagonal divider rises well above the upright.
+The earlier [first pass](../f160/read1.txt) had another S2 before the
+divider. The [second pass](../f160/read2.txt) lacks it. I see no
+separate second curve before the divider. On 207r the second curve
+is visible. The next narrow stroke is cropped separately for comparison
+only. It could be part of the following group labeled n-small.
+
+**How much depends on the box?** In each of the three linked crops,
+isolate the four shapes by hand. Threshold grayscale below the given
+cutoff, trim to ink, fit proportionally in a 48-pixel square and
+threshold the resampled ink at 128. Sum the rounded Dice overlaps
+in percent. Compare each ordered sum with the best of all other
+permutations of those same signs. Repeat without the box. Cells give
+ordered / best other. Maximum sums are 400 and 300 respectively.
+
+| Pair | Cutoff | All four | Without box |
+|---|---:|---:|---:|
+| 160v and 207r | 140 | 192 / 172 | 158 / 131 |
+| 160v and 207r | 165 | 200 / 162 | 155 / 113 |
+| 160v and 207r | 190 | 284 / 199 | 218 / 129 |
+| 160v and 158r | 140 | D disappears | — |
+| 160v and 158r | 165 | 77 / 94 | 33 / 50 |
+| 160v and 158r | 190 | 106 / 148 | 47 / 89 |
+
+The S-like sign is fragile. At 140 its overlap with the first G on
+207r is only 7, rising to 69 at 190. The second G scores 28, 56 and
+70 across the three cutoffs. The comparison was chosen by eye and
+the script tests order within those crops only. It supports comparing
+the two gaps as a group. The frozen keys give a for S2 and G, but
+the last upright lacks a secure common value. Neither its function
+nor a reading of the sequence follows. Both gaps stay open.
+
+Use Pillow (tested with 12.3.0) from the repository root.
+
+~~~sh
+d=$(mktemp -d)
+base=https://openapi.bnf.fr/iiif/image/v3/ark:/12148
+curl -fsSL "$base/btv1b90639282/f164/4840,775,1320,350/max/0/default.jpg" -o "$d/h158box.jpg"
+curl -fsSL "$base/btv1b90639282/f167/2380,2810,1850,320/max/0/default.jpg" -o "$d/h160box.jpg"
+curl -fsSL "$base/btv1b9063927n/f215/6030,1990,1530,400/max/0/default.jpg" -o "$d/h207box.jpg"
+python targets/hautefort1584/f160v/boxes.py "$d"
+~~~
