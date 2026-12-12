@@ -1777,3 +1777,74 @@ for sigma in (0, .8, 1.2):
         print(sigma, [(v, x+200, y+top) for v, x, y in peaks[:2]])
 PY
 ~~~
+
+## 13 December 2026 · Does the capacity sign resemble the c in cinco?
+
+Position 190, the fifth sign of the vessel numeral, is closest to
+position 65 in *cinco* among the twelve recto eights on all three
+reproductions. The result favors testing *quince* alongside the
+editorial *quinze*. Both require an explanation for the 3 at 191.
+
+**What changes with the letter?** Set aside 137–277, *cinco* and
+every *que*. Both face keys separately yield `??in?ae` at 186–192.
+This removes the q evidence normally used to distinguish fifteen
+from twenty. Allow either no omission or one omitted sign, with no
+other edits or resegmentation, using the single cardinals in
+`capacity_quantities.py`. No intact form fits. A c, s or z at 190
+leaves only fifteen, a t leaves only twenty, and an a leaves no fit.
+Every surviving reading sets aside 191. The earlier day test recovers
+*cinco* without using 190 or the proposed c at 65.
+
+**Shape comparison.** I used the [twenty-sign table and source
+images](verso_collation/eight_forms.md) and added centers for the
+bitonal recto and the disputed group. For each pair, average the
+normalized correlation scores of `stem_scan.local` in both directions.
+It uses five one-pixel offsets including the center and searches three
+scales within each destination patch. Rank the other signs by this
+symmetric score. Reverse rank asks where 190 falls among the neighbors
+of 65. It need not agree with the rank of 65 among the neighbors of 190.
+
+| Recto image | Crop sizes in pixels | Rank of 65 from 190 | Reverse rank | Score of 65 from 190 |
+| --- | --- | --- | --- | --- |
+| Exhibition catalogue | 16×18, 18×20, 20×22 | 1, 1, 1 | 4, 3, 3 | .6947, .7111, .7227 |
+| OpenEdition | 16×18, 18×20, 20×22 | 1, 1, 1 | 2, 2, 2 | .8264, .8327, .8309 |
+| Bitonal PDF | 24×28, 28×32, 32×36 | 1, 1, 1 | 7, 6, 5 | .5622, .5762, .5817 |
+
+The a in *toneladas* at 198, on the same line, **also** ranks 65
+first in eight of nine settings when 190 is left out. To measure how
+strongly each query prefers 65, subtract the best score for any
+ordinary recto 8 other than the query itself. This gives 190 eleven
+competitors to 65 and each ordinary 8 ten. Shift each query center
+by −2, 0 or +2 pixels on both axes, leaving references fixed. For each
+image and crop size the smallest margin at 190 exceeds the largest
+margin from the eleven controls. The narrowest separation is .0784
+against .0726 on the largest bitonal crop. These are correlated
+measurements of one manuscript. The candidate pair had already been
+noticed in the earlier scan.
+
+Two limitations matter for the letter assignment.
+
+* On the bitonal plates the other proposed closed 8, at 575 in
+  *causa*, ranks only 17th, 14th and 12th from 190 among twenty
+  alternatives. Even 65 ranks 575 only 17th, 13th and 12th.
+  Applying the existing two-pixel enclosure rule to 190 gives two
+  enclosures at only one of eleven thresholds in the colour plate
+  and none in OpenEdition. At 65 the counts are eight and four.
+* The closest of the eleven t signs in accepted recto words is
+  193 in *toneladas*, scoring .4445, .4530 and .4392. All fall below
+  65. The t at 193 is itself contextual. An unseen homophone is
+  possible and there is no securely keyed z for comparison.
+
+I retain `tinyCross` as unknown. [Castillo's letter of 26 May, f. 134r](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=4)
+supports the spelling *quinze* in the printed transcription. Neither
+the spelling nor the graphic comparison resolves the extra sign.
+
+Run here with OpenCV, NumPy, Pillow and the native images linked in
+the twenty-sign comparison. Use the original PDFs and the publisher's
+537 × 729 recto PNG.
+
+~~~sh
+pdfimages -f 60 -l 60 -j catalogue.pdf /tmp/cap
+pdfimages -f 33 -l 34 -png mena.pdf /tmp/plates
+python capacity_eights.py /tmp/cap-006.jpg img-1.png /tmp/plates-000.png /tmp/plates-001.png
+~~~
