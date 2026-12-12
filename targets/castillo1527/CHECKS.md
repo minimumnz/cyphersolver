@@ -2025,3 +2025,46 @@ between Nicaragua and Seville uses *salario e fletes* twice and then
 whether 151 is a final s or begins the next word. These are checks of
 the printed pages. OCR omissions, line breaks and repeated documents
 limit the pair search. Keep both the blot and the boundary open.
+
+### Which words surround signs 438–455 in regional prose?
+
+A [royal order for Nicaragua, Somoza V, doc. CCCLXXXV, pp. 342–343](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo05.pdf#page=344)
+dated 30 December 1537 has *pueblos que estan poblados de christianos*
+at f. 18. This gives both disputed neighbors together. The order
+addresses the governor and bishop ten years after Castillo wrote.
+It cannot identify the towns in his letter. Royal formulas may recur.
+
+I found this wording first, then checked how well the inner clause
+selects it. For each face exclude 417–475 and all occurrences of
+the proposed words at 431–456 from accepted training words.
+Score **only** 438–455 against sequences of whole words totaling
+18 normalized letters. No internal word breaks, preceding noun or
+following abbreviation are scored. With the seventeen layout files
+above run `python town_neighbors.py "$sample"/??.txt`. Join single
+hyphens across line breaks between letters, normalize as in the cipher,
+take runs of a–z and ignore punctuation within each PDF page.
+Include headings and repeated passages.
+
+| Training face | Inner mask | Exact out of 887,880 | One mismatch |
+|---|---|---:|---:|
+| Recto | `?ueestanpo?la?osde` | 1 | 1 |
+| Verso | `?ueestan?o?la??sde` | 2 | 0 |
+
+The sole recto match is [V, PDF p. 345](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo05.pdf#page=345).
+The second verso match is [III, PDF p. 5](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo03.pdf#page=5).
+There *ciudades y villas principales* takes feminine *pobladas*.
+The printed successor breaks across lines as *chrsitia-* / *nos*.
+The text layer inserts another hyphen before *nos*, so the program
+reports only *chrsitia*. I checked both pages against the scans.
+
+The only single erasure that adds an exact recto hit is 452, the
+last sign on [v.5, Mena García p. 34 of the PDF](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=34).
+The first transcription flags it as `?26`. In the upright 1100 × 1700
+raster the final stroke rises toward the line above at the right margin.
+If grouped as 26, it gives o from *harto* twice (81, 249), *quinientos*
+(213) and *nos* (236). The verso training set has no such witness.
+Leaving it unknown admits the feminine version on both faces.
+
+This supports the proposed expansion of the ordinary writing at 456
+and the noun at 431. The two mismatches in `suebios` at 431 and 435
+remain. A lexical parallel cannot settle the strokes at 456.
