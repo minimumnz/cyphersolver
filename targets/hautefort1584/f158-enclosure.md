@@ -16,7 +16,7 @@ This piece occupies 26 cipher lines on f. 158r and 11 on f. 158v. Its address to
 
 On the recto the older transcription read the numerical pairs in ll. 4, 8 and 11 as separate figures. Grouping them gives *il [14] [P2] ce …*, *pour le [15] Quirieu* and *[15] que [12] trouvés bon*. The first suggests *fait* for 14 and *tout* for P2, as discussed below. In the next two contexts *dit* fits code 15 respectively as adjective and verb, and 12 already has the value *vous*. The two leading marks (# and a box) have unknown functions. Each is provisionally counted as one unknown word. The opening *pour ceste [fois]* is a conjectural supplement.
 
-The clearest words on ll. 17–19 are *parti*, *ouïr*, *mandé* and *je m’aseure*. The name after *mon [17]* reads approximately *Ruie*. The short phrase after *parti* and the verb after *mandé* need emendation. On ll. 21–25 *fourrera* is legible but its intended sense is uncertain. Code 13 could represent *sa* or *la* before *compagnie* and *dite compagnie*. The last letters in *taus seuli* are normalized to *tous seuls*. The reading *ne s’en [?done] poinct de peine* substitutes n for the t of *dote*. The word at the line break is provisionally read as *nette* below. Cotgrave’s 1611 dictionary lists *fourrer* in the sense of *fourrager*, which can mean to forage or plunder. This offers a possible sense for the boast. [Cotgrave, entries for both verbs](https://en.wikisource.org/wiki/Page:A_dictionarie_of_the_French_and_English_tongues_-_Cotgrave_-_1611.djvu/463)
+The clearest words on ll. 17–19 are *parti*, *ouïr*, *mandé* and *je m’aseure*. The name after *mon [17]* reads approximately *Ruie*. The short phrase after *parti* and the verb after *mandé* need emendation. On ll. 21–25 *fourrera* is legible but its intended sense is uncertain. Code 13 could represent *sa* or *la* before *compagnie* and *dite compagnie*. The last letters in *taus seuli* are normalized to *tous seuls*. For *done* see the [comparison of 2 and K](#the-n-in-done-on-line-25). The word at the line break is provisionally read as *nette* below. Cotgrave’s 1611 dictionary lists *fourrer* in the sense of *fourrager*, which can mean to forage or plunder. This offers a possible sense for the boast. [Cotgrave, entries for both verbs](https://en.wikisource.org/wiki/Page:A_dictionarie_of_the_French_and_English_tongues_-_Cotgrave_-_1611.djvu/463)
 
 The figures 3 and z (2), grouped as 32, stand where *mais* gives sense three times in this piece. On f. 208v l. 14 of the other hand, Larry Beck’s French already supplies *mais* at the corresponding join in the *discours* sentence. This is a candidate expansion. On the verso, the form taken as *aimons* has an e-shaped sign for m, *scache* follows an uncertain pronoun, and *charge* is written like *charie*. [Earlier second-hand edition](beck/reading.md)
 
@@ -55,9 +55,7 @@ line 4 expansion provisional because the revised first-hand rows
 have only one P2. The separate figures labeled 40 stay unchanged.
 
 The [previous review](f158r/earlier-review.json) covered a gap here.
-Replacing one bracketed position by a conjecture keeps 171 of 213
-space-separated words unbracketed. The automatic French check
-accepts five of nineteen segments. A fresh review is pending.
+The conjecture *tout* stays bracketed. With the correction of *done* on line 25, 172 of 213 space-separated words are unbracketed. The automatic French check accepts six of nineteen segments. A fresh review is pending.
 
 ## The word across lines 24 and 25
 
@@ -85,6 +83,20 @@ python targets/hautefort1584/f158r/tails.py "$d"
 ```
 
 The script lists all seven y and Z sites and runs the word tests even without a directory argument. With one it also builds tails.png. From left to right are the overwrite, the three forked signs in table order, the oval sign and the short forms at 160r.8 and 161r-end.17 (twice).
+
+## The n in done on line 25
+
+The [thirteenth sign of line 25](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f164/4760,4930,3650,800/max/0/default.jpg) was transcribed K for t. Compare [lines 5 and 13 on the same leaf](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f164/4780,780,3460,4800/1730,/0/default.jpg). All three signs have a small curl at the upper left and a single descending diagonal that turns to the right along the baseline. The eleven K signs have two lobes at the top and a stroke crossing the middle. Even the K with an ink correction on line 21 has the paired lobes.
+
+| Line and position | Signs | Unchanged first-hand key |
+| --- | --- | --- |
+| 5.1–4 | 2 Q L K | nent, completing *tiennent* across the break |
+| 13.1–5 | a P 2 Q O | doner |
+| 25.11–14 | 9 P 2 8 | done |
+
+The corrected transcription now gives *s’en done poinct de peine* directly. Compare “Ne vous en donnez point de peine” in the later [Fransche letterkonst (1671), PDF p. 170](https://dagenta.ivdnt.org/wp-content/uploads/pdf/1671_lagrue_franscheletterkonst.pdf#page=170). The parallel supports the idiom. The preceding *que l’en ne* expands literal `quelene`, with a single n at the junction. The earlier adjective *[?nette]* remains uncertain.
+
+Run `python targets/hautefort1584/f158r/done.py "$(mktemp -d)"` from the repository root with curl and Pillow. The program lists all occurrences of 2 and K on this leaf and writes signs.png to the supplied directory. Read across each row, starting with the three 2 signs, then all eleven K signs in page order. Labels give line and sign position. Omit the directory for the text checks alone.
 
 ## Reproduction and credit
 
