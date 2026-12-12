@@ -420,14 +420,14 @@ Closed items (moved out of Remaining gaps):
 
 - R9614 f. 210r.12, R9607 ff. 66r.1, 25 and 66v.18, R9610 133v.11 and R9647 258r.29 - blocker: open-codes. See [six exceptions to the court-copy trial](r9610/court.md). In particular check fud before pod against *en gran manera*.
 
-- R9607 f. 67r.28, ci fug before the distance - blocker: open-codes. The [court-copy comparison](r9610/numbers.md) supports ci = doze in R9614 and R9610, but the two adjacent groups here remain opaque.
+- R9607 f. 67r.28, ci fug before the distance - blocker: open-codes. The [court-copy comparison](r9610/numbers.md) supports ci = doze in R9614 and R9610, and [Sanuto supports tres millas](r9610/enclosure.md) here. The preceding ci remains open.
 
 - R9610 f. 133v.1, 4, 27 and R9614 f. 210r.22, [the two sons](r9610/README.md) - blocker: open-codes. Check x versus xa on P2 and cu against other dated letters. The court copy omits the date.
 - R9653 cipher, second paragraph (f. 299v ll. 7-12) and single groups of the first, decoded, not read - blocker: no-key-material; xug, zi, tac, lud, qef, sob, ca, nu absent from Tomokiyo's table, single contexts, no decipherment bound or imaged
 - R9653 second copy (f. 300v) and R9654 (ff. 301-302, same date) - blocker: needs-physical-access; f. 300v only as faint bleed-through, R9654 not imaged on DECODE (rechecked 23 Oct 2026)
 - R9635 four uncertain words of the decipherment ([?bastar], [?tenido], [?Menorami], [?Lucerna]) - blocker: illegible; cramped court hand at DECODE's resolution
 - R9613 and R9641: three and two uncertain words of their decipherments ([?nescia], [?nemora], [?sus pagos]; [?conversacion], [?vera]) - blocker: illegible; fast cursive at DECODE's resolution
-- R9593 (5 March 1522) f. 27r ll. 26-33, f. 27v ll. 11-13 and about twenty open code groups (xe, vub, lud, fug, la, lif, ni, fu, sag, nif, ram, tag, zom, fag, pil, dug, nad, mug, tem, nog, ca, ce) - blocker: no-key-material; read sign by sign 23 Oct 2026 (r2o), groups absent from the published key and mostly met once, no decipherment bound or imaged, not in CSP Spain 2
+- R9593 (5 March 1522) f. 27r ll. 26-33, f. 27v ll. 11-13 and about twenty open code groups (xe, vub, lud (probable presente), la, lif, ni, fu, sag, nif, ram, tag, zom, fag, pil, dug, nad, mug, tem, nog, ca, ce) - blocker: no-key-material; read sign by sign 23 Oct 2026 (r2o), groups absent from the published key and mostly met once, no decipherment bound or imaged, not in CSP Spain 2
 - the other Sánchez records of 9/23-9/26, 47 records besides R9610 (some duplicates: R9626/R9627, R9628/R9629; R9625 and R9638 mostly clear): R9594, R9595, R9596, R9597, R9598, R9599, R9600, R9601, R9602, R9603, R9604, R9606, R9607, R9608, R9609, R9611, R9612, R9614, R9615, R9616, R9617, R9618, R9619, R9620, R9621, R9622, R9623, R9624, R9625, R9626, R9627, R9628, R9629, R9630, R9631, R9632, R9633, R9636, R9637, R9638, R9639, R9640, R9643, R9647, R9651, R9655, R9657 - blocker: not-attempted; no decipherment imaged (r2i); R9594 is next in date order (5 pp., = CSP 396, whose decipherment is in the Gayangos papers); each readable sign by sign with the key as R9593 was
 - R9614 45 dagger and 151 unresolved words, R9640 85 dagger and 239 unresolved words (ff. 140r-141r without a second pass), R9647 119 dagger words - blocker: not-attempted; the label slips of R9614 are settled by the sign plates of 25 Nov 2026 (PR #1204), but 69 + 12 of their places were seen by the AI agent alone; a person's blind check of those places, of R9640 ff. 140r-141r and of R9647 on the DECODE images is not done; 15 R9640 dagger words (z/d, xo/x, 3/c) are a question of the table, not of the transcription
 - Lope Hurtado records R9634, R9644-R9646, R9648-R9650, R9652, R9656 - blocker: no-key-material; a third cipher, finals p/z absent from Sánchez's key; groups not in Tomokiyo's Juan Manuel table (see the lopehurtado1522 target)
@@ -601,3 +601,10 @@ November documents have substantial parallels in CSP Spain II nos.
 491 and 500 on other leaves, with different dates. The August parallel
 supports *muerte del Papa Leon* in November. No change to the original
 held-out measures.
+
+### The March enclosure
+
+[R9593 f. 27r.4](r9610/enclosure.md) repeats the seven groups of
+*treslado de una carta* in R9614 209v.21–22, matched to the clerk's
+line 72. Updated the Spanish and English March readings. The original
+score refers to the October version. No change in classification.

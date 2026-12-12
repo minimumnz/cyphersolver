@@ -10,10 +10,12 @@ Conventions: words carried by the figures are plain; `[?word]` partly carried (s
 by its alphabetical slot only); `[word]` supplied; `[..]` unread; `[xyz]` a code group with no value; `‖` the nulls that
 open a paragraph. Spelling as the figures give it.
 
+December addition at 27r.4. The [June parallel](r9610/enclosure.md) supports *treslado*. The expansion of lud remains probable. The sign file preserves the October split.
+
 ## Reading
 
 Esta noche passada de[?spache] un aposta para vuestra magestad con cartas que don Ioan me enbio del primero desta, con
-[xe] propio, y dize me las enbie con [no] [vub]; y assi se hizo. Con la [lud] sera [fug] la [..] de una carta de Geronimo
+[xe] propio, y dize me las enbie con [no] [vub]; y assi se hizo. Con la [?presente] sera treslado de una carta de Geronimo
 Adorno.
 
 Esta mañana fuy con los desta republica y dixeles que bien sabian lo que postreramente les havia dicho a[?cerqua] el
@@ -56,7 +58,7 @@ En Venecia a v de março de DXXII.
 - **Code values used beyond the published key** (all logged in `R9593_reread_log.md`): `gim` = *suyos* (adopted: R9635's
   decipherment, and here four times); `fef` = *toda* (adopted: *todavia* here and in R9653, *todas estas* here); `ril`
   = *lansquenetes* (five times here, alphabetical slot between `rug` la and `pac` lo; sense only, flagged).
-- **Open groups:** `xe`, `no` (as a word), `vub`, `lud`, `fug`, `la` (twice: *cargo [la] vuestra magestad*, *[la] donde*),
+- **Open groups:** `xe`, `no` (as a word), `vub`, `la` (twice: *cargo [la] vuestra magestad*, *[la] donde*),
   `lif`, `ni`, `fu`, `sag`, `nif`, `ram`, `tag`, `paf` (as menda-, *mandado*?), `zom`, `fag`, `pil`, `dug`, `nad`, `mug`
   (*palabla?* does not fit), `tem`, `nog`, `do` (not *venecia* here), `ca`, `ce`.
 - The second half of f. 27r (ll. 26-33) and f. 27v ll. 11-13 do not build sentences: the run of open groups and

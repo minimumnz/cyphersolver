@@ -7,3 +7,4 @@
 - Aligned R9614 209v.23 with the interlined court copy and checked Sanuto XXXIII cols. 291 and 297. Tested gif and ci over all five primary transcriptions. R9607 67r.28 still fails.
 - Aligned 44 group positions in R9614 to R9613 and rotated the proposed values as a transcription check. Compared all 81 positions in five dispatches, including one na? and six places left open. Replayed the full texts and counted later-format trials separately.
 - Checked the titles in the June court copy and both October passes against CSP Spain II nos. 491 and 500. Compared November with the August phrase and no. 473. The calendar dates differ. Checked Sanuto cols. 408, 442 and 500. Tested 19 additional values and retained the uncertain lottery ending.
+- Verified the seven-group March enclosure phrase against the June court copy and checked Sanuto XXXIII col. 244 for the May distance. Replayed six lud and thirteen fug sites. Kept presente probable and ci open before the distance.
