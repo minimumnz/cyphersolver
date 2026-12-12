@@ -2363,3 +2363,65 @@ span starting at 296 replaces *que es en* with *que es un* after
 matches. The samples overlap and include repeated testimony and OCR
 errors. Both 74 and 87 are singletons in the reviewed transcription.
 Keep *con* and *trabajo* probable.
+
+### Freight ending and the opening of the next clause, 149–159
+
+The regional pages supply all three possible divisions around 151
+even when we require the ending *te* and the following *que*.
+The crucial plural example is *mis partes asta que* in
+[XIII, p. 200](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo13.pdf#page=202).
+Here *partes* refers to the parties whose pay is in dispute.
+The sequence *tesastaque* is genuine, but the passage says nothing
+about charging freight.
+
+Castillo’s own [memorial, I, p. 296](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo01.pdf#page=303)
+prints *hasta que llegase Pedrarias*. This supplies temporal *hasta que*
+in the document that also mentions [the singular flete, p. 293](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo01.pdf#page=300).
+They occur three pages apart. The spelling of the printed memorial
+cannot establish the spelling of the 1527 cipher.
+
+Run `python freight_until.py "$sample"/??.txt` with the seventeen
+Somoza layout files. Withhold 137–277, use only read words wholly on
+one face and remove nonletters within each PDF page. Try all starting
+positions, including overlapping matches. No word boundary is required.
+
+| Span and assumption | Mask | Raw matches |
+|---|---|---:|
+| 149–158, recto | `?e?as?a?ue` | 146 |
+| 149–158, verso | `?e?asta?ue` | 114 |
+| Verso plus t at 149 from proposed *toneladas* | `te?asta?ue` | 18 |
+| Also give q at 156 from *que* | `te?astaque` | 17 |
+| 149–159, recto or verso alone | `?e?as?a?uet` or `?e?asta?uet` | 4 each |
+| 149–160, either face | Add o at 160 | 0 |
+
+Of the 17, fourteen give *te hasta que*, two *te fasta que* and
+one *tes asta que*. Without q, the eighteenth comes from *siete
+hasta nuestra venida* in [XVII, p. 442](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo17.pdf#page=444).
+This is a real passage about the officials’ arrival in 1527. Its
+match stops inside *nuestra*. The sign at 156 is a singleton.
+
+The f and h totals include related evidence. Question XLI prints
+*gente fasta que* in [VIII, p. 230](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo08.pdf#page=232).
+A witness answering XLI on [p. 377](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo08.pdf#page=379)
+uses *gente hasta que* in the same account of Contreras and his men.
+The second f example is *parte fasta que* in [X, p. 128](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo10.pdf#page=130).
+
+I checked all four hits through 159 on the printed pages.
+
+* [VI, p. 432, XII](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo06.pdf#page=434)
+  has *fuerte hasta que tenga*. This is the only one also matching t at 149.
+* [IX, pp. 79–80](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo09.pdf#page=81)
+  twice has *hasta que tenga la dicha hedad* within one administrative
+  record, following *que* and *nombre* respectively.
+* [XVII, p. 108](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo17.pdf#page=110)
+  has *hasta que por su magestad*. The t belongs to the end of
+  *Contreras* in the left margin. Discard this match.
+
+Both faces independently supply *to* at 159–160. The three genuine
+matches agree on h and q but fail at o. Extending left to 145 also
+leaves zero verso matches through 158 whether 148 counts or not.
+Even whole-word frequencies need checking. For example, one of six
+OCR hits for *basta que* reads *hasta que* in print on
+[XVI, p. 512](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo16.pdf#page=514).
+Retain the tentative division. The sample establishes possible
+endings without identifying the singleton at 151 or the blot at 148.
