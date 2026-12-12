@@ -378,6 +378,59 @@ and the three details below are R33.6, 8 and 31 in that order.
 This is a comparison after reading the material. Existing scores
 and frozen files stay unchanged.
 
+## 13 December 2026 · The title before Bellièvre on f. 151
+
+I propose **□ = M.r (Monsieur)** at R17.7 and V02.4, and probably
+at R03.43. Positions count every label in Dudout’s filed transcription.
+The check comes from another letter in the same cipher.
+
+### What the contemporary reader wrote
+
+Compare fr. 15567 f. 24, cipher lines 10–11, with clear line 9
+below them. [Kvant’s alignment](contributor_tydverk/f24_word_alignment.tsv)
+has “M.r de” against two diamonds at span 98. In the image the first
+outline is a large hollow box with a horizontal top. A smaller pointed
+diamond and an epsilon follow. [Dudout’s line 10](f24/transcription.txt)
+already distinguishes all three at 34–36 as `sq D e`. The last two
+give *de*, leaving the box for *M.r*. The r and e of *Belieure*
+are on the next line, before *et moy*. Kvant's spelling in the
+[clear text](contributor_tydverk/f24_clear.txt) has two l’s.
+
+### Transfer to fr. 15568
+
+- R17.7–22 gives **M.r de Belieure et [m]oy**. The sequence after
+  the box reads *debelieureetpoy* in the filed key. Read plain 6 at
+  R17.20 locally as m, as proposed elsewhere by Kvant. The other
+  letter has exactly this pair of speakers. The following verb is open.
+- V02.4–19 gives **M.r de Belieure feict** with Kvant’s D9 for b at
+  V02.7. His stream has UNK at the box and starts two signs later
+  than Dudout's. The first b has a small bowl, unlike the fork of
+  the f in *feict* on this same line.
+- R03.43–R04.6 probably gives **M.r de Saint Suplice**. Both recto
+  passes include a 3 at R03.46. I see epsilon followed directly by
+  omega, just as in Kvant’s `DIA EPS CAPOM`. Dropping the extra u
+  and using DBL for a gives the name checked above. The small writing
+  above the box remains ambiguous. This does not identify which
+  family member was meant.
+- V13.18 after *maladye de* could stand for *Monsieur*. The next
+  sign gives *le roy*. The clause boundary and identity are uncertain.
+- R17.42 inside *fai?t* is much smaller and dark. The second pass
+  records a question mark. Exclude it from the title proposal and
+  leave its value open.
+
+Run `python square.py` for the six contexts across both manuscripts.
+The tests check the transcription and proposed substitutions. The
+shape judgments require the images. In the same shell as the Comiac
+crops above, add the following two details from Gallica / BnF and
+inspect `$work/square.png`. Both keys and the published counts stand.
+
+~~~sh
+f24=https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f29
+curl -fsSL "$f24/4490,0,4200,2800/max/0/default.jpg" -o "$work/mat.jpg"
+curl -fsSL "$f24/4990,2510,3430,1810/max/0/default.jpg" -o "$work/plain.jpg"
+python square.py "$work"
+~~~
+
 ## Escalation
 
 - [x] known-keys: Tomokiyo's Matignon's Cipher-1 table applied and extended. It is a different cipher from the
